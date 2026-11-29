@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Tamilblasters.cs3",
   "original_version": 13,
-  "sha256_checksum": "38a25c0fe52b737bec179e78dfc1821ee90346eaf048581870a8ff7067830b3c",
+  "sha256_checksum": "9569a4578338dd1eeffe0c1e7f6e4c5f79d15d4784acc2f89f1fec3ff077d197",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-11-28T14:42:41.073328+00:00",
+  "conversion_timestamp": "2026-11-29T14:42:41.405232+00:00",
   "passed": false
 }

@@ -34,7 +34,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:32.518150+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:34.970101+00:00",
     "passed": false
   },
   {
@@ -72,7 +72,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:33.212874+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:35.698212+00:00",
     "passed": false
   },
   {
@@ -110,7 +110,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:33.930395+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:36.447172+00:00",
     "passed": false
   },
   {
@@ -147,7 +147,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:34.655999+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:37.209474+00:00",
     "passed": false
   },
   {
@@ -186,7 +186,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:35.433429+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:37.964584+00:00",
     "passed": false
   },
   {
@@ -225,7 +225,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:36.182295+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:38.718791+00:00",
     "passed": false
   },
   {
@@ -263,7 +263,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:37.073573+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:39.449774+00:00",
     "passed": false
   },
   {
@@ -272,8 +272,8 @@
     "original_author": "Hexated,Phisher98",
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
-    "original_version": 30,
-    "sha256_checksum": "a183d60ce60b5b705f2d1d37b218e745170055b58082c687fcb2259b90238c91",
+    "original_version": 31,
+    "sha256_checksum": "d7ae4d04ff6072661ec05f3e8c8b647d1aa8e888cd5add2f63ab01d4ef705045",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -302,7 +302,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:37.830838+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:40.199258+00:00",
     "passed": false
   },
   {
@@ -340,7 +340,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:38.893652+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:41.016975+00:00",
     "passed": false
   },
   {
@@ -377,7 +377,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:39.807459+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:41.951716+00:00",
     "passed": false
   },
   {
@@ -414,7 +414,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:40.529974+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:42.753937+00:00",
     "passed": false
   },
   {
@@ -451,7 +451,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:41.646905+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:43.492578+00:00",
     "passed": false
   },
   {
@@ -489,7 +489,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:42.847193+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:44.244750+00:00",
     "passed": false
   },
   {
@@ -526,7 +526,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:43.734798+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:44.987268+00:00",
     "passed": false
   },
   {
@@ -563,7 +563,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:44.675566+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:45.830203+00:00",
     "passed": false
   },
   {
@@ -600,7 +600,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:45.400626+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:46.691937+00:00",
     "passed": false
   },
   {
@@ -637,7 +637,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:46.107178+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:47.410701+00:00",
     "passed": false
   },
   {
@@ -674,7 +674,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:46.846030+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:48.172818+00:00",
     "passed": false
   },
   {
@@ -712,7 +712,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:47.892880+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:48.946021+00:00",
     "passed": false
   },
   {
@@ -749,7 +749,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:48.700435+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:49.731440+00:00",
     "passed": false
   },
   {
@@ -787,7 +787,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:49.640211+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:50.544113+00:00",
     "passed": false
   },
   {
@@ -825,7 +825,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:50.636828+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:51.292373+00:00",
     "passed": false
   },
   {
@@ -862,7 +862,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:51.525238+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:52.113656+00:00",
     "passed": false
   },
   {
@@ -899,7 +899,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:52.926482+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:52.916772+00:00",
     "passed": false
   },
   {
@@ -936,7 +936,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:53.663369+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:53.898927+00:00",
     "passed": false
   },
   {
@@ -946,7 +946,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BanglaPlex.cs3",
     "original_version": 9,
-    "sha256_checksum": "9cadc2dc3d9640e705f46717b71e56cf8bf567f74c82c99b9be8ec9dfe1aa901",
+    "sha256_checksum": "3fb4e2b9154e2fe27a5b220e59e2ecb579ef55cd182febf87f25679a695ff216",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -973,7 +973,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:54.431959+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:54.980900+00:00",
     "passed": false
   },
   {
@@ -1010,7 +1010,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:55.289385+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:55.819016+00:00",
     "passed": false
   },
   {
@@ -1020,7 +1020,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
     "original_version": 27,
-    "sha256_checksum": "608599f4f26320feeb048c61a6f8d53d1d4bef198cb1076eb165e3d932e1a47c",
+    "sha256_checksum": "ac949766a56fcec314b2b4a97aa4d5d0a9445e3188643eb6d9fe038008e01f0b",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -1047,7 +1047,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:56.047304+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:56.560124+00:00",
     "passed": false
   },
   {
@@ -1084,7 +1084,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:56.847336+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:57.513321+00:00",
     "passed": false
   },
   {
@@ -1121,7 +1121,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:57.588799+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:58.462803+00:00",
     "passed": false
   },
   {
@@ -1158,7 +1158,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:58.362626+00:00",
+    "conversion_timestamp": "2026-11-29T14:41:59.321263+00:00",
     "passed": false
   },
   {
@@ -1195,7 +1195,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:59.248697+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:00.241937+00:00",
     "passed": false
   },
   {
@@ -1232,7 +1232,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:41:59.999652+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:01.017888+00:00",
     "passed": false
   },
   {
@@ -1269,7 +1269,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:00.748976+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:01.741612+00:00",
     "passed": false
   },
   {
@@ -1279,7 +1279,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3",
     "original_version": 15,
-    "sha256_checksum": "0864d10606610adbf621e95e83ae02a1018cdb42a4874eb6b3d004e0dd757bfd",
+    "sha256_checksum": "0eef9e1b147d8410c263efb32611949d79a804796c759b05fbd8bd8c3cec7665",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -1306,7 +1306,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:01.625474+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:02.647265+00:00",
     "passed": false
   },
   {
@@ -1316,7 +1316,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fibwatch.cs3",
     "original_version": 13,
-    "sha256_checksum": "c7d38aec685540df81536e668a19fe2040f48b2e80b54f23026f7d6855cf2ae0",
+    "sha256_checksum": "db23be6c374ccf80fab04b36963d7d08e3c290f954365503e1363e2b3ec2d322",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -1343,7 +1343,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:02.496028+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:03.465358+00:00",
     "passed": false
   },
   {
@@ -1353,7 +1353,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fivemovierulz.cs3",
     "original_version": 11,
-    "sha256_checksum": "55d4007fa62c512ebd592eb66479880c39aa602a66824706c48145620d97afea",
+    "sha256_checksum": "dd888ec0b8f0c2731543f18fbe1f5f3c631a55910731fa2bcd4c8864a2a7eeb6",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -1381,7 +1381,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:03.400660+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:04.301456+00:00",
     "passed": false
   },
   {
@@ -1391,7 +1391,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
     "original_version": 42,
-    "sha256_checksum": "6beac68457da8879a430496375454a264d1a3fc93578373af4c25953272e0469",
+    "sha256_checksum": "810d4bc2b4a096747551bcd74a67deaab81bc8081be61fd1fa4a688c986a0700",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -1418,7 +1418,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:04.133299+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:05.104320+00:00",
     "passed": false
   },
   {
@@ -1455,7 +1455,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:05.059603+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:05.938432+00:00",
     "passed": false
   },
   {
@@ -1492,7 +1492,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:05.977803+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:06.730313+00:00",
     "passed": false
   },
   {
@@ -1530,7 +1530,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:06.896748+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:07.569554+00:00",
     "passed": false
   },
   {
@@ -1540,7 +1540,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3",
     "original_version": 58,
-    "sha256_checksum": "09d5548d87ba90a0e0e2bb660b4c91905803aea051f640a740c8ac789ebc287f",
+    "sha256_checksum": "bf2f3189d048b0d88df2acb39721afc0a3231a9e2672318fec4c60648c005fb6",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -1567,7 +1567,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:07.618951+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:08.416359+00:00",
     "passed": false
   },
   {
@@ -1577,7 +1577,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hdmovie2.cs3",
     "original_version": 8,
-    "sha256_checksum": "b23d033406b5d3781c218b0323a2478497c3e972d8aa17c7cf4f95a9d88fedf9",
+    "sha256_checksum": "43898011db8648caf29ca107e8abb949f7b364b45da0e7a787ef9fd0c9de5448",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -1604,7 +1604,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:08.355562+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:09.423033+00:00",
     "passed": false
   },
   {
@@ -1641,7 +1641,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:09.486160+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:10.328849+00:00",
     "passed": false
   },
   {
@@ -1651,7 +1651,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hindmoviez.cs3",
     "original_version": 18,
-    "sha256_checksum": "b02a0e511d773d646d5c6fb69fbfe41623246fc0650ed59e8ca5d0995ad2dddc",
+    "sha256_checksum": "136856051e05c546ec79203adbcde780cc72191d93c174c1bd7e8b9aa87b7123",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -1679,7 +1679,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:10.265666+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:11.127340+00:00",
     "passed": false
   },
   {
@@ -1718,7 +1718,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:11.150192+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:11.909786+00:00",
     "passed": false
   },
   {
@@ -1756,7 +1756,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:12.219783+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:12.723887+00:00",
     "passed": false
   },
   {
@@ -1794,7 +1794,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:12.976642+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:13.520387+00:00",
     "passed": false
   },
   {
@@ -1832,7 +1832,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:13.987293+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:14.412614+00:00",
     "passed": false
   },
   {
@@ -1870,7 +1870,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:14.915471+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:15.353760+00:00",
     "passed": false
   },
   {
@@ -1907,7 +1907,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:15.672619+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:16.179032+00:00",
     "passed": false
   },
   {
@@ -1945,7 +1945,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:16.390478+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:16.942710+00:00",
     "passed": false
   },
   {
@@ -1982,7 +1982,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:17.156228+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:17.702953+00:00",
     "passed": false
   },
   {
@@ -2020,7 +2020,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:17.918238+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:18.459631+00:00",
     "passed": false
   },
   {
@@ -2057,7 +2057,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:18.666968+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:19.206384+00:00",
     "passed": false
   },
   {
@@ -2094,7 +2094,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:19.506654+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:19.966946+00:00",
     "passed": false
   },
   {
@@ -2131,7 +2131,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:20.447277+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:20.683448+00:00",
     "passed": false
   },
   {
@@ -2169,7 +2169,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:21.232952+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:21.453551+00:00",
     "passed": false
   },
   {
@@ -2179,7 +2179,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieNestBD.cs3",
     "original_version": 2,
-    "sha256_checksum": "26f81a760c474867b15ad72fdc28a521b75521b145069d8b13bf64bf6ca042c1",
+    "sha256_checksum": "7db4462e22ce056053c4a4745aa5cc09493ae820b702f9937b43adf1d8e51d13",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -2206,7 +2206,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:22.029179+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:22.290909+00:00",
     "passed": false
   },
   {
@@ -2216,7 +2216,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Movies4u.cs3",
     "original_version": 19,
-    "sha256_checksum": "4c9c2fee66f675bb4c718b30bcb45065e0ce478d92a609f865925f8ed1bf6b42",
+    "sha256_checksum": "a59625ec8229b3a7daf5aeed152f931593f8a7ced5d159bafff8bfe7b6be31ed",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -2243,7 +2243,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:22.789647+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:23.059389+00:00",
     "passed": false
   },
   {
@@ -2281,7 +2281,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:23.729139+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:23.854756+00:00",
     "passed": false
   },
   {
@@ -2291,7 +2291,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
     "original_version": 34,
-    "sha256_checksum": "d84d09ffe06b4f35d0f53a7de41ff8c205025111890cfafd071dd83513509bd1",
+    "sha256_checksum": "5dbfd7e16ff16b89868dc3a238bcb405fbcc2a4481a18e861a6e6d1dc9d1e0e3",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -2319,7 +2319,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:24.526015+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:24.630395+00:00",
     "passed": false
   },
   {
@@ -2329,7 +2329,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MultiMoviesProvider.cs3",
     "original_version": 56,
-    "sha256_checksum": "e5dca794e74dcbd5a96507999c15a8e73cf44a50a0cdb32db4dc26e7345c81c5",
+    "sha256_checksum": "98d8b5e2a1b6ff85b9fa32a4659da46a226c3848f3d5a0a3056655a33d399d4b",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -2356,7 +2356,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:25.318207+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:25.487358+00:00",
     "passed": false
   },
   {
@@ -2393,7 +2393,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:26.475665+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:26.241631+00:00",
     "passed": false
   },
   {
@@ -2431,7 +2431,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:27.237714+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:27.058895+00:00",
     "passed": false
   },
   {
@@ -2468,7 +2468,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:28.005873+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:28.102883+00:00",
     "passed": false
   },
   {
@@ -2505,7 +2505,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:28.858260+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:28.876370+00:00",
     "passed": false
   },
   {
@@ -2543,7 +2543,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:29.629515+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:29.742199+00:00",
     "passed": false
   },
   {
@@ -2580,7 +2580,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:30.552877+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:30.594156+00:00",
     "passed": false
   },
   {
@@ -2617,7 +2617,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:31.273297+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:31.389307+00:00",
     "passed": false
   },
   {
@@ -2654,7 +2654,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:32.023365+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:32.273204+00:00",
     "passed": false
   },
   {
@@ -2664,7 +2664,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pmsm.cs3",
     "original_version": 9,
-    "sha256_checksum": "b281ab6571be7177b30fe8d0ed9e1691a5430b1ee2dd399941c1df84d1679b90",
+    "sha256_checksum": "be8cd264d7b6bfb98f590bc1aa0116a0b0fbb23116e1180e0b91e2250c460c5a",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -2691,7 +2691,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:32.808316+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:33.055124+00:00",
     "passed": false
   },
   {
@@ -2729,7 +2729,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:33.746228+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:33.891265+00:00",
     "passed": false
   },
   {
@@ -2767,7 +2767,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:34.479487+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:34.726264+00:00",
     "passed": false
   },
   {
@@ -2806,7 +2806,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:35.221374+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:35.501660+00:00",
     "passed": false
   },
   {
@@ -2844,7 +2844,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:35.980671+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:36.267094+00:00",
     "passed": false
   },
   {
@@ -2881,7 +2881,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:36.727173+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:36.992337+00:00",
     "passed": false
   },
   {
@@ -2890,8 +2890,8 @@
     "original_author": "Phisher98, Hexated",
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "original_version": 717,
-    "sha256_checksum": "140a98b37821bce1a54a1a63b9c7c761d745b4b8ea235b52e6e0f9ec68b31d80",
+    "original_version": 718,
+    "sha256_checksum": "9fded46729e1f1532380643d551ebc1886957ca5b14fb73584c31ceefdaf4875",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -2919,7 +2919,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:37.500135+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:37.779900+00:00",
     "passed": false
   },
   {
@@ -2957,7 +2957,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:38.601336+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:38.969964+00:00",
     "passed": false
   },
   {
@@ -2994,7 +2994,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:39.368728+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:39.736075+00:00",
     "passed": false
   },
   {
@@ -3031,7 +3031,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:40.324557+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:40.562642+00:00",
     "passed": false
   },
   {
@@ -3041,7 +3041,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Tamilblasters.cs3",
     "original_version": 13,
-    "sha256_checksum": "38a25c0fe52b737bec179e78dfc1821ee90346eaf048581870a8ff7067830b3c",
+    "sha256_checksum": "9569a4578338dd1eeffe0c1e7f6e4c5f79d15d4784acc2f89f1fec3ff077d197",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -3068,7 +3068,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:41.073328+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:41.405232+00:00",
     "passed": false
   },
   {
@@ -3105,7 +3105,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:41.816437+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:42.189163+00:00",
     "passed": false
   },
   {
@@ -3115,7 +3115,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Toonstream.cs3",
     "original_version": 13,
-    "sha256_checksum": "ac17c747f1195b3f7f2d21c3be1c19ef26403c1b578d8ba08c85d57b32172343",
+    "sha256_checksum": "33dbd2693dd8a8b560316fc67cb65b7de892b606c81b7276315c11c3e501b7c0",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -3142,7 +3142,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:42.520473+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:42.938164+00:00",
     "passed": false
   },
   {
@@ -3179,7 +3179,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:43.447523+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:43.696039+00:00",
     "passed": false
   },
   {
@@ -3216,7 +3216,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:44.371983+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:44.437523+00:00",
     "passed": false
   },
   {
@@ -3253,7 +3253,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:45.105519+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:45.194075+00:00",
     "passed": false
   },
   {
@@ -3291,7 +3291,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:45.861213+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:45.976146+00:00",
     "passed": false
   },
   {
@@ -3301,7 +3301,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
     "original_version": 46,
-    "sha256_checksum": "d43bc2f91e5095ad29d7db0a9994aed1e0127f19143b13ee7f75e61b7ebf4cae",
+    "sha256_checksum": "96798618d155b8fec9feed0ec01a6cce69bd6fbec09332244105f2c17299a415",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -3329,7 +3329,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:46.586838+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:46.778777+00:00",
     "passed": false
   },
   {
@@ -3339,7 +3339,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Ultima.cs3",
     "original_version": 74,
-    "sha256_checksum": "3b715e03d4db6b464f7bb00296e73db8ab1d3935de37c52f66f5e65a90d2e391",
+    "sha256_checksum": "87e060c7a1969ce79699392814619269258dd0b64c1fe9f1e6eeb4dd376dc222",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -3367,7 +3367,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:47.461027+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:47.589484+00:00",
     "passed": false
   },
   {
@@ -3377,7 +3377,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/VegaMovies.cs3",
     "original_version": 84,
-    "sha256_checksum": "91188d14e4c13daf3fb77960ac99394069d67a0f6a6656c4afdefcbb43571ffc",
+    "sha256_checksum": "8118a7eddacde8dac09e0363a7bb1a0341994566e3117422ef06ab398f93e6cc",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -3404,7 +3404,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:48.446480+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:48.494188+00:00",
     "passed": false
   },
   {
@@ -3442,7 +3442,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:49.364341+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:49.296138+00:00",
     "passed": false
   },
   {
@@ -3452,7 +3452,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
     "original_version": 32,
-    "sha256_checksum": "59e7af033d375365e460b6f0fdfa0a24ad0e8ab7414efe76f3382a10ef0eebe2",
+    "sha256_checksum": "280b9fdffeb8b23ccc46ca9153d214319fa7cbf6d9ae9654f9c805433da9363f",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -3479,7 +3479,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:50.244915+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:50.146735+00:00",
     "passed": false
   },
   {
@@ -3517,7 +3517,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:51.205333+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:51.039097+00:00",
     "passed": false
   },
   {
@@ -3555,7 +3555,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:51.945973+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:51.778735+00:00",
     "passed": false
   },
   {
@@ -3592,7 +3592,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:52.867071+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:52.521690+00:00",
     "passed": false
   },
   {
@@ -3602,7 +3602,7 @@
     "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Zinkmovies.cs3",
     "original_version": 16,
-    "sha256_checksum": "9837565c59559c11ac7669b66c6fb50402435f3ab497e6ea276c85bec5fee21a",
+    "sha256_checksum": "fa710b78169c1250ff6849d08a86748a0e950987245521f2c5a2f3ea7ef5f6e8",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -3629,7 +3629,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:53.607482+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:53.296248+00:00",
     "passed": false
   },
   {
@@ -3667,7 +3667,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:54.351533+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:54.412758+00:00",
     "passed": false
   },
   {
@@ -3706,7 +3706,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:55.095219+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:55.152642+00:00",
     "passed": false
   },
   {
@@ -3743,45 +3743,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:55.963183+00:00",
-    "passed": false
-  },
-  {
-    "plugin_name": "Moviesmod",
-    "original_plugin_id": "Moviesmod",
-    "original_author": "megix",
-    "original_repository": "https://github.com/SaurabhKaperwan/CSX",
-    "original_download_url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/Moviesmod.cs3",
-    "original_version": 33,
-    "sha256_checksum": "9433fd970480a53f52f3ec4b49d3213c7bda5a26b109dc80ef82cd2ec13a37a7",
-    "license_spdx": "UNKNOWN",
-    "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_3_DEX_STRING_IR",
-    "source_recovery_status": "DEX_FALLBACK",
-    "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "PARTIAL",
-    "translation_status": "SUCCESS",
-    "typescript_compilation_status": "SUCCESS",
-    "seanime_compatibility_status": "PASS",
-    "js_parse_status": "PASS",
-    "live_test_status": "NOT_RUN",
-    "search_test_status": "MOCK_PASS",
-    "episode_test_status": "MOCK_PASS",
-    "extractor_test_status": "MOCK_PASS",
-    "overall_status": "NEEDS_REVIEW",
-    "review_reasons": [
-      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
-    ],
-    "license_notice": true,
-    "known_unsupported_methods": [],
-    "warnings": [
-      "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
-      "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
-      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
-      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
-    ],
-    "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:56.671569+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:56.122558+00:00",
     "passed": false
   },
   {
@@ -3818,7 +3780,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:57.425876+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:58.070897+00:00",
     "passed": false
   },
   {
@@ -3855,7 +3817,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:58.158080+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:58.979263+00:00",
     "passed": false
   },
   {
@@ -3892,7 +3854,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:59.066577+00:00",
+    "conversion_timestamp": "2026-11-29T14:42:59.718062+00:00",
     "passed": false
   },
   {
@@ -3929,7 +3891,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:42:59.787069+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:00.462874+00:00",
     "passed": false
   },
   {
@@ -3966,7 +3928,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:00.478257+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:01.182371+00:00",
     "passed": false
   },
   {
@@ -4003,7 +3965,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:01.205020+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:01.972118+00:00",
     "passed": false
   },
   {
@@ -4040,7 +4002,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:01.950916+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:02.701234+00:00",
     "passed": false
   },
   {
@@ -4077,7 +4039,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:02.690714+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:03.403358+00:00",
     "passed": false
   },
   {
@@ -4114,7 +4076,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:03.409359+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:04.122446+00:00",
     "passed": false
   },
   {
@@ -4151,7 +4113,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:04.188953+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:04.927809+00:00",
     "passed": false
   },
   {
@@ -4189,7 +4151,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:04.910666+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:05.685787+00:00",
     "passed": false
   },
   {
@@ -4227,7 +4189,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:05.680372+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:06.444567+00:00",
     "passed": false
   },
   {
@@ -4265,7 +4227,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:06.602661+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:07.216604+00:00",
     "passed": false
   },
   {
@@ -4302,7 +4264,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:07.371890+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:07.993747+00:00",
     "passed": false
   },
   {
@@ -4340,7 +4302,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:08.117066+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:08.745087+00:00",
     "passed": false
   },
   {
@@ -4378,7 +4340,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:08.899645+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:09.470368+00:00",
     "passed": false
   },
   {
@@ -4415,7 +4377,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:09.827487+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:10.215108+00:00",
     "passed": false
   },
   {
@@ -4452,7 +4414,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:10.730181+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:10.933702+00:00",
     "passed": false
   },
   {
@@ -4490,7 +4452,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:11.480431+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:11.703393+00:00",
     "passed": false
   },
   {
@@ -4527,7 +4489,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:12.222683+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:12.474086+00:00",
     "passed": false
   },
   {
@@ -4564,7 +4526,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:13.119579+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:13.233935+00:00",
     "passed": false
   },
   {
@@ -4573,8 +4535,8 @@
     "original_author": "Abodabodd",
     "original_repository": "https://github.com/Abodabodd/re-3arabi",
     "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Egydead.cs3",
-    "original_version": 2,
-    "sha256_checksum": "d54fdf0ecb9a57aaa0247b5f6345c74841120d97e94f6b47172f3c574967d1ea",
+    "original_version": 4,
+    "sha256_checksum": "1c1c31fc1338d3439a90aacb6198326831a3e7af4d52e7aef5b14f30d0397b05",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -4601,7 +4563,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:13.866985+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:14.064701+00:00",
     "passed": false
   },
   {
@@ -4638,7 +4600,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:14.789915+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:14.907007+00:00",
     "passed": false
   },
   {
@@ -4675,7 +4637,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:15.716990+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:15.665916+00:00",
     "passed": false
   },
   {
@@ -4712,7 +4674,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:16.470446+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:16.433016+00:00",
     "passed": false
   },
   {
@@ -4750,7 +4712,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:17.296068+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:17.172712+00:00",
     "passed": false
   },
   {
@@ -4787,44 +4749,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:18.178331+00:00",
-    "passed": false
-  },
-  {
-    "plugin_name": "Mycima",
-    "original_plugin_id": "MyCimaProvider",
-    "original_author": "Abodabodd",
-    "original_repository": "https://github.com/Abodabodd/re-3arabi",
-    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/MyCimaProvider.cs3",
-    "original_version": 3,
-    "sha256_checksum": "9f60e9c323d36a8cc86db3a5d588991b562d6af20117a617ec60d19c1da8b446",
-    "license_spdx": "UNKNOWN",
-    "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_3_DEX_STRING_IR",
-    "source_recovery_status": "DEX_FALLBACK",
-    "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "PARTIAL",
-    "translation_status": "SUCCESS",
-    "typescript_compilation_status": "SUCCESS",
-    "seanime_compatibility_status": "PASS",
-    "js_parse_status": "PASS",
-    "live_test_status": "NOT_RUN",
-    "search_test_status": "MOCK_PASS",
-    "episode_test_status": "MOCK_PASS",
-    "extractor_test_status": "MOCK_PASS",
-    "overall_status": "NEEDS_REVIEW",
-    "review_reasons": [
-      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
-    ],
-    "license_notice": true,
-    "known_unsupported_methods": [],
-    "warnings": [
-      "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
-      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
-      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
-    ],
-    "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:18.948393+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:17.903276+00:00",
     "passed": false
   },
   {
@@ -4861,7 +4786,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:19.704556+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:19.841320+00:00",
     "passed": false
   },
   {
@@ -4899,7 +4824,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:20.487548+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:20.639508+00:00",
     "passed": false
   },
   {
@@ -4936,7 +4861,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:21.202126+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:21.380168+00:00",
     "passed": false
   },
   {
@@ -4973,7 +4898,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:21.946881+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:22.125709+00:00",
     "passed": false
   },
   {
@@ -5011,7 +4936,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:22.691946+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:22.862842+00:00",
     "passed": false
   },
   {
@@ -5048,7 +4973,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:23.432525+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:23.584512+00:00",
     "passed": false
   },
   {
@@ -5085,44 +5010,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:24.238395+00:00",
-    "passed": false
-  },
-  {
-    "plugin_name": "Tuniflix",
-    "original_plugin_id": "Tuniflix",
-    "original_author": "Abodabodd",
-    "original_repository": "https://github.com/Abodabodd/re-3arabi",
-    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Tuniflix.cs3",
-    "original_version": 2,
-    "sha256_checksum": "3e662928ff7f2dbd2c50f8050fc59caad288bad8112921b9a20639a59d9a4c6a",
-    "license_spdx": "UNKNOWN",
-    "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_3_DEX_STRING_IR",
-    "source_recovery_status": "DEX_FALLBACK",
-    "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "PARTIAL",
-    "translation_status": "SUCCESS",
-    "typescript_compilation_status": "SUCCESS",
-    "seanime_compatibility_status": "PASS",
-    "js_parse_status": "PASS",
-    "live_test_status": "NOT_RUN",
-    "search_test_status": "MOCK_PASS",
-    "episode_test_status": "MOCK_PASS",
-    "extractor_test_status": "MOCK_PASS",
-    "overall_status": "NEEDS_REVIEW",
-    "review_reasons": [
-      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
-    ],
-    "license_notice": true,
-    "known_unsupported_methods": [],
-    "warnings": [
-      "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
-      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
-      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
-    ],
-    "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:24.961160+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:24.354719+00:00",
     "passed": false
   },
   {
@@ -5160,7 +5048,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:25.694002+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:25.345697+00:00",
     "passed": false
   },
   {
@@ -5198,7 +5086,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:26.416550+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:26.065437+00:00",
     "passed": false
   },
   {
@@ -5235,7 +5123,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:27.158016+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:26.850520+00:00",
     "passed": false
   },
   {
@@ -5273,7 +5161,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:27.858656+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:27.576720+00:00",
     "passed": false
   },
   {
@@ -5310,7 +5198,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:28.795919+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:28.470923+00:00",
     "passed": false
   },
   {
@@ -5348,7 +5236,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:29.557902+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:29.249214+00:00",
     "passed": false
   },
   {
@@ -5386,7 +5274,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:30.278887+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:30.121176+00:00",
     "passed": false
   },
   {
@@ -5424,7 +5312,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:31.198787+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:30.996208+00:00",
     "passed": false
   },
   {
@@ -5461,7 +5349,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:32.111773+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:31.782263+00:00",
     "passed": false
   },
   {
@@ -5498,7 +5386,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:32.876954+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:32.522758+00:00",
     "passed": false
   },
   {
@@ -5535,7 +5423,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:33.626058+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:33.279269+00:00",
     "passed": false
   },
   {
@@ -5572,7 +5460,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:34.417876+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:34.008459+00:00",
     "passed": false
   },
   {
@@ -5609,7 +5497,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:35.339746+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:34.694944+00:00",
     "passed": false
   },
   {
@@ -5647,7 +5535,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:36.086483+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:35.422989+00:00",
     "passed": false
   },
   {
@@ -5684,7 +5572,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:37.013780+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:36.153523+00:00",
     "passed": false
   },
   {
@@ -5721,7 +5609,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:38.012940+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:36.865186+00:00",
     "passed": false
   },
   {
@@ -5758,7 +5646,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:38.899818+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:37.591548+00:00",
     "passed": false
   },
   {
@@ -5796,7 +5684,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:39.653842+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:38.347705+00:00",
     "passed": false
   },
   {
@@ -5835,7 +5723,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:40.360578+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:39.092696+00:00",
     "passed": false
   },
   {
@@ -5872,7 +5760,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:41.284202+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:39.833157+00:00",
     "passed": false
   },
   {
@@ -5909,7 +5797,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:42.255505+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:40.671904+00:00",
     "passed": false
   },
   {
@@ -5946,7 +5834,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:43.186118+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:41.450617+00:00",
     "passed": false
   },
   {
@@ -5983,7 +5871,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:43.917147+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:42.191573+00:00",
     "passed": false
   },
   {
@@ -6020,7 +5908,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:44.723355+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:42.939800+00:00",
     "passed": false
   },
   {
@@ -6058,7 +5946,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:45.520614+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:43.709047+00:00",
     "passed": false
   },
   {
@@ -6095,7 +5983,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:46.227393+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:44.509856+00:00",
     "passed": false
   },
   {
@@ -6132,7 +6020,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:47.167742+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:45.236960+00:00",
     "passed": false
   },
   {
@@ -6169,7 +6057,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:47.950892+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:46.032041+00:00",
     "passed": false
   },
   {
@@ -6206,7 +6094,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:48.727506+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:46.824683+00:00",
     "passed": false
   },
   {
@@ -6243,7 +6131,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:49.459159+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:47.586155+00:00",
     "passed": false
   },
   {
@@ -6280,7 +6168,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:50.157386+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:48.377875+00:00",
     "passed": false
   },
   {
@@ -6317,7 +6205,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:50.916029+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:49.134782+00:00",
     "passed": false
   },
   {
@@ -6354,7 +6242,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:51.713656+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:49.865760+00:00",
     "passed": false
   },
   {
@@ -6391,7 +6279,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:52.449817+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:50.590856+00:00",
     "passed": false
   },
   {
@@ -6427,7 +6315,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:53.232718+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:51.283016+00:00",
     "passed": false
   },
   {
@@ -6463,7 +6351,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:53.987476+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:52.050698+00:00",
     "passed": false
   },
   {
@@ -6499,7 +6387,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:54.749360+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:52.778673+00:00",
     "passed": false
   },
   {
@@ -6536,7 +6424,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:55.551687+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:53.521313+00:00",
     "passed": false
   },
   {
@@ -6572,7 +6460,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:56.311669+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:54.326735+00:00",
     "passed": false
   },
   {
@@ -6608,7 +6496,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:57.110719+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:55.071687+00:00",
     "passed": false
   },
   {
@@ -6644,7 +6532,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:57.815927+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:55.862725+00:00",
     "passed": false
   },
   {
@@ -6680,7 +6568,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:58.554746+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:56.605084+00:00",
     "passed": false
   },
   {
@@ -6716,7 +6604,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:43:59.352361+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:57.374061+00:00",
     "passed": false
   },
   {
@@ -6752,7 +6640,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:00.204154+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:58.257998+00:00",
     "passed": false
   },
   {
@@ -6789,7 +6677,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:00.949533+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:59.014447+00:00",
     "passed": false
   },
   {
@@ -6825,7 +6713,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:01.687565+00:00",
+    "conversion_timestamp": "2026-11-29T14:43:59.760293+00:00",
     "passed": false
   },
   {
@@ -6861,7 +6749,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:02.442756+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:00.532569+00:00",
     "passed": false
   },
   {
@@ -6897,7 +6785,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:03.184455+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:01.281663+00:00",
     "passed": false
   },
   {
@@ -6933,7 +6821,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:03.892967+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:02.011086+00:00",
     "passed": false
   },
   {
@@ -6969,7 +6857,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:04.623031+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:02.776719+00:00",
     "passed": false
   },
   {
@@ -7005,7 +6893,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:05.354288+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:03.574651+00:00",
     "passed": false
   },
   {
@@ -7041,7 +6929,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:06.111264+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:04.298814+00:00",
     "passed": false
   },
   {
@@ -7078,7 +6966,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:06.882326+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:05.089682+00:00",
     "passed": false
   },
   {
@@ -7115,7 +7003,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:07.738112+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:05.893644+00:00",
     "passed": false
   },
   {
@@ -7153,7 +7041,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:08.527484+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:06.697937+00:00",
     "passed": false
   },
   {
@@ -7192,7 +7080,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:09.486576+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:07.510406+00:00",
     "passed": false
   },
   {
@@ -7230,7 +7118,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:10.615846+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:08.237644+00:00",
     "passed": false
   },
   {
@@ -7269,7 +7157,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:11.373757+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:08.992627+00:00",
     "passed": false
   },
   {
@@ -7307,7 +7195,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:12.095458+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:09.770472+00:00",
     "passed": false
   },
   {
@@ -7344,7 +7232,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:12.806620+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:10.524926+00:00",
     "passed": false
   },
   {
@@ -7383,7 +7271,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:13.532800+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:11.290380+00:00",
     "passed": false
   },
   {
@@ -7421,7 +7309,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:15.406993+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:12.884463+00:00",
     "passed": false
   },
   {
@@ -7460,7 +7348,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:16.134744+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:13.628482+00:00",
     "passed": false
   },
   {
@@ -7498,7 +7386,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:16.880185+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:14.323854+00:00",
     "passed": false
   },
   {
@@ -7537,7 +7425,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:17.675518+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:15.093921+00:00",
     "passed": false
   },
   {
@@ -7574,7 +7462,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:18.434059+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:15.842741+00:00",
     "passed": false
   },
   {
@@ -7611,7 +7499,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:19.289922+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:16.601253+00:00",
     "passed": false
   },
   {
@@ -7649,7 +7537,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:19.998099+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:17.339979+00:00",
     "passed": false
   },
   {
@@ -7687,7 +7575,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:20.912825+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:18.213920+00:00",
     "passed": false
   },
   {
@@ -7725,7 +7613,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:21.676940+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:19.005620+00:00",
     "passed": false
   },
   {
@@ -7763,7 +7651,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:22.410230+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:19.822060+00:00",
     "passed": false
   },
   {
@@ -7801,7 +7689,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:23.183869+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:20.563440+00:00",
     "passed": false
   },
   {
@@ -7839,7 +7727,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:23.963125+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:21.349422+00:00",
     "passed": false
   },
   {
@@ -7877,7 +7765,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:24.688663+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:22.072631+00:00",
     "passed": false
   },
   {
@@ -7914,7 +7802,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:25.642394+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:22.983493+00:00",
     "passed": false
   },
   {
@@ -7951,7 +7839,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:26.389487+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:23.717762+00:00",
     "passed": false
   },
   {
@@ -7988,7 +7876,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:27.160631+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:24.536982+00:00",
     "passed": false
   },
   {
@@ -8025,7 +7913,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:28.108863+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:25.252402+00:00",
     "passed": false
   },
   {
@@ -8063,7 +7951,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:28.991802+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:26.080209+00:00",
     "passed": false
   },
   {
@@ -8101,7 +7989,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:29.799692+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:26.850490+00:00",
     "passed": false
   },
   {
@@ -8138,7 +8026,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:30.649734+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:27.612216+00:00",
     "passed": false
   },
   {
@@ -8175,7 +8063,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:31.384973+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:28.330636+00:00",
     "passed": false
   },
   {
@@ -8212,7 +8100,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:32.084582+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:29.077488+00:00",
     "passed": false
   },
   {
@@ -8249,7 +8137,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:32.832790+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:29.924042+00:00",
     "passed": false
   },
   {
@@ -8286,7 +8174,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:33.560993+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:30.670523+00:00",
     "passed": false
   },
   {
@@ -8323,7 +8211,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:34.288415+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:31.443395+00:00",
     "passed": false
   },
   {
@@ -8360,7 +8248,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:35.063592+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:32.175965+00:00",
     "passed": false
   },
   {
@@ -8398,7 +8286,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:35.785291+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:32.953637+00:00",
     "passed": false
   },
   {
@@ -8436,7 +8324,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:36.562685+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:33.676018+00:00",
     "passed": false
   },
   {
@@ -8474,7 +8362,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:37.299731+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:34.436005+00:00",
     "passed": false
   },
   {
@@ -8511,7 +8399,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:38.230826+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:35.220326+00:00",
     "passed": false
   },
   {
@@ -8549,7 +8437,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:39.253861+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:35.964170+00:00",
     "passed": false
   },
   {
@@ -8586,7 +8474,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:40.107901+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:36.725771+00:00",
     "passed": false
   },
   {
@@ -8624,7 +8512,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:40.821997+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:37.629804+00:00",
     "passed": false
   },
   {
@@ -8662,7 +8550,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:41.736231+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:38.387406+00:00",
     "passed": false
   },
   {
@@ -8699,7 +8587,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:42.433088+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:39.151861+00:00",
     "passed": false
   },
   {
@@ -8736,7 +8624,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:43.159256+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:39.923133+00:00",
     "passed": false
   },
   {
@@ -8774,7 +8662,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:43.893822+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:40.818967+00:00",
     "passed": false
   },
   {
@@ -8811,7 +8699,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:44.647091+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:41.570794+00:00",
     "passed": false
   },
   {
@@ -8849,7 +8737,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:45.563163+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:42.295641+00:00",
     "passed": false
   },
   {
@@ -8886,7 +8774,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:46.301478+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:43.075907+00:00",
     "passed": false
   },
   {
@@ -8924,7 +8812,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:47.080065+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:43.855683+00:00",
     "passed": false
   },
   {
@@ -8961,7 +8849,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:47.863979+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:44.582846+00:00",
     "passed": false
   },
   {
@@ -8999,7 +8887,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:48.639032+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:45.350223+00:00",
     "passed": false
   },
   {
@@ -9037,7 +8925,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:49.825166+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:46.064912+00:00",
     "passed": false
   },
   {
@@ -9075,7 +8963,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:50.515278+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:46.744228+00:00",
     "passed": false
   },
   {
@@ -9113,7 +9001,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:51.966131+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:47.510240+00:00",
     "passed": false
   },
   {
@@ -9150,7 +9038,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:52.670942+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:48.267140+00:00",
     "passed": false
   },
   {
@@ -9187,7 +9075,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:53.393132+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:48.986440+00:00",
     "passed": false
   },
   {
@@ -9225,7 +9113,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:54.122649+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:49.711463+00:00",
     "passed": false
   },
   {
@@ -9263,7 +9151,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:55.141628+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:50.478425+00:00",
     "passed": false
   },
   {
@@ -9301,7 +9189,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:55.877373+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:51.252071+00:00",
     "passed": false
   },
   {
@@ -9339,7 +9227,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:56.671271+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:51.978738+00:00",
     "passed": false
   },
   {
@@ -9376,7 +9264,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:57.584679+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:52.690980+00:00",
     "passed": false
   },
   {
@@ -9414,7 +9302,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:58.355074+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:53.428011+00:00",
     "passed": false
   },
   {
@@ -9453,7 +9341,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:44:59.275300+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:54.172476+00:00",
     "passed": false
   },
   {
@@ -9492,7 +9380,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:00.069474+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:54.878545+00:00",
     "passed": false
   },
   {
@@ -9530,7 +9418,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:00.985330+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:55.598329+00:00",
     "passed": false
   },
   {
@@ -9568,7 +9456,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:01.760512+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:56.309151+00:00",
     "passed": false
   },
   {
@@ -9607,7 +9495,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:02.540353+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:57.040224+00:00",
     "passed": false
   },
   {
@@ -9644,7 +9532,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:03.377263+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:57.782984+00:00",
     "passed": false
   },
   {
@@ -9681,7 +9569,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:04.096555+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:58.466034+00:00",
     "passed": false
   },
   {
@@ -9718,7 +9606,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:04.986515+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:59.256652+00:00",
     "passed": false
   },
   {
@@ -9756,7 +9644,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:05.709239+00:00",
+    "conversion_timestamp": "2026-11-29T14:44:59.951554+00:00",
     "passed": false
   },
   {
@@ -9795,7 +9683,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:06.378506+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:00.698977+00:00",
     "passed": false
   },
   {
@@ -9834,7 +9722,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:07.141068+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:01.430120+00:00",
     "passed": false
   },
   {
@@ -9873,7 +9761,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:07.900767+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:02.186948+00:00",
     "passed": false
   },
   {
@@ -9911,7 +9799,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:08.674006+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:02.913861+00:00",
     "passed": false
   },
   {
@@ -9950,7 +9838,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:09.603252+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:03.733751+00:00",
     "passed": false
   },
   {
@@ -9988,7 +9876,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:10.543708+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:04.618253+00:00",
     "passed": false
   },
   {
@@ -10027,7 +9915,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:11.412754+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:05.321902+00:00",
     "passed": false
   },
   {
@@ -10066,7 +9954,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:12.148295+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:06.031855+00:00",
     "passed": false
   },
   {
@@ -10105,7 +9993,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:13.161263+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:07.010374+00:00",
     "passed": false
   },
   {
@@ -10143,7 +10031,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:14.068594+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:08.062685+00:00",
     "passed": false
   },
   {
@@ -10180,7 +10068,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:14.989684+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:08.837676+00:00",
     "passed": false
   },
   {
@@ -10217,7 +10105,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:15.984383+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:09.552800+00:00",
     "passed": false
   },
   {
@@ -10255,7 +10143,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:16.721491+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:10.310921+00:00",
     "passed": false
   },
   {
@@ -10293,7 +10181,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:17.634400+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:11.073530+00:00",
     "passed": false
   },
   {
@@ -10330,7 +10218,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:18.406781+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:11.861358+00:00",
     "passed": false
   },
   {
@@ -10368,7 +10256,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:19.144497+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:12.651664+00:00",
     "passed": false
   },
   {
@@ -10405,7 +10293,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:19.892970+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:13.413899+00:00",
     "passed": false
   },
   {
@@ -10442,7 +10330,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:20.644732+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:14.129103+00:00",
     "passed": false
   },
   {
@@ -10480,7 +10368,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:21.369750+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:14.869286+00:00",
     "passed": false
   },
   {
@@ -10517,7 +10405,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:22.202501+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:15.640451+00:00",
     "passed": false
   },
   {
@@ -10555,7 +10443,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:23.108951+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:16.391405+00:00",
     "passed": false
   },
   {
@@ -10593,7 +10481,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:23.976000+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:17.236662+00:00",
     "passed": false
   },
   {
@@ -10631,7 +10519,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:24.691763+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:18.027739+00:00",
     "passed": false
   },
   {
@@ -10669,7 +10557,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:25.588054+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:18.785611+00:00",
     "passed": false
   },
   {
@@ -10706,7 +10594,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:26.522079+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:19.491677+00:00",
     "passed": false
   },
   {
@@ -10743,7 +10631,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:27.226264+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:20.219179+00:00",
     "passed": false
   },
   {
@@ -10781,7 +10669,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:27.947585+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:20.965795+00:00",
     "passed": false
   },
   {
@@ -10818,7 +10706,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:28.689323+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:21.747967+00:00",
     "passed": false
   },
   {
@@ -10855,7 +10743,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:29.430688+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:22.599303+00:00",
     "passed": false
   },
   {
@@ -10893,7 +10781,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:30.282276+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:23.351533+00:00",
     "passed": false
   },
   {
@@ -10931,7 +10819,44 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:31.049991+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:24.072590+00:00",
+    "passed": false
+  },
+  {
+    "plugin_name": "Nekokun",
+    "original_plugin_id": "Nekokun",
+    "original_author": "ByAyzen",
+    "original_repository": "https://github.com/Kraptor123/Cs-Karma",
+    "original_download_url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Nekokun.cs3",
+    "original_version": 5,
+    "sha256_checksum": "f8bc12bdb75f54b4b9039d44d74b23f54c7358f8aec353cf9c31e5a281a0f7e6",
+    "license_spdx": "UNKNOWN",
+    "detected_provider_type": "onlinestream-provider",
+    "strategy": "STRATEGY_3_DEX_STRING_IR",
+    "source_recovery_status": "DEX_FALLBACK",
+    "decompilation_status": "BINARY_DEX_IR_OK",
+    "kotlin_reconstruction_status": "PARTIAL",
+    "translation_status": "SUCCESS",
+    "typescript_compilation_status": "SUCCESS",
+    "seanime_compatibility_status": "PASS",
+    "js_parse_status": "PASS",
+    "live_test_status": "NOT_RUN",
+    "search_test_status": "MOCK_PASS",
+    "episode_test_status": "MOCK_PASS",
+    "extractor_test_status": "MOCK_PASS",
+    "overall_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+    ],
+    "license_notice": true,
+    "known_unsupported_methods": [],
+    "warnings": [
+      "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
+      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
+      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
+    ],
+    "error_messages": [],
+    "conversion_timestamp": "2026-11-29T14:45:24.919904+00:00",
     "passed": false
   },
   {
@@ -10969,7 +10894,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:33.056886+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:25.666807+00:00",
     "passed": false
   },
   {
@@ -11006,7 +10931,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:33.773465+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:26.461670+00:00",
     "passed": false
   },
   {
@@ -11043,7 +10968,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:34.519800+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:27.209479+00:00",
     "passed": false
   },
   {
@@ -11082,7 +11007,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:35.271017+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:28.086763+00:00",
     "passed": false
   },
   {
@@ -11119,7 +11044,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:36.076957+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:28.790126+00:00",
     "passed": false
   },
   {
@@ -11156,7 +11081,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:36.951947+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:29.540917+00:00",
     "passed": false
   },
   {
@@ -11194,7 +11119,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:37.706672+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:30.237149+00:00",
     "passed": false
   },
   {
@@ -11231,7 +11156,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:38.620715+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:30.961589+00:00",
     "passed": false
   },
   {
@@ -11268,7 +11193,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:39.315477+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:31.667323+00:00",
     "passed": false
   },
   {
@@ -11305,7 +11230,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:40.072918+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:32.374253+00:00",
     "passed": false
   },
   {
@@ -11343,7 +11268,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:40.832982+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:33.094789+00:00",
     "passed": false
   },
   {
@@ -11380,7 +11305,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:41.557947+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:33.842204+00:00",
     "passed": false
   },
   {
@@ -11416,7 +11341,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:42.361132+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:34.664445+00:00",
     "passed": false
   },
   {
@@ -11452,7 +11377,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:43.174586+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:35.407741+00:00",
     "passed": false
   },
   {
@@ -11488,7 +11413,43 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:43.886972+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:36.172035+00:00",
+    "passed": false
+  },
+  {
+    "plugin_name": "CikavaIdeyaProvider",
+    "original_plugin_id": "CikavaIdeyaProvider",
+    "original_author": "CakesTwix",
+    "original_repository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+    "original_download_url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/CikavaIdeyaProvider.cs3",
+    "original_version": 5,
+    "sha256_checksum": "ea6b4b466fa40d48a3230e6bd4d12a901ac2c0dfc3afc1f5878e6234c9d33a4e",
+    "license_spdx": "GPL-3.0",
+    "detected_provider_type": "onlinestream-provider",
+    "strategy": "STRATEGY_3_DEX_STRING_IR",
+    "source_recovery_status": "DEX_FALLBACK",
+    "decompilation_status": "BINARY_DEX_IR_OK",
+    "kotlin_reconstruction_status": "PARTIAL",
+    "translation_status": "SUCCESS",
+    "typescript_compilation_status": "SUCCESS",
+    "seanime_compatibility_status": "PASS",
+    "js_parse_status": "PASS",
+    "live_test_status": "NOT_RUN",
+    "search_test_status": "MOCK_PASS",
+    "episode_test_status": "MOCK_PASS",
+    "extractor_test_status": "MOCK_PASS",
+    "overall_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+    ],
+    "license_notice": false,
+    "known_unsupported_methods": [],
+    "warnings": [
+      "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
+      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
+    ],
+    "error_messages": [],
+    "conversion_timestamp": "2026-11-29T14:45:36.956261+00:00",
     "passed": false
   },
   {
@@ -11524,7 +11485,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:46.044270+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:37.671092+00:00",
     "passed": false
   },
   {
@@ -11560,7 +11521,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:46.942770+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:38.366897+00:00",
     "passed": false
   },
   {
@@ -11596,7 +11557,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:47.687257+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:39.145332+00:00",
     "passed": false
   },
   {
@@ -11632,7 +11593,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:48.422889+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:39.965079+00:00",
     "passed": false
   },
   {
@@ -11668,7 +11629,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:49.351102+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:40.729227+00:00",
     "passed": false
   },
   {
@@ -11704,7 +11665,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:50.165050+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:41.462512+00:00",
     "passed": false
   },
   {
@@ -11740,7 +11701,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:50.956002+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:42.184774+00:00",
     "passed": false
   },
   {
@@ -11777,7 +11738,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:51.916477+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:42.981771+00:00",
     "passed": false
   },
   {
@@ -11813,7 +11774,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:52.771337+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:43.719309+00:00",
     "passed": false
   },
   {
@@ -11849,7 +11810,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:53.563129+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:44.478136+00:00",
     "passed": false
   },
   {
@@ -11858,8 +11819,8 @@
     "original_author": "CakesTwix",
     "original_repository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
     "original_download_url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/SyncPlugin.cs3",
-    "original_version": 3,
-    "sha256_checksum": "d09744d27a6ec25404fd09618da9e9436b77a163db382ff4d2f30a3d0c4e8c51",
+    "original_version": 4,
+    "sha256_checksum": "5ecbb18ecae5e4f0d323299cdc2284281ab680592ace309c180ec32a3205bc38",
     "license_spdx": "GPL-3.0",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -11887,7 +11848,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:54.349683+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:45.212179+00:00",
     "passed": false
   },
   {
@@ -11923,7 +11884,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:55.237095+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:46.023207+00:00",
     "passed": false
   },
   {
@@ -11960,7 +11921,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:55.989004+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:46.782048+00:00",
     "passed": false
   },
   {
@@ -11997,7 +11958,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:56.815399+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:47.521431+00:00",
     "passed": false
   },
   {
@@ -12034,7 +11995,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:57.575831+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:48.272285+00:00",
     "passed": false
   },
   {
@@ -12070,7 +12031,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:58.329395+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:48.986729+00:00",
     "passed": false
   },
   {
@@ -12107,7 +12068,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:59.096629+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:49.718525+00:00",
     "passed": false
   },
   {
@@ -12144,7 +12105,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:45:59.823218+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:50.420960+00:00",
     "passed": false
   },
   {
@@ -12182,7 +12143,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:01.065646+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:51.407423+00:00",
     "passed": false
   },
   {
@@ -12219,7 +12180,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:02.078186+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:52.364094+00:00",
     "passed": false
   },
   {
@@ -12256,7 +12217,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:03.084066+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:53.328404+00:00",
     "passed": false
   },
   {
@@ -12293,7 +12254,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:04.269801+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:54.551900+00:00",
     "passed": false
   },
   {
@@ -12330,7 +12291,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:05.491730+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:55.560295+00:00",
     "passed": false
   },
   {
@@ -12367,7 +12328,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:06.555048+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:56.516921+00:00",
     "passed": false
   },
   {
@@ -12404,7 +12365,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:07.777945+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:57.438974+00:00",
     "passed": false
   },
   {
@@ -12441,7 +12402,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:08.775481+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:58.566519+00:00",
     "passed": false
   },
   {
@@ -12478,7 +12439,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:09.751329+00:00",
+    "conversion_timestamp": "2026-11-29T14:45:59.552915+00:00",
     "passed": false
   },
   {
@@ -12516,7 +12477,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:10.753052+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:00.654118+00:00",
     "passed": false
   },
   {
@@ -12529,10 +12490,10 @@
     "sha256_checksum": "d4fc5224a38540347aa99dd4e25ebc33e9e430ce3783456170c9ee26a669b870",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_3_DEX_STRING_IR",
-    "source_recovery_status": "DEX_FALLBACK",
+    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
+    "source_recovery_status": "RECOVERED",
     "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "PARTIAL",
+    "kotlin_reconstruction_status": "SUCCESS",
     "translation_status": "SUCCESS",
     "typescript_compilation_status": "SUCCESS",
     "seanime_compatibility_status": "PASS",
@@ -12543,7 +12504,6 @@
     "extractor_test_status": "MOCK_PASS",
     "overall_status": "NEEDS_REVIEW",
     "review_reasons": [
-      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
       "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
     ],
     "license_notice": true,
@@ -12554,7 +12514,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:11.905608+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:01.663298+00:00",
     "passed": false
   },
   {
@@ -12590,7 +12550,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:13.121234+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:03.152258+00:00",
     "passed": false
   },
   {
@@ -12627,7 +12587,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:13.841239+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:03.882011+00:00",
     "passed": false
   },
   {
@@ -12664,7 +12624,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:14.751894+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:04.623718+00:00",
     "passed": false
   },
   {
@@ -12701,7 +12661,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:15.667362+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:05.389274+00:00",
     "passed": false
   },
   {
@@ -12738,7 +12698,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:16.410093+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:06.131700+00:00",
     "passed": false
   },
   {
@@ -12775,7 +12735,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:17.157653+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:06.902670+00:00",
     "passed": false
   },
   {
@@ -12813,7 +12773,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:18.064364+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:07.665224+00:00",
     "passed": false
   },
   {
@@ -12852,7 +12812,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:18.863656+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:08.413775+00:00",
     "passed": false
   },
   {
@@ -12889,7 +12849,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:19.598915+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:09.153051+00:00",
     "passed": false
   },
   {
@@ -12926,7 +12886,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:20.530341+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:10.056466+00:00",
     "passed": false
   },
   {
@@ -12963,7 +12923,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:21.288517+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:10.825868+00:00",
     "passed": false
   },
   {
@@ -13000,7 +12960,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:22.045765+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:11.614138+00:00",
     "passed": false
   },
   {
@@ -13037,7 +12997,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:22.788172+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:12.337831+00:00",
     "passed": false
   },
   {
@@ -13074,7 +13034,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:23.779494+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:13.009749+00:00",
     "passed": false
   },
   {
@@ -13112,7 +13072,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:24.717255+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:13.699708+00:00",
     "passed": false
   },
   {
@@ -13149,7 +13109,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:25.429834+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:14.415289+00:00",
     "passed": false
   },
   {
@@ -13186,7 +13146,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:26.187669+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:15.170702+00:00",
     "passed": false
   },
   {
@@ -13224,7 +13184,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:26.896653+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:15.894620+00:00",
     "passed": false
   },
   {
@@ -13261,7 +13221,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:27.639083+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:16.690042+00:00",
     "passed": false
   },
   {
@@ -13298,7 +13258,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:28.375075+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:17.409784+00:00",
     "passed": false
   },
   {
@@ -13335,7 +13295,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:29.106106+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:18.174861+00:00",
     "passed": false
   },
   {
@@ -13374,7 +13334,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:29.844312+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:18.941699+00:00",
     "passed": false
   },
   {
@@ -13412,7 +13372,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:30.418485+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:19.570946+00:00",
     "passed": false
   },
   {
@@ -13450,7 +13410,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:31.026129+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:20.190088+00:00",
     "passed": false
   },
   {
@@ -13488,7 +13448,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:31.635479+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:20.758753+00:00",
     "passed": false
   },
   {
@@ -13526,7 +13486,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:32.224937+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:21.401663+00:00",
     "passed": false
   },
   {
@@ -13564,7 +13524,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:32.876250+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:22.068753+00:00",
     "passed": false
   },
   {
@@ -13602,7 +13562,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:33.447106+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:22.757706+00:00",
     "passed": false
   },
   {
@@ -13639,7 +13599,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:34.069252+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:23.361547+00:00",
     "passed": false
   },
   {
@@ -13652,10 +13612,10 @@
     "sha256_checksum": "7ed6113b0f2cc76977a02db849cce534b702dc76a1712d74a776501ca5d4ea5a",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
-    "source_recovery_status": "RECOVERED",
+    "strategy": "STRATEGY_3_DEX_STRING_IR",
+    "source_recovery_status": "DEX_FALLBACK",
     "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "SUCCESS",
+    "kotlin_reconstruction_status": "PARTIAL",
     "translation_status": "SUCCESS",
     "typescript_compilation_status": "SUCCESS",
     "seanime_compatibility_status": "PASS",
@@ -13666,6 +13626,7 @@
     "extractor_test_status": "MOCK_PASS",
     "overall_status": "NEEDS_REVIEW",
     "review_reasons": [
+      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
       "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
     ],
     "license_notice": true,
@@ -13676,7 +13637,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:35.002177+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:24.092716+00:00",
     "passed": false
   },
   {
@@ -13714,7 +13675,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:36.428477+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:24.932211+00:00",
     "passed": false
   },
   {
@@ -13752,7 +13713,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:37.340835+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:25.679671+00:00",
     "passed": false
   },
   {
@@ -13790,7 +13751,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:38.245644+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:26.417875+00:00",
     "passed": false
   },
   {
@@ -13828,7 +13789,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:38.986246+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:27.141928+00:00",
     "passed": false
   },
   {
@@ -13866,7 +13827,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:39.711118+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:28.024606+00:00",
     "passed": false
   },
   {
@@ -13903,7 +13864,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:40.457879+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:28.781213+00:00",
     "passed": false
   },
   {
@@ -13940,7 +13901,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:41.249279+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:29.526122+00:00",
     "passed": false
   },
   {
@@ -13977,7 +13938,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:41.975923+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:30.248801+00:00",
     "passed": false
   },
   {
@@ -14014,7 +13975,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:42.721576+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:30.987303+00:00",
     "passed": false
   },
   {
@@ -14052,7 +14013,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:43.673789+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:31.819445+00:00",
     "passed": false
   },
   {
@@ -14089,7 +14050,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:44.617044+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:32.580336+00:00",
     "passed": false
   },
   {
@@ -14126,7 +14087,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:45.419985+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:33.308714+00:00",
     "passed": false
   },
   {
@@ -14164,7 +14125,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:46.184424+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:34.049987+00:00",
     "passed": false
   },
   {
@@ -14201,7 +14162,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:46.887935+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:34.748607+00:00",
     "passed": false
   },
   {
@@ -14238,7 +14199,45 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:47.772756+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:35.507770+00:00",
+    "passed": false
+  },
+  {
+    "plugin_name": "Moflix",
+    "original_plugin_id": "Moflix",
+    "original_author": "Hexated, Bnyro",
+    "original_repository": "https://github.com/Bnyro/GermanProviders",
+    "original_download_url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/Moflix.cs3",
+    "original_version": 5,
+    "sha256_checksum": "0dd11c5462a14d004c7f39e74a038e16c6993933d004e7f2c1cd6744ad0d1608",
+    "license_spdx": "UNKNOWN",
+    "detected_provider_type": "onlinestream-provider",
+    "strategy": "STRATEGY_3_DEX_STRING_IR",
+    "source_recovery_status": "DEX_FALLBACK",
+    "decompilation_status": "BINARY_DEX_IR_OK",
+    "kotlin_reconstruction_status": "PARTIAL",
+    "translation_status": "SUCCESS",
+    "typescript_compilation_status": "SUCCESS",
+    "seanime_compatibility_status": "PASS",
+    "js_parse_status": "PASS",
+    "live_test_status": "NOT_RUN",
+    "search_test_status": "MOCK_PASS",
+    "episode_test_status": "MOCK_PASS",
+    "extractor_test_status": "MOCK_PASS",
+    "overall_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
+      "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
+    ],
+    "license_notice": true,
+    "known_unsupported_methods": [],
+    "warnings": [
+      "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
+      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
+      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
+    ],
+    "error_messages": [],
+    "conversion_timestamp": "2026-11-29T14:46:36.261463+00:00",
     "passed": false
   },
   {
@@ -14251,10 +14250,10 @@
     "sha256_checksum": "ad0dcc0bad379949e5bb339597e9faaf61515c7f14c109bd8bd544362cb40363",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
-    "source_recovery_status": "RECOVERED",
+    "strategy": "STRATEGY_3_DEX_STRING_IR",
+    "source_recovery_status": "DEX_FALLBACK",
     "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "SUCCESS",
+    "kotlin_reconstruction_status": "PARTIAL",
     "translation_status": "SUCCESS",
     "typescript_compilation_status": "SUCCESS",
     "seanime_compatibility_status": "PASS",
@@ -14265,6 +14264,7 @@
     "extractor_test_status": "MOCK_PASS",
     "overall_status": "NEEDS_REVIEW",
     "review_reasons": [
+      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
       "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
     ],
     "license_notice": true,
@@ -14275,7 +14275,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:49.756540+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:37.000337+00:00",
     "passed": false
   },
   {
@@ -14288,10 +14288,10 @@
     "sha256_checksum": "45c3df81e9f22eb008745522217da054c4d77f9a12d349d25c5cdc37be50234a",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
-    "source_recovery_status": "RECOVERED",
+    "strategy": "STRATEGY_3_DEX_STRING_IR",
+    "source_recovery_status": "DEX_FALLBACK",
     "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "SUCCESS",
+    "kotlin_reconstruction_status": "PARTIAL",
     "translation_status": "SUCCESS",
     "typescript_compilation_status": "SUCCESS",
     "seanime_compatibility_status": "PASS",
@@ -14302,6 +14302,7 @@
     "extractor_test_status": "MOCK_PASS",
     "overall_status": "NEEDS_REVIEW",
     "review_reasons": [
+      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
       "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
     ],
     "license_notice": true,
@@ -14312,7 +14313,44 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:50.948218+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:37.785512+00:00",
+    "passed": false
+  },
+  {
+    "plugin_name": "Serienstream",
+    "original_plugin_id": "Serienstream",
+    "original_author": "Bnyro",
+    "original_repository": "https://github.com/Bnyro/GermanProviders",
+    "original_download_url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/Serienstream.cs3",
+    "original_version": 5,
+    "sha256_checksum": "c153da49787d03b50dcb70568bf70bf342927b3492cf90eab5d7912f1c19795b",
+    "license_spdx": "UNKNOWN",
+    "detected_provider_type": "onlinestream-provider",
+    "strategy": "STRATEGY_3_DEX_STRING_IR",
+    "source_recovery_status": "DEX_FALLBACK",
+    "decompilation_status": "BINARY_DEX_IR_OK",
+    "kotlin_reconstruction_status": "PARTIAL",
+    "translation_status": "SUCCESS",
+    "typescript_compilation_status": "SUCCESS",
+    "seanime_compatibility_status": "PASS",
+    "js_parse_status": "PASS",
+    "live_test_status": "NOT_RUN",
+    "search_test_status": "MOCK_PASS",
+    "episode_test_status": "MOCK_PASS",
+    "extractor_test_status": "MOCK_PASS",
+    "overall_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+    ],
+    "license_notice": true,
+    "known_unsupported_methods": [],
+    "warnings": [
+      "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
+      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
+      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
+    ],
+    "error_messages": [],
+    "conversion_timestamp": "2026-11-29T14:46:38.552225+00:00",
     "passed": false
   },
   {
@@ -14325,10 +14363,10 @@
     "sha256_checksum": "2662e9bac61e8549ba6190fafd002842f7c60ede9cfcbceaba64b00ce82e07be",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
-    "source_recovery_status": "RECOVERED",
+    "strategy": "STRATEGY_3_DEX_STRING_IR",
+    "source_recovery_status": "DEX_FALLBACK",
     "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "SUCCESS",
+    "kotlin_reconstruction_status": "PARTIAL",
     "translation_status": "SUCCESS",
     "typescript_compilation_status": "SUCCESS",
     "seanime_compatibility_status": "PASS",
@@ -14339,6 +14377,7 @@
     "extractor_test_status": "MOCK_PASS",
     "overall_status": "NEEDS_REVIEW",
     "review_reasons": [
+      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
       "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
     ],
     "license_notice": true,
@@ -14349,7 +14388,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:53.235045+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:39.311386+00:00",
     "passed": false
   },
   {
@@ -14386,7 +14425,44 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:54.407647+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:40.068876+00:00",
+    "passed": false
+  },
+  {
+    "plugin_name": "Welt",
+    "original_plugin_id": "Welt",
+    "original_author": "Bnyro",
+    "original_repository": "https://github.com/Bnyro/GermanProviders",
+    "original_download_url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/Welt.cs3",
+    "original_version": 2,
+    "sha256_checksum": "ab6991040b581a62d1a0b0f6763fbdf6514f650b4a2cd8e3ed7c89e2fc15b7e2",
+    "license_spdx": "UNKNOWN",
+    "detected_provider_type": "onlinestream-provider",
+    "strategy": "STRATEGY_3_DEX_STRING_IR",
+    "source_recovery_status": "DEX_FALLBACK",
+    "decompilation_status": "BINARY_DEX_IR_OK",
+    "kotlin_reconstruction_status": "PARTIAL",
+    "translation_status": "SUCCESS",
+    "typescript_compilation_status": "SUCCESS",
+    "seanime_compatibility_status": "PASS",
+    "js_parse_status": "PASS",
+    "live_test_status": "NOT_RUN",
+    "search_test_status": "MOCK_PASS",
+    "episode_test_status": "MOCK_PASS",
+    "extractor_test_status": "MOCK_PASS",
+    "overall_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+    ],
+    "license_notice": true,
+    "known_unsupported_methods": [],
+    "warnings": [
+      "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
+      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
+      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
+    ],
+    "error_messages": [],
+    "conversion_timestamp": "2026-11-29T14:46:40.811491+00:00",
     "passed": false
   },
   {
@@ -14399,10 +14475,10 @@
     "sha256_checksum": "2389355e0229911f3519f63ebb60ffb7049807b20e6d7229072ad7281073f31f",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
-    "source_recovery_status": "RECOVERED",
+    "strategy": "STRATEGY_3_DEX_STRING_IR",
+    "source_recovery_status": "DEX_FALLBACK",
     "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "SUCCESS",
+    "kotlin_reconstruction_status": "PARTIAL",
     "translation_status": "SUCCESS",
     "typescript_compilation_status": "SUCCESS",
     "seanime_compatibility_status": "PASS",
@@ -14413,6 +14489,7 @@
     "extractor_test_status": "MOCK_PASS",
     "overall_status": "NEEDS_REVIEW",
     "review_reasons": [
+      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
       "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
     ],
     "license_notice": true,
@@ -14423,7 +14500,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:56.331676+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:41.543737+00:00",
     "passed": false
   },
   {
@@ -14436,10 +14513,10 @@
     "sha256_checksum": "dd70f0e9d706d9885e3ce268b426eb24277399adb01c6e2ef1fd1528398686a3",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
-    "source_recovery_status": "RECOVERED",
+    "strategy": "STRATEGY_3_DEX_STRING_IR",
+    "source_recovery_status": "DEX_FALLBACK",
     "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "SUCCESS",
+    "kotlin_reconstruction_status": "PARTIAL",
     "translation_status": "SUCCESS",
     "typescript_compilation_status": "SUCCESS",
     "seanime_compatibility_status": "PASS",
@@ -14450,6 +14527,7 @@
     "extractor_test_status": "MOCK_PASS",
     "overall_status": "NEEDS_REVIEW",
     "review_reasons": [
+      "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
       "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
     ],
     "license_notice": true,
@@ -14460,7 +14538,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:57.449227+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:42.293142+00:00",
     "passed": false
   },
   {
@@ -14498,7 +14576,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:58.663645+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:43.027151+00:00",
     "passed": false
   },
   {
@@ -14536,7 +14614,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:46:59.685254+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:43.846299+00:00",
     "passed": false
   },
   {
@@ -14573,7 +14651,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:00.675597+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:44.764260+00:00",
     "passed": false
   },
   {
@@ -14611,7 +14689,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:01.372005+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:45.514630+00:00",
     "passed": false
   },
   {
@@ -14648,7 +14726,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:02.111739+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:46.290848+00:00",
     "passed": false
   },
   {
@@ -14685,7 +14763,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:02.781083+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:47.090146+00:00",
     "passed": false
   },
   {
@@ -14722,7 +14800,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:03.464022+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:47.879729+00:00",
     "passed": false
   },
   {
@@ -14759,7 +14837,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:04.114005+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:48.661509+00:00",
     "passed": false
   },
   {
@@ -14796,7 +14874,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:04.796037+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:49.405219+00:00",
     "passed": false
   },
   {
@@ -14833,7 +14911,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:05.485489+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:50.181385+00:00",
     "passed": false
   },
   {
@@ -14871,7 +14949,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:06.174969+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:50.916256+00:00",
     "passed": false
   },
   {
@@ -14909,7 +14987,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:06.938173+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:51.680970+00:00",
     "passed": false
   },
   {
@@ -14946,7 +15024,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:07.630487+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:52.449191+00:00",
     "passed": false
   },
   {
@@ -14984,7 +15062,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:08.359297+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:53.245573+00:00",
     "passed": false
   },
   {
@@ -15022,7 +15100,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:09.021294+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:54.015340+00:00",
     "passed": false
   },
   {
@@ -15059,7 +15137,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:09.771424+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:54.816745+00:00",
     "passed": false
   },
   {
@@ -15096,7 +15174,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:10.960633+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:55.611333+00:00",
     "passed": false
   },
   {
@@ -15133,7 +15211,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:11.703510+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:56.411923+00:00",
     "passed": false
   },
   {
@@ -15170,7 +15248,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:12.540525+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:57.399747+00:00",
     "passed": false
   },
   {
@@ -15207,7 +15285,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:13.258236+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:58.400114+00:00",
     "passed": false
   },
   {
@@ -15244,7 +15322,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:13.982321+00:00",
+    "conversion_timestamp": "2026-11-29T14:46:59.493802+00:00",
     "passed": false
   },
   {
@@ -15281,7 +15359,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:14.694595+00:00",
+    "conversion_timestamp": "2026-11-29T14:47:00.344517+00:00",
     "passed": false
   },
   {
@@ -15318,7 +15396,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:15.444264+00:00",
+    "conversion_timestamp": "2026-11-29T14:47:01.377491+00:00",
     "passed": false
   },
   {
@@ -15355,7 +15433,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:16.346355+00:00",
+    "conversion_timestamp": "2026-11-29T14:47:02.246981+00:00",
     "passed": false
   },
   {
@@ -15392,7 +15470,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:17.076886+00:00",
+    "conversion_timestamp": "2026-11-29T14:47:03.058947+00:00",
     "passed": false
   },
   {
@@ -15429,7 +15507,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:18.005720+00:00",
+    "conversion_timestamp": "2026-11-29T14:47:03.890368+00:00",
     "passed": false
   },
   {
@@ -15466,7 +15544,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:18.729204+00:00",
+    "conversion_timestamp": "2026-11-29T14:47:04.687768+00:00",
     "passed": false
   },
   {
@@ -15503,7 +15581,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:20.428193+00:00",
+    "conversion_timestamp": "2026-11-29T14:47:05.433800+00:00",
     "passed": false
   },
   {
@@ -15540,7 +15618,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:21.304052+00:00",
+    "conversion_timestamp": "2026-11-29T14:47:06.347995+00:00",
     "passed": false
   },
   {
@@ -15577,7 +15655,7 @@
       "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
     ],
     "error_messages": [],
-    "conversion_timestamp": "2026-11-28T14:47:23.168247+00:00",
+    "conversion_timestamp": "2026-11-29T14:47:07.877718+00:00",
     "passed": false
   }
 ]

@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `egydead`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.2.0` (Upstream CS3 v2)
+- **Version:** `1.4.0` (Upstream CS3 v4)
 - **Language:** `ar`
 - **Original Author(s):** Abodabodd
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `d54fdf0ecb9a57aaa0247b5f6345c74841120d97e94f6b47172f3c574967d1ea`
+- **CS3 SHA-256:** `1c1c31fc1338d3439a90aacb6198326831a3e7af4d52e7aef5b14f30d0397b05`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

@@ -413,7 +413,7 @@ class Provider {
 
     getSettings(): Settings {
         return {
-            episodeServers: ["mp4upload", "streamwish", "okru", "filemoon", "dood"],
+            episodeServers: ["mp4upload", "streamwish", "okru", "filemoon", "voe", "dood"],
             supportsDub: true,
         };
     }

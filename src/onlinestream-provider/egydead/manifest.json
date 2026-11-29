@@ -3,7 +3,7 @@
   "name": "Egydead",
   "description": "Automatically converted Cloudstream Egydead extension",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/egydead/manifest.json",
-  "version": "1.2.0",
+  "version": "1.4.0",
   "author": "Abodabodd",
   "type": "onlinestream-provider",
   "language": "typescript",

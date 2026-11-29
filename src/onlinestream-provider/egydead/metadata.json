@@ -2,14 +2,14 @@
   "extensionId": "egydead",
   "originalPluginName": "Egydead",
   "originalInternalName": "Egydead",
-  "originalVersion": 2,
+  "originalVersion": 4,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Egydead.cs3",
   "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
   "originalAuthors": [
     "Abodabodd"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "d54fdf0ecb9a57aaa0247b5f6345c74841120d97e94f6b47172f3c574967d1ea",
+  "cs3Sha256": "1c1c31fc1338d3439a90aacb6198326831a3e7af4d52e7aef5b14f30d0397b05",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-11-28T14:43:14.788288+00:00"
+  "convertedAt": "2026-11-29T14:43:14.904125+00:00"
 }

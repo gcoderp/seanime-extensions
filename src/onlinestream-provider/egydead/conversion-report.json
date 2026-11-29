@@ -4,8 +4,8 @@
   "original_author": "Abodabodd",
   "original_repository": "https://github.com/Abodabodd/re-3arabi",
   "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Egydead.cs3",
-  "original_version": 2,
-  "sha256_checksum": "d54fdf0ecb9a57aaa0247b5f6345c74841120d97e94f6b47172f3c574967d1ea",
+  "original_version": 4,
+  "sha256_checksum": "1c1c31fc1338d3439a90aacb6198326831a3e7af4d52e7aef5b14f30d0397b05",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-11-28T14:43:13.866985+00:00",
+  "conversion_timestamp": "2026-11-29T14:43:14.064701+00:00",
   "passed": false
 }

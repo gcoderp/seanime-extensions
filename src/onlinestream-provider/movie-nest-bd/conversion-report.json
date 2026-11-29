@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieNestBD.cs3",
   "original_version": 2,
-  "sha256_checksum": "26f81a760c474867b15ad72fdc28a521b75521b145069d8b13bf64bf6ca042c1",
+  "sha256_checksum": "7db4462e22ce056053c4a4745aa5cc09493ae820b702f9937b43adf1d8e51d13",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-11-28T14:42:22.029179+00:00",
+  "conversion_timestamp": "2026-11-29T14:42:22.290909+00:00",
   "passed": false
 }
