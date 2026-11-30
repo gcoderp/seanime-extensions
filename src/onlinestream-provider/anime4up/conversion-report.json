@@ -4,8 +4,8 @@
   "original_author": "Abodabodd",
   "original_repository": "https://github.com/Abodabodd/re-3arabi",
   "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Anime4up.cs3",
-  "original_version": 3,
-  "sha256_checksum": "4820460d88ce78e4a8ba0c95bd2a5db15159cc0229237d974fab62e3745b2774",
+  "original_version": 4,
+  "sha256_checksum": "c4eed860f38597823cb2feb4da00f1c18b0551623efbc23311435b09d27b6ec5",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-11-29T14:43:04.927809+00:00",
+  "conversion_timestamp": "2026-11-30T17:41:52.651758+00:00",
   "passed": false
 }
