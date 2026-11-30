@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Youtube
-// Original Class: YoutubeTokenPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: YoutubeProvider
+// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,13 +407,13 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://i.ytimg.com";
-    private mirrorDomains: string[] = ["https://i.ytimg.com", "https://i.ytimg.com/vi"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://i.ytimg.com/"};
+    private mainUrl: string = "https://www.youtube.com";
+    private mirrorDomains: string[] = ["https://www.youtube.com", "https://www.youtube.com", "https://www.youtube.com/watch?v=", "https://www.youtube.com/youtubei/v1/browse?key="];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://www.youtube.com/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["voe"],
+            episodeServers: ["default", "vidstreaming", "streamwish", "mp4upload"],
             supportsDub: false,
         };
     }
@@ -496,7 +496,7 @@ class Provider {
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
         const epSelector = "ul.episodes li a, div.eplister ul li a, .ep-item a, a.ep-link";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epNumSelector = "meta[property=og:image]";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "voe";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "default";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

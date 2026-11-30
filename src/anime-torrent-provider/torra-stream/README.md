@@ -8,7 +8,7 @@ Automatically converted Seanime `anime-torrent-provider` extension from Cloudstr
 - **Version:** `1.101.0` (Upstream CS3 v101)
 - **Language:** `en`
 - **Original Author(s):** Phisher98
-- **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
+- **Conversion Strategy:** `STRATEGY_2_JADX_JAVA_AST`
 - **CS3 SHA-256:** `73b1b551c4b4d554fa4278fc315a837a7c7e5511a8093739a25fd91b1e64e6f1`
 
 ## Installation in Seanime
