@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `movix`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.33.0` (Upstream CS3 v33)
+- **Version:** `1.34.0` (Upstream CS3 v34)
 - **Language:** `fr`
 - **Original Author(s):** ByAyzen
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `ced9099329347aa0cd994a5cacb1cad1283a265c27ccbbf947c849d6aa78f646`
+- **CS3 SHA-256:** `317982039e3373d3ea3521efeee88ff61a452ed6e0b012e29a7d6b3686d16bf5`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

@@ -3,7 +3,7 @@
   "name": "Movix",
   "description": "Explorez les films, s\u00e9ries, collections, alertes et recommandations Movix.",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/movix/manifest.json",
-  "version": "1.33.0",
+  "version": "1.34.0",
   "author": "ByAyzen",
   "type": "onlinestream-provider",
   "language": "typescript",

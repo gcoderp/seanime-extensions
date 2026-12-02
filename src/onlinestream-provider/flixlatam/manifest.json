@@ -3,7 +3,7 @@
   "name": "Flixlatam",
   "description": "Mira tus Series, Pel\u00edculas y Animes en Latino Online!",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/flixlatam/manifest.json",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "author": "ByAyzen",
   "type": "onlinestream-provider",
   "language": "typescript",

@@ -2,14 +2,14 @@
   "extensionId": "doramas-latino-x",
   "originalPluginName": "DoramasLatinoX",
   "originalInternalName": "DoramasLatinoX",
-  "originalVersion": 8,
+  "originalVersion": 9,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/DoramasLatinoX.cs3",
   "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
   "originalAuthors": [
     "ByAyzen"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "612dd16c4ad5bd3b6be5359c162c96fa0298885ac14e84cfb6c2e1ad0cd83e6e",
+  "cs3Sha256": "84ae369f19bebf68f018c82bd8c89da75c98f091313ac0d4ed0157bb2d0a35c3",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-11-30T17:43:37.908597+00:00"
+  "convertedAt": "2026-12-02T00:41:04.270585+00:00"
 }

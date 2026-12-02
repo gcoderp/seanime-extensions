@@ -2,14 +2,14 @@
   "extensionId": "dude-films",
   "originalPluginName": "DudeFilms",
   "originalInternalName": "DudeFilms",
-  "originalVersion": 15,
+  "originalVersion": 16,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "0eef9e1b147d8410c263efb32611949d79a804796c759b05fbd8bd8c3cec7665",
+  "cs3Sha256": "aee19d13aa5eb81b8b63909db88ebf1fa6301ba8f01a94d962977d2804fbf790",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-11-30T17:41:00.288319+00:00"
+  "convertedAt": "2026-12-02T00:38:19.460120+00:00"
 }

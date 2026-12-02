@@ -2,14 +2,14 @@
   "extensionId": "toonstream",
   "originalPluginName": "Toonstream",
   "originalInternalName": "Toonstream",
-  "originalVersion": 13,
+  "originalVersion": 14,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Toonstream.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "33dbd2693dd8a8b560316fc67cb65b7de892b606c81b7276315c11c3e501b7c0",
+  "cs3Sha256": "41a634869341a008fcbb70f438f327806308e84aec672836effba16f383c8cb5",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-11-30T17:41:34.211566+00:00"
+  "convertedAt": "2026-12-02T00:38:52.853589+00:00"
 }

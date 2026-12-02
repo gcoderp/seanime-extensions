@@ -2,14 +2,14 @@
   "extensionId": "yablom",
   "originalPluginName": "Yablom",
   "originalInternalName": "Yablom",
-  "originalVersion": 6,
+  "originalVersion": 7,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Yablom.cs3",
   "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
   "originalAuthors": [
     "ByAyzen"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "9d2523376a134eac2b566bc5f1e0ff19bd03384c5a1faf93ebdf71fad25c751e",
+  "cs3Sha256": "c99a033b82ff4bfa49d1dbcaff4aba4c0b6978e44de4b9eaa9f912c607a4edf6",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-11-30T17:43:54.143402+00:00"
+  "convertedAt": "2026-12-02T00:41:20.770824+00:00"
 }

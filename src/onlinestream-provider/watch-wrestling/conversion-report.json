@@ -4,8 +4,8 @@
   "original_author": "kraptor",
   "original_repository": "https://github.com/Kraptor123/Cs-Karma",
   "original_download_url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/WatchWrestling.cs3",
-  "original_version": 19,
-  "sha256_checksum": "87810f2811d5b0e87686b4c7acfa1336aeb252d2ad7c4557bebd99ab4b4c7a06",
+  "original_version": 20,
+  "sha256_checksum": "a7f3f870017e1dec183dad3d75cdde2706312d5d3686f7089ae7ab930d250666",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-11-30T17:43:52.300509+00:00",
+  "conversion_timestamp": "2026-12-02T00:41:18.921665+00:00",
   "passed": false
 }

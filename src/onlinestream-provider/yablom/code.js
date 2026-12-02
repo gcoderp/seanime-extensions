@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://pobram.com";
-        this.mirrorDomains = ["https://pobram.com", "https://pobram.com"];
-        this.defaultHeaders = { "Referer": "https://pobram.com/" };
+        this.mainUrl = "https://zotrof.com";
+        this.mirrorDomains = ["https://zotrof.com", "https://zotrof.com"];
+        this.defaultHeaders = { "Referer": "https://zotrof.com/" };
     }
     getSettings() {
         return {

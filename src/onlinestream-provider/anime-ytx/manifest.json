@@ -3,7 +3,7 @@
   "name": "AnimeYTX",
   "description": "\u00danete a la familia de AnimeYT.es y disfruta del anime online gratis. Disfruta con tus amigos del contenido m\u00e1s popular de la animaci\u00f3n japonesa.",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/anime-ytx/manifest.json",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "author": "ByAyzen",
   "type": "onlinestream-provider",
   "language": "typescript",

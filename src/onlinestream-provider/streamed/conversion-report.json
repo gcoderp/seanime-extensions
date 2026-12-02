@@ -4,8 +4,8 @@
   "original_author": "kraptor",
   "original_repository": "https://github.com/Kraptor123/Cs-Karma",
   "original_download_url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Streamed.cs3",
-  "original_version": 30,
-  "sha256_checksum": "ca97ea8a05797c90e282fafaef6668088f8e88df15028336a7c59d9ba729223a",
+  "original_version": 31,
+  "sha256_checksum": "95e760b2bc6fb879495782aeb31b50bcbd1497a0ec433c143e7465fad9d32973",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -34,6 +34,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-11-30T17:43:49.819268+00:00",
+  "conversion_timestamp": "2026-12-02T00:41:16.370746+00:00",
   "passed": false
 }

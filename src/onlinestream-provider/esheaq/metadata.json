@@ -2,14 +2,14 @@
   "extensionId": "esheaq",
   "originalPluginName": "Esheaq",
   "originalInternalName": "Esheaq",
-  "originalVersion": 25,
+  "originalVersion": 27,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Esheaq.cs3",
   "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
   "originalAuthors": [
     "kraptor"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "ab7211118162c5a369bc57b9d88274558072cb86c2992065d402889b80dce0e6",
+  "cs3Sha256": "0ddf05a22da91a821ca43d9723a2ef081237ec4f2aac274952d66ea69c5c9bed",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-11-30T17:43:38.999112+00:00"
+  "convertedAt": "2026-12-02T00:41:05.590367+00:00"
 }

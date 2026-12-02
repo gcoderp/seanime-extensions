@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `anime-ytx`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.11.0` (Upstream CS3 v11)
+- **Version:** `1.12.0` (Upstream CS3 v12)
 - **Language:** `mx`
 - **Original Author(s):** ByAyzen
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `68b0e28fd1a94c8a557675dac4db7cb1a424a27f699618f5dfddc691ef6908e7`
+- **CS3 SHA-256:** `6a92cc57809792fa54afc3ec413f45871661a603acf8aa0c90e7e1415b63b298`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

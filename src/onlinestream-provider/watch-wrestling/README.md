@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `watch-wrestling`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.19.0` (Upstream CS3 v19)
+- **Version:** `1.20.0` (Upstream CS3 v20)
 - **Language:** `en`
 - **Original Author(s):** kraptor
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `87810f2811d5b0e87686b4c7acfa1336aeb252d2ad7c4557bebd99ab4b4c7a06`
+- **CS3 SHA-256:** `a7f3f870017e1dec183dad3d75cdde2706312d5d3686f7089ae7ab930d250666`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:
