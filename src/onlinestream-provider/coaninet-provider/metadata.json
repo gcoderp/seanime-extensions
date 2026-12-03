@@ -2,7 +2,7 @@
   "extensionId": "coaninet-provider",
   "originalPluginName": "CoaninetProvider",
   "originalInternalName": "CoaninetProvider",
-  "originalVersion": 2,
+  "originalVersion": 3,
   "originalDownloadUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/CoaninetProvider.cs3",
   "originalRepositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "originalAuthors": [
@@ -10,7 +10,7 @@
     "Partizanin"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "a3429bc4ecac16a4d211744e68ab6127b7ac95ff81edd15105cc86f33175bc9e",
+  "cs3Sha256": "338ec5f7f33ed1470ff03f7fd8928956b5d351e915810314fe079b3f28f0137a",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-02T00:41:25.287765+00:00"
+  "convertedAt": "2026-12-03T05:53:49.043141+00:00"
 }

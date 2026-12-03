@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://kinostrain.com";
-        this.mirrorDomains = ["https://kinostrain.com", "https://api.kinostrain.com/api/search?q=", "https://kinostrain.com"];
-        this.defaultHeaders = { "Referer": "https://kinostrain.com/" };
+        this.mainUrl = "https://api.datavex.ws";
+        this.mirrorDomains = ["https://api.datavex.ws", "https://api.datavex.ws"];
+        this.defaultHeaders = { "Referer": "https://api.datavex.ws/" };
     }
     getSettings() {
         return {

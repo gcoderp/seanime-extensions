@@ -2,7 +2,7 @@
   "extensionId": "kinostrain-provider",
   "originalPluginName": "KinostrainProvider",
   "originalInternalName": "KinostrainProvider",
-  "originalVersion": 2,
+  "originalVersion": 3,
   "originalDownloadUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/KinostrainProvider.cs3",
   "originalRepositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "originalAuthors": [
@@ -10,7 +10,7 @@
     "Partizanin"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "24620e20935384ebc9680ea12a934f3797570945402535ea0c9a21aad33ef252",
+  "cs3Sha256": "0535a7b4e7ee1c8204a3fb2d9f0da73be6987af8925d4a95c94e8b7050bbf247",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-02T00:41:27.764451+00:00"
+  "convertedAt": "2026-12-03T05:53:51.210110+00:00"
 }

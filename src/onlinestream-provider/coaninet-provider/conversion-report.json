@@ -4,8 +4,8 @@
   "original_author": "CakesTwix, Partizanin",
   "original_repository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "original_download_url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/CoaninetProvider.cs3",
-  "original_version": 2,
-  "sha256_checksum": "a3429bc4ecac16a4d211744e68ab6127b7ac95ff81edd15105cc86f33175bc9e",
+  "original_version": 3,
+  "sha256_checksum": "338ec5f7f33ed1470ff03f7fd8928956b5d351e915810314fe079b3f28f0137a",
   "license_spdx": "GPL-3.0",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -31,6 +31,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-02T00:41:24.661555+00:00",
+  "conversion_timestamp": "2026-12-03T05:53:48.292293+00:00",
   "passed": false
 }

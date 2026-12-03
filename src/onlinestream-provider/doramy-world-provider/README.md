@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `doramy-world-provider`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.3.0` (Upstream CS3 v3)
+- **Version:** `1.4.0` (Upstream CS3 v4)
 - **Language:** `uk`
 - **Original Author(s):** CakesTwix
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `cfd1b3fac2b50c93e8e1b10f523d9ac96e5f5a05d58b8669a6294add630dc0dd`
+- **CS3 SHA-256:** `e1a863fa7645675d6d974c269d3394ffd63e3745b770fe00c942225cbfab3b27`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

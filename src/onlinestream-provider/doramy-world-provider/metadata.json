@@ -2,14 +2,14 @@
   "extensionId": "doramy-world-provider",
   "originalPluginName": "DoramyWorldProvider",
   "originalInternalName": "DoramyWorldProvider",
-  "originalVersion": 3,
+  "originalVersion": 4,
   "originalDownloadUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/DoramyWorldProvider.cs3",
   "originalRepositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "originalAuthors": [
     "CakesTwix"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "cfd1b3fac2b50c93e8e1b10f523d9ac96e5f5a05d58b8669a6294add630dc0dd",
+  "cs3Sha256": "e1a863fa7645675d6d974c269d3394ffd63e3745b770fe00c942225cbfab3b27",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-02T00:41:25.904630+00:00"
+  "convertedAt": "2026-12-03T05:53:49.800127+00:00"
 }

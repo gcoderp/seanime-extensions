@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `faselhd`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.6.0` (Upstream CS3 v6)
+- **Version:** `1.7.0` (Upstream CS3 v7)
 - **Language:** `ar`
 - **Original Author(s):** Abodabodd
-- **Conversion Strategy:** `STRATEGY_1_GITHUB_SOURCE_RECOVERY`
-- **CS3 SHA-256:** `feb3c35b52d437d5e501c547d757e2896613decd213c87f12745e90746254f87`
+- **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
+- **CS3 SHA-256:** `8d18d13ba1e30f5ec41de4434d946ec65391df9e4e386492d7ad90bc76d70907`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

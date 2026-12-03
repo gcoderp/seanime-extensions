@@ -4,14 +4,14 @@
   "original_author": "CakesTwix",
   "original_repository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "original_download_url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/SyncPlugin.cs3",
-  "original_version": 4,
-  "sha256_checksum": "5ecbb18ecae5e4f0d323299cdc2284281ab680592ace309c180ec32a3205bc38",
+  "original_version": 5,
+  "sha256_checksum": "448da6344df546f1fd0cb3771c6ee9f1700ad2de55ac043ccee0aac6bb27bfc1",
   "license_spdx": "GPL-3.0",
   "detected_provider_type": "onlinestream-provider",
-  "strategy": "STRATEGY_3_DEX_STRING_IR",
-  "source_recovery_status": "DEX_FALLBACK",
+  "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
+  "source_recovery_status": "RECOVERED",
   "decompilation_status": "BINARY_DEX_IR_OK",
-  "kotlin_reconstruction_status": "PARTIAL",
+  "kotlin_reconstruction_status": "SUCCESS",
   "translation_status": "SUCCESS",
   "typescript_compilation_status": "SUCCESS",
   "seanime_compatibility_status": "PASS",
@@ -23,7 +23,6 @@
   "overall_status": "NEEDS_REVIEW",
   "review_reasons": [
     "No upstream base URL could be recovered.",
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
   "license_notice": false,
@@ -33,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-02T00:41:31.083343+00:00",
+  "conversion_timestamp": "2026-12-03T05:53:55.625872+00:00",
   "passed": false
 }

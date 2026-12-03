@@ -4,8 +4,8 @@
   "original_author": "Abodabodd",
   "original_repository": "https://github.com/Abodabodd/re-3arabi",
   "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Shahid4u.cs3",
-  "original_version": 3,
-  "sha256_checksum": "00a54b90e58154fd0e2fe6f603264b3c0896be7b3ea99318494709d35bd3dafb",
+  "original_version": 5,
+  "sha256_checksum": "0afb04c4aa15a73d77578397fefb1d6af842b8afbe99f962a63f305a2c2778a9",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-02T00:39:26.335253+00:00",
+  "conversion_timestamp": "2026-12-03T05:51:36.156377+00:00",
   "passed": false
 }

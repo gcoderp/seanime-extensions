@@ -2,22 +2,21 @@
   "extensionId": "sync-plugin",
   "originalPluginName": "SyncPlugin",
   "originalInternalName": "SyncPlugin",
-  "originalVersion": 4,
+  "originalVersion": 5,
   "originalDownloadUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/SyncPlugin.cs3",
   "originalRepositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "originalAuthors": [
     "CakesTwix"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "5ecbb18ecae5e4f0d323299cdc2284281ab680592ace309c180ec32a3205bc38",
+  "cs3Sha256": "448da6344df546f1fd0cb3771c6ee9f1700ad2de55ac043ccee0aac6bb27bfc1",
   "converterVersion": "2.6.0",
-  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
+  "conversionStrategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
   "validationStatus": "NEEDS_REVIEW",
   "liveTestStatus": "NOT_RUN",
   "reviewReasons": [
     "No upstream base URL could be recovered.",
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-02T00:41:31.786442+00:00"
+  "convertedAt": "2026-12-03T05:53:56.864567+00:00"
 }

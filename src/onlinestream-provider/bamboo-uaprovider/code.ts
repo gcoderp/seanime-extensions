@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://bambooua.com";
-    private mirrorDomains: string[] = ["https://bambooua.com", "https://bambooua.com"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://bambooua.com/"};
+    private mainUrl: string = "https://ashdi.vip";
+    private mirrorDomains: string[] = ["https://ashdi.vip", "https://ashdi.vip"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://ashdi.vip/"};
 
     getSettings(): Settings {
         return {
