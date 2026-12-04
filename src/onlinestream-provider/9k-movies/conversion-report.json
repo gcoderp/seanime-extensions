@@ -4,8 +4,8 @@
   "original_author": "Redowan",
   "original_repository": "https://github.com/redowan99/Redowan-CloudStream",
   "original_download_url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/9kMovies.cs3",
-  "original_version": 11,
-  "sha256_checksum": "f1db082792182fa5b2ee25c13e963268666a6fa855a0de7cadb7348fef92907f",
+  "original_version": 15,
+  "sha256_checksum": "891daf585f24ca9691f09121025271d5939c59b90f557be79a6ba9448fffaf95",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-03T05:54:18.587078+00:00",
+  "conversion_timestamp": "2026-12-04T06:35:26.871568+00:00",
   "passed": false
 }

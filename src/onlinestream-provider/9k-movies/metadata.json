@@ -2,14 +2,14 @@
   "extensionId": "9k-movies",
   "originalPluginName": "9kMovies",
   "originalInternalName": "9kMovies",
-  "originalVersion": 11,
+  "originalVersion": 15,
   "originalDownloadUrl": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/9kMovies.cs3",
   "originalRepositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
   "originalAuthors": [
     "Redowan"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "f1db082792182fa5b2ee25c13e963268666a6fa855a0de7cadb7348fef92907f",
+  "cs3Sha256": "891daf585f24ca9691f09121025271d5939c59b90f557be79a6ba9448fffaf95",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-03T05:54:19.359296+00:00"
+  "convertedAt": "2026-12-04T06:35:27.546607+00:00"
 }

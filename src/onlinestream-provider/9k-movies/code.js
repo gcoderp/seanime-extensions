@@ -390,13 +390,13 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://9kmovies.llc";
-        this.mirrorDomains = ["https://9kmovies.llc", "https://9kmovies.llc"];
-        this.defaultHeaders = { "Referer": "https://9kmovies.llc/" };
+        this.mainUrl = "https://gdflix.io";
+        this.mirrorDomains = ["https://gdflix.io", "https://gdflix.io", "https://new10.gdflix.io"];
+        this.defaultHeaders = { "Referer": "https://gdflix.io/" };
     }
     getSettings() {
         return {
-            episodeServers: ["dood", "streamtape"],
+            episodeServers: ["dood", "streamtape", "voe"],
             supportsDub: true,
         };
     }
@@ -405,7 +405,7 @@ class Provider {
         const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(searchPath, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
-        const itemSelector = ".page-body img, .entry-content img, article img";
+        const itemSelector = ".entry-content p";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results = [];
         $(itemSelector).each((_, el) => {
@@ -458,7 +458,7 @@ class Provider {
         const { text: html } = await CsCompat.fetchWithMirrorFallback(targetUrl, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
         const episodes = [];
-        const epSelector = ".page-body p, .entry-content p, article p";
+        const epSelector = ".entry-taxonomies a";
         const epNumSelector = ".epl-num, .ep-num";
         $(epSelector).each((idx, el) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";

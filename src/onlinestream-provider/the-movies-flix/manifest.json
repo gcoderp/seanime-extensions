@@ -1,0 +1,15 @@
+{
+  "id": "the-movies-flix",
+  "name": "TheMoviesFlix",
+  "description": "720p Movies, 1080p movies, Dual Audio Movies, Hindi Dubbed Series, Hollywood Movies",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/the-movies-flix/manifest.json",
+  "version": "1.7.0",
+  "author": "salman731,Redowan",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "hi",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/the-movies-flix/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/the-movies-flix/code.js",
+  "icon": "https://themoviesflix.talk/wp-content/uploads/2025/09/moviesflix-favicon.png"
+}

@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `bdix-circleftp`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.27.0` (Upstream CS3 v27)
+- **Version:** `1.28.0` (Upstream CS3 v28)
 - **Language:** `bn`
 - **Original Author(s):** Redowan
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `71823213530de9f96a5faba45ec513da8dd5614a126380df484eb391cc1ce04d`
+- **CS3 SHA-256:** `0d1dbb26dc4da14b8c967184a486d9a64fcab7b48ce4d1e0ba7ea35485e0432e`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

@@ -4,8 +4,8 @@
   "original_author": "Redowan",
   "original_repository": "https://github.com/redowan99/Redowan-CloudStream",
   "original_download_url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BanglaPlex.cs3",
-  "original_version": 1,
-  "sha256_checksum": "0e087450fa944b505ffdad56d21cc7e9413ff4c8d1db586d8040a76c0db345c3",
+  "original_version": 5,
+  "sha256_checksum": "36bae7efcf5992fea2959471ad5ffb70ca36669fccb82ec0a691e28e1b4e0e0a",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-03T05:54:19.362280+00:00",
+  "conversion_timestamp": "2026-12-04T06:35:27.547836+00:00",
   "passed": false
 }

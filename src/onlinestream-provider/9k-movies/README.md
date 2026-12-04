@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `9k-movies`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.11.0` (Upstream CS3 v11)
+- **Version:** `1.15.0` (Upstream CS3 v15)
 - **Language:** `hi`
 - **Original Author(s):** Redowan
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `f1db082792182fa5b2ee25c13e963268666a6fa855a0de7cadb7348fef92907f`
+- **CS3 SHA-256:** `891daf585f24ca9691f09121025271d5939c59b90f557be79a6ba9448fffaf95`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

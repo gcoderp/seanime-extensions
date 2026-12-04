@@ -3,7 +3,7 @@
   "name": "BdixCircleftp",
   "description": "Only works in Bangladesh. Works even in internet Shutdown",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bdix-circleftp/manifest.json",
-  "version": "1.27.0",
+  "version": "1.28.0",
   "author": "Redowan",
   "type": "onlinestream-provider",
   "language": "typescript",

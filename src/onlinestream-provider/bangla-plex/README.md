@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `bangla-plex`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.1.0` (Upstream CS3 v1)
+- **Version:** `1.5.0` (Upstream CS3 v5)
 - **Language:** `bn`
 - **Original Author(s):** Redowan
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `0e087450fa944b505ffdad56d21cc7e9413ff4c8d1db586d8040a76c0db345c3`
+- **CS3 SHA-256:** `36bae7efcf5992fea2959471ad5ffb70ca36669fccb82ec0a691e28e1b4e0e0a`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

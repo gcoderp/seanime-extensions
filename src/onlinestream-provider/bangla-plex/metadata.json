@@ -2,14 +2,14 @@
   "extensionId": "bangla-plex",
   "originalPluginName": "BanglaPlex",
   "originalInternalName": "BanglaPlex",
-  "originalVersion": 1,
+  "originalVersion": 5,
   "originalDownloadUrl": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BanglaPlex.cs3",
   "originalRepositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
   "originalAuthors": [
     "Redowan"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "0e087450fa944b505ffdad56d21cc7e9413ff4c8d1db586d8040a76c0db345c3",
+  "cs3Sha256": "36bae7efcf5992fea2959471ad5ffb70ca36669fccb82ec0a691e28e1b4e0e0a",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-03T05:54:20.129351+00:00"
+  "convertedAt": "2026-12-04T06:35:28.214085+00:00"
 }

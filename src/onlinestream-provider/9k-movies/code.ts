@@ -407,13 +407,13 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://9kmovies.llc";
-    private mirrorDomains: string[] = ["https://9kmovies.llc", "https://9kmovies.llc"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://9kmovies.llc/"};
+    private mainUrl: string = "https://gdflix.io";
+    private mirrorDomains: string[] = ["https://gdflix.io", "https://gdflix.io", "https://new10.gdflix.io"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://gdflix.io/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["dood", "streamtape"],
+            episodeServers: ["dood", "streamtape", "voe"],
             supportsDub: true,
         };
     }
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = ".page-body img, .entry-content img, article img";
+        const itemSelector = ".entry-content p";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,7 +495,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = ".page-body p, .entry-content p, article p";
+        const epSelector = ".entry-taxonomies a";
         const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {

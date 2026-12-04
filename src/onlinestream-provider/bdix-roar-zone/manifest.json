@@ -1,0 +1,15 @@
+{
+  "id": "bdix-roar-zone",
+  "name": "BdixRoarZone",
+  "description": "RoarZone Media Server (BDIX). Works on RoarZone / BDIX networks in Bangladesh.",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bdix-roar-zone/manifest.json",
+  "version": "1.2.0",
+  "author": "Redowan",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "bn",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/bdix-roar-zone/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bdix-roar-zone/code.js",
+  "icon": "https://roarzone.net/logo.png"
+}

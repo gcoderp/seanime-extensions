@@ -1,0 +1,21 @@
+{
+  "extensionId": "the-movies-flix",
+  "originalPluginName": "TheMoviesFlix",
+  "originalInternalName": "TheMoviesFlix",
+  "originalVersion": 7,
+  "originalDownloadUrl": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/TheMoviesFlix.cs3",
+  "originalRepositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+  "originalAuthors": [
+    "salman731,Redowan"
+  ],
+  "license": "UNKNOWN",
+  "cs3Sha256": "02cacf44349bcdbb2f5e068cff7bb6213e4a4325e239e7d9042277fd931f7810",
+  "converterVersion": "2.6.0",
+  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
+  "validationStatus": "NEEDS_REVIEW",
+  "liveTestStatus": "NOT_RUN",
+  "reviewReasons": [
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+  ],
+  "convertedAt": "2026-12-04T06:35:34.242211+00:00"
+}

@@ -2,8 +2,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: AniTube
-// Original Class: AniTubePlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: AniTube
+// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
 // ============================================================================
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
 // Injected into converted TypeScript extensions to bridge Cloudstream Kotlin idioms cleanly inside Goja.
@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://www.blogger.com";
-        this.mirrorDomains = ["https://www.blogger.com", "https://www.blogger.com", "https://www.blogger.com", "https://www.blogger.com/_/BloggerVideoPlayerUi/data/batchexecute"];
-        this.defaultHeaders = { "Referer": "https://www.blogger.com/" };
+        this.mainUrl = "https://www.anitube.news";
+        this.mirrorDomains = ["https://www.anitube.news", "https://www.anitube.news"];
+        this.defaultHeaders = { "Referer": "https://www.anitube.news/" };
     }
     getSettings() {
         return {
@@ -402,10 +402,10 @@ class Provider {
     }
     async searchSite(query) {
         const queryEncoded = encodeURIComponent((query || "").trim());
-        const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
+        const searchPath = "$SEARCH_PATH${query.replace(?q={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(searchPath, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
-        const itemSelector = "#blog1 iframe";
+        const itemSelector = "$ANIME_CARD, $EPISODE_CARD";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results = [];
         $(itemSelector).each((_, el) => {
