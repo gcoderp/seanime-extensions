@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://gateway.embrassme.top";
-    private mirrorDomains: string[] = ["https://gateway.embrassme.top", "https://gateway.embrassme.top/api/v4"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://gateway.embrassme.top/"};
+    private mainUrl: string = "https://gateway.kindlewick.xyz";
+    private mirrorDomains: string[] = ["https://gateway.kindlewick.xyz", "https://gateway.kindlewick.xyz/api/v5", "https://gateway.kindlewick.xyz/api/v5/auth/register/device?restore_session=1", "https://gateway.kindlewick.xyz/api/v5/library/details"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://gateway.kindlewick.xyz/"};
 
     getSettings(): Settings {
         return {

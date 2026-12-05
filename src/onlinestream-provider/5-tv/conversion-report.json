@@ -4,8 +4,8 @@
   "original_author": "Abodabodd",
   "original_repository": "https://github.com/Abodabodd/re-3arabi",
   "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/5TV.cs3",
-  "original_version": 2,
-  "sha256_checksum": "581ad6f054700bdbad0cf8b1eab1cf5106584c114ddf5394be87563fb152213d",
+  "original_version": 3,
+  "sha256_checksum": "c6a3061cac406cc259c82996c07bcff9a8737e73228437832a67b799eb26009b",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:32:23.411326+00:00",
+  "conversion_timestamp": "2026-12-05T14:52:12.235485+00:00",
   "passed": false
 }

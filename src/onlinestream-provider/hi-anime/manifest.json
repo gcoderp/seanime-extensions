@@ -3,7 +3,7 @@
   "name": "HiAnime",
   "description": "Converted from HiAnime",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/hi-anime/manifest.json",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

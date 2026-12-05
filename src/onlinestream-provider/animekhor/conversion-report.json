@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
   "original_version": 13,
-  "sha256_checksum": "6ccfababb7298f6ab05e494952cebdbe72f995a7ae22a17d01991d7384ec4147",
+  "sha256_checksum": "35f84ffc78a28f502c8520d1299b999d78d184d306985e91918c6abf188bec47",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:31:16.506408+00:00",
+  "conversion_timestamp": "2026-12-05T14:50:53.768713+00:00",
   "passed": false
 }

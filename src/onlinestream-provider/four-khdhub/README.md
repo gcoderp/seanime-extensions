@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `four-khdhub`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.43.0` (Upstream CS3 v43)
+- **Version:** `1.44.0` (Upstream CS3 v44)
 - **Language:** `en`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `20190747b88ee04f7111f1c195226f73eecf9cec581f034b79d50e9532e4666a`
+- **CS3 SHA-256:** `cae576636ff94555b0ba2e791af6a35d514857d64b160e4b37e27ceada0a6f0b`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
   "original_version": 10,
-  "sha256_checksum": "4884eeeaf041de12231543b6c56cb7fe5317cecfca044d80f831eee71d44d886",
+  "sha256_checksum": "bc06f7388cf6fd60848a9fb5e71c5c81f563ad606ba47187aad9b9d5f298f72e",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:31:15.781727+00:00",
+  "conversion_timestamp": "2026-12-05T14:50:53.023554+00:00",
   "passed": false
 }

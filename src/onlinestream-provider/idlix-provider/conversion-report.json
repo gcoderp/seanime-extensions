@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IdlixProvider.cs3",
   "original_version": 28,
-  "sha256_checksum": "c167842ea477ff0582902dbdedd507b46bc17dcba55c8e068e81af03707000cf",
+  "sha256_checksum": "1ee1b95b887c599b9a1bd29c90be6cfd9181fa5ee87625454391220c929f2aeb",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -34,6 +34,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:31:38.716552+00:00",
+  "conversion_timestamp": "2026-12-05T14:51:19.732046+00:00",
   "passed": false
 }

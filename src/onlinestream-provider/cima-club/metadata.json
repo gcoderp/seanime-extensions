@@ -2,14 +2,14 @@
   "extensionId": "cima-club",
   "originalPluginName": "CimaClub",
   "originalInternalName": "CimaClub",
-  "originalVersion": 2,
+  "originalVersion": 3,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/CimaClub.cs3",
   "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
   "originalAuthors": [
     "Abodabodd"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "a7322d3368dd9da08655653b936cd4a4232ad530f11e4bc39662998846133f7f",
+  "cs3Sha256": "3013a271cc5849b1dbfc8b1bec7eaf8e88c435b7fe2efd198e8fbeb20e9728c2",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-04T06:32:34.535683+00:00"
+  "convertedAt": "2026-12-05T14:52:24.062278+00:00"
 }

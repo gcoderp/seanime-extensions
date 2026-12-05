@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HiAnime.cs3",
-  "original_version": 2,
-  "sha256_checksum": "25b851efea66af5400c85870b57e3071619c7d1382362b4b125b5bac38751d91",
+  "original_version": 3,
+  "sha256_checksum": "2a6aeaa2e64acd313351b015286bce84060419bea9c10d014f773c97cbaed141",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:31:37.271037+00:00",
+  "conversion_timestamp": "2026-12-05T14:51:17.833116+00:00",
   "passed": false
 }

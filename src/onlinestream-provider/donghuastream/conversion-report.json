@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Donghuastream.cs3",
   "original_version": 23,
-  "sha256_checksum": "8c195d6d41c2704617fd490f48a0824975d23cf7c096288ab734ad47b1381db6",
+  "sha256_checksum": "72bb5bf0ed5769d1beaa777ab71c841848aae16031f8550d85336bc66e8f37fc",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:31:29.144860+00:00",
+  "conversion_timestamp": "2026-12-05T14:51:08.492703+00:00",
   "passed": false
 }

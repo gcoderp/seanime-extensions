@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Comix.cs3",
   "original_version": 9,
-  "sha256_checksum": "4022ac7f68a0d2062d906271930ccb7d6ff2cf80cbf9e8922b2a5a1558df1c42",
+  "sha256_checksum": "d6689dbaf146e5409dcb25f1e771f56658a253cd11de77ae01fafc39b4cfc2f8",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:31:27.720603+00:00",
+  "conversion_timestamp": "2026-12-05T14:51:06.690584+00:00",
   "passed": false
 }

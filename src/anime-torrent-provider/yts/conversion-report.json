@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/YTS.cs3",
   "original_version": 12,
-  "sha256_checksum": "d26333c742f8ea8ae62919fc085cf0f6be99881c985595d9df507a9eda06ded6",
+  "sha256_checksum": "e0cf864f39b4b165f2f112b7ffc26da17745ed595e3267663cc6be54a15d4bb0",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "anime-torrent-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:32:16.875152+00:00",
+  "conversion_timestamp": "2026-12-05T14:52:05.273024+00:00",
   "passed": false
 }

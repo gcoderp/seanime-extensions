@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Gotaku.cs3",
   "original_version": 3,
-  "sha256_checksum": "ae5b30237c16ff01b8b53a5de147f4ec76a75e1b02a2d439d6c560275561aaec",
+  "sha256_checksum": "e9fd5c7e26fd459d061def54e9ae125335b02b41121d1e17407fffbbc4574f5d",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:31:35.038639+00:00",
+  "conversion_timestamp": "2026-12-05T14:51:15.352146+00:00",
   "passed": false
 }

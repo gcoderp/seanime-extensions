@@ -2,14 +2,14 @@
   "extensionId": "stremio-addon",
   "originalPluginName": "StremioAddon",
   "originalInternalName": "StremioAddon",
-  "originalVersion": 18,
+  "originalVersion": 19,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Hexated,phisher98,erynith"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "dc6382c2855eceaf76a8624565ac5de73af5bca0ebfbb1267584f9cdcd2133a5",
+  "cs3Sha256": "7d54ea9d3e1da382223e1d7c29e803ad97a83d4ec5456c02a26263522fdf3aa2",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-04T06:32:05.241986+00:00"
+  "convertedAt": "2026-12-05T14:51:51.562058+00:00"
 }

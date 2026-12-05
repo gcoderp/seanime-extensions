@@ -4,8 +4,8 @@
   "original_author": "Hexated,phisher98,erynith",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
-  "original_version": 18,
-  "sha256_checksum": "dc6382c2855eceaf76a8624565ac5de73af5bca0ebfbb1267584f9cdcd2133a5",
+  "original_version": 19,
+  "sha256_checksum": "7d54ea9d3e1da382223e1d7c29e803ad97a83d4ec5456c02a26263522fdf3aa2",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "anime-torrent-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:32:04.521899+00:00",
+  "conversion_timestamp": "2026-12-05T14:51:50.535273+00:00",
   "passed": false
 }

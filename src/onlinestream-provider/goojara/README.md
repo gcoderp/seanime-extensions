@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `goojara`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.5.0` (Upstream CS3 v5)
+- **Version:** `1.6.0` (Upstream CS3 v6)
 - **Language:** `en`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `1db429ad50bc821dc280fd119a7670dba2b890788a3b066e38dda96cf001fd7c`
+- **CS3 SHA-256:** `397abda6c39ec0ac7785914d39ebbf9ffa3b126ad18f0b3ffe423ddcb5c43c46`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

@@ -4,8 +4,8 @@
   "original_author": "Abodabodd",
   "original_repository": "https://github.com/Abodabodd/re-3arabi",
   "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/AnimeRift.cs3",
-  "original_version": 2,
-  "sha256_checksum": "12863cdfb62b4bd57f0d8bf12d80733805cf5c281b6c5ede45c145864f0cc08c",
+  "original_version": 3,
+  "sha256_checksum": "5f3f44990d0ac7cd750773b5a971595ed393083bd1575fcae73501db208bf2de",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:32:30.028602+00:00",
+  "conversion_timestamp": "2026-12-05T14:52:19.342205+00:00",
   "passed": false
 }

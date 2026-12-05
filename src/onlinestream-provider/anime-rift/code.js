@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://gateway.embrassme.top";
-        this.mirrorDomains = ["https://gateway.embrassme.top", "https://gateway.embrassme.top/api/v4"];
-        this.defaultHeaders = { "Referer": "https://gateway.embrassme.top/" };
+        this.mainUrl = "https://gateway.kindlewick.xyz";
+        this.mirrorDomains = ["https://gateway.kindlewick.xyz", "https://gateway.kindlewick.xyz/api/v5", "https://gateway.kindlewick.xyz/api/v5/auth/register/device?restore_session=1", "https://gateway.kindlewick.xyz/api/v5/library/details"];
+        this.defaultHeaders = { "Referer": "https://gateway.kindlewick.xyz/" };
     }
     getSettings() {
         return {

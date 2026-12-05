@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fibwatch.cs3",
   "original_version": 15,
-  "sha256_checksum": "db9f969250c601a6d6208852d134a3bb5e42c3bfc0e956080bb54e39578fbb2d",
+  "sha256_checksum": "86d2359146f7754e9a0986cda95eb343d764180946ee60cf42cf3353fbba3466",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:31:31.392794+00:00",
+  "conversion_timestamp": "2026-12-05T14:51:11.185709+00:00",
   "passed": false
 }

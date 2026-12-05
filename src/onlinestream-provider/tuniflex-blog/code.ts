@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://ttunflix.blogspot.com";
-    private mirrorDomains: string[] = ["https://ttunflix.blogspot.com", "https://ttunflix.blogspot.com"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://ttunflix.blogspot.com/"};
+    private mainUrl: string = "https://tunflixmovie.blogspot.com";
+    private mirrorDomains: string[] = ["https://tunflixmovie.blogspot.com", "https://ttunflix.blogspot.com", "https://tunflixmovie.blogspot.com", "https://tunflixmovie.blogspot.com"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://tunflixmovie.blogspot.com/"};
 
     getSettings(): Settings {
         return {
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "a[href*=\"/p/\"]";
+        const itemSelector = ".post-body a[href*=\"/p/\"]";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,7 +495,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "ul.episodes li a, div.eplister ul li a, .ep-item a, a.ep-link";
+        const epSelector = "a[href*=\"/p/\"]:not([href*=\"about-us\"]):not([href*=\"dmca\"])";
         const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {

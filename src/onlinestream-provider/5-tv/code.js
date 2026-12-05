@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://new61.5tv.lol";
-        this.mirrorDomains = ["https://new61.5tv.lol", "https://new61.5tv.lol"];
-        this.defaultHeaders = { "Referer": "https://new61.5tv.lol/" };
+        this.mainUrl = "https://5tv.rest";
+        this.mirrorDomains = ["https://5tv.rest", "https://5tv.rest"];
+        this.defaultHeaders = { "Referer": "https://5tv.rest/" };
     }
     getSettings() {
         return {

@@ -9,7 +9,7 @@
     "RowdyRushya,Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "ba405e0786e1eb85e1327467c745dbae3d49dc449312ffa15a6c3982f59f1558",
+  "cs3Sha256": "8f0ea748b0729b35bdb00c291835f18f7b589394c9a987b5e856a6f4473cf530",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-04T06:32:13.863195+00:00"
+  "convertedAt": "2026-12-05T14:52:01.901909+00:00"
 }

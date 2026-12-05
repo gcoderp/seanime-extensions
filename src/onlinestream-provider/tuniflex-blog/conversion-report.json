@@ -4,8 +4,8 @@
   "original_author": "Abodabodd",
   "original_repository": "https://github.com/Abodabodd/re-3arabi",
   "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/TuniflexBlog.cs3",
-  "original_version": 2,
-  "sha256_checksum": "01f4cc4c73eb0a7e84809cca3dd0abdfae1833240976c2eb25c8083cd0336534",
+  "original_version": 4,
+  "sha256_checksum": "ef58a260d9e8e4f3871aaa19b746f8f4c62e314b5a6d498905137e39d03ccdde",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:32:48.378554+00:00",
+  "conversion_timestamp": "2026-12-05T14:52:38.460512+00:00",
   "passed": false
 }

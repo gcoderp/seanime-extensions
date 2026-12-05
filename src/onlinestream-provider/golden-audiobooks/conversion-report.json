@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/GoldenAudiobooks.cs3",
   "original_version": 1,
-  "sha256_checksum": "9791f3fd74be214608fa4766962922536c9a8ee525137b2ccedd73bcc1baf75a",
+  "sha256_checksum": "a52729f1af5b7aac265b3ea1867251b706bc3a7879bfe0a52ecb25534f1ea1fa",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:31:33.588961+00:00",
+  "conversion_timestamp": "2026-12-05T14:51:13.794916+00:00",
   "passed": false
 }

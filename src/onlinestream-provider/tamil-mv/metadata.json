@@ -1,0 +1,21 @@
+{
+  "extensionId": "tamil-mv",
+  "originalPluginName": "TamilMV",
+  "originalInternalName": "TamilMV",
+  "originalVersion": 2,
+  "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
+  "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+  "originalAuthors": [
+    "Phisher98"
+  ],
+  "license": "UNKNOWN",
+  "cs3Sha256": "79686c97e19400be0f58f5d0ca19a133f7f0cb89f8b3c4b5c2003c27b1b1b507",
+  "converterVersion": "2.6.0",
+  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
+  "validationStatus": "NEEDS_REVIEW",
+  "liveTestStatus": "NOT_RUN",
+  "reviewReasons": [
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+  ],
+  "convertedAt": "2026-12-05T14:51:55.364254+00:00"
+}

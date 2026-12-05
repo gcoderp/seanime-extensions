@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `5-tv`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.2.0` (Upstream CS3 v2)
+- **Version:** `1.3.0` (Upstream CS3 v3)
 - **Language:** `ar`
 - **Original Author(s):** Abodabodd
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `581ad6f054700bdbad0cf8b1eab1cf5106584c114ddf5394be87563fb152213d`
+- **CS3 SHA-256:** `c6a3061cac406cc259c82996c07bcff9a8737e73228437832a67b799eb26009b`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

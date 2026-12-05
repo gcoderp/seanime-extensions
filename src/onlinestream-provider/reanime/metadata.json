@@ -9,7 +9,7 @@
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "7cf9fe95c347674b05ddbad0969844e31558fb375ed21701a0a9170a16102517",
+  "cs3Sha256": "c8106b86d118b189fc505347e9824c7027b00cd22572a3bd3955a27227bfcae4",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-04T06:32:01.898627+00:00"
+  "convertedAt": "2026-12-05T14:51:47.679545+00:00"
 }

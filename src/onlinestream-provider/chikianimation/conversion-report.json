@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Chikianimation.cs3",
   "original_version": 2,
-  "sha256_checksum": "a570db57d0c371675473e4c5960ba87e1ca6298fff43ef063b87e39d1d380ff9",
+  "sha256_checksum": "1d17786cc3ccdd74807ae35e5be24946e2f8a3f51d3be8d0441b0fbb541f11d1",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:31:24.622369+00:00",
+  "conversion_timestamp": "2026-12-05T14:51:03.308006+00:00",
   "passed": false
 }

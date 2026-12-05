@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://ttunflix.blogspot.com";
-        this.mirrorDomains = ["https://ttunflix.blogspot.com", "https://ttunflix.blogspot.com"];
-        this.defaultHeaders = { "Referer": "https://ttunflix.blogspot.com/" };
+        this.mainUrl = "https://tunflixmovie.blogspot.com";
+        this.mirrorDomains = ["https://tunflixmovie.blogspot.com", "https://ttunflix.blogspot.com", "https://tunflixmovie.blogspot.com", "https://tunflixmovie.blogspot.com"];
+        this.defaultHeaders = { "Referer": "https://tunflixmovie.blogspot.com/" };
     }
     getSettings() {
         return {
@@ -405,7 +405,7 @@ class Provider {
         const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(searchPath, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
-        const itemSelector = "a[href*=\"/p/\"]";
+        const itemSelector = ".post-body a[href*=\"/p/\"]";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results = [];
         $(itemSelector).each((_, el) => {
@@ -458,7 +458,7 @@ class Provider {
         const { text: html } = await CsCompat.fetchWithMirrorFallback(targetUrl, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
         const episodes = [];
-        const epSelector = "ul.episodes li a, div.eplister ul li a, .ep-item a, a.ep-link";
+        const epSelector = "a[href*=\"/p/\"]:not([href*=\"about-us\"]):not([href*=\"dmca\"])";
         const epNumSelector = ".epl-num, .ep-num";
         $(epSelector).each((idx, el) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";

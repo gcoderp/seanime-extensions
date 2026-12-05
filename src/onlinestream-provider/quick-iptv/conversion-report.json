@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/QuickIPTV.cs3",
   "original_version": 8,
-  "sha256_checksum": "0051e0806deb2063c0b41b02bf9184cf7b8d214abe48c53c677e39f2e340de7e",
+  "sha256_checksum": "9f97bacb95a6a3251b63c1e8d96290eb434349633cdb34a0e604fa9fb43e83d9",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:32:00.386700+00:00",
+  "conversion_timestamp": "2026-12-05T14:51:46.012573+00:00",
   "passed": false
 }

@@ -2,14 +2,14 @@
   "extensionId": "kisskh-provider",
   "originalPluginName": "KisskhProvider",
   "originalInternalName": "KisskhProvider",
-  "originalVersion": 25,
+  "originalVersion": 26,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98,Hexated,Peerless"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "7dc0ea1f4dfd3ae40975b2c29a556d9836c2e24d45e874034360bdffed17abcf",
+  "cs3Sha256": "a668c47ab1edee637d37fa6b42d02050474c46651301fc4e106da66ba7c7b3ec",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-04T06:31:44.667821+00:00"
+  "convertedAt": "2026-12-05T14:51:26.904295+00:00"
 }

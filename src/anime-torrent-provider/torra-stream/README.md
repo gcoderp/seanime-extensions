@@ -5,11 +5,11 @@ Automatically converted Seanime `anime-torrent-provider` extension from Cloudstr
 ## Overview
 - **Extension ID:** `torra-stream`
 - **Provider Type:** `anime-torrent-provider`
-- **Version:** `1.101.0` (Upstream CS3 v101)
+- **Version:** `1.102.0` (Upstream CS3 v102)
 - **Language:** `en`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `73b1b551c4b4d554fa4278fc315a837a7c7e5511a8093739a25fd91b1e64e6f1`
+- **CS3 SHA-256:** `2432f4bb93af20baf76b055f8242a004960926c1c2bc5a6482acb428c17a55cd`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

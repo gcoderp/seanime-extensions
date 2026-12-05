@@ -2,14 +2,14 @@
   "extensionId": "kimera",
   "originalPluginName": "Kimera",
   "originalInternalName": "Kimera",
-  "originalVersion": 1,
+  "originalVersion": 2,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kimera.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "e2fd488657da8529134b99b945a470f8724eff79fdd2c8c9a64c7ff7518516b8",
+  "cs3Sha256": "37dbbb138f58401b883d55cbc9ed49b66aa96e8a79c4669e465d657101df5ffa",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-04T06:31:43.922594+00:00"
+  "convertedAt": "2026-12-05T14:51:26.112192+00:00"
 }

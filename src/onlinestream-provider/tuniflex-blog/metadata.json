@@ -2,14 +2,14 @@
   "extensionId": "tuniflex-blog",
   "originalPluginName": "TuniflexBlog",
   "originalInternalName": "TuniflexBlog",
-  "originalVersion": 2,
+  "originalVersion": 4,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/TuniflexBlog.cs3",
   "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
   "originalAuthors": [
     "Abodabodd"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "01f4cc4c73eb0a7e84809cca3dd0abdfae1833240976c2eb25c8083cd0336534",
+  "cs3Sha256": "ef58a260d9e8e4f3871aaa19b746f8f4c62e314b5a6d498905137e39d03ccdde",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-04T06:32:49.135804+00:00"
+  "convertedAt": "2026-12-05T14:52:39.261704+00:00"
 }

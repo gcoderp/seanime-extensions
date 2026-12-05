@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topstreamfilm.cs3",
   "original_version": 9,
-  "sha256_checksum": "56e5f4fc4560e5c572a5c7bdeff69195c2926a16d5683f40638569e50966bd08",
+  "sha256_checksum": "a1e344814e011f7a759e98b9cf6588a28c241e2d0cda947bad10909b928c01ba",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-04T06:32:10.692801+00:00",
+  "conversion_timestamp": "2026-12-05T14:51:58.578085+00:00",
   "passed": false
 }

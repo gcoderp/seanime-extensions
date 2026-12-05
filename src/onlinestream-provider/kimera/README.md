@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `kimera`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.1.0` (Upstream CS3 v1)
+- **Version:** `1.2.0` (Upstream CS3 v2)
 - **Language:** `mx`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `e2fd488657da8529134b99b945a470f8724eff79fdd2c8c9a64c7ff7518516b8`
+- **CS3 SHA-256:** `37dbbb138f58401b883d55cbc9ed49b66aa96e8a79c4669e465d657101df5ffa`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

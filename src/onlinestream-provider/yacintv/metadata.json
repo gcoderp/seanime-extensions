@@ -2,14 +2,14 @@
   "extensionId": "yacintv",
   "originalPluginName": "Yacintv",
   "originalInternalName": "Yacintv",
-  "originalVersion": 5,
+  "originalVersion": 6,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Yacintv.cs3",
   "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
   "originalAuthors": [
     "Abodabodd"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "2f3a0de602e529192061b518d74a5617c0ada7384a1ef73df605cd622219980a",
+  "cs3Sha256": "f25c1ba468fb7b8889a6df4bfef817ebb229653dc18739b47fcbff3f0baa1aec",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-04T06:32:54.157759+00:00"
+  "convertedAt": "2026-12-05T14:52:44.577133+00:00"
 }
