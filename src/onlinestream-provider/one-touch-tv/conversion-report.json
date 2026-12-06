@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OneTouchTV.cs3",
-  "original_version": 6,
-  "sha256_checksum": "3ee74609224a1a23fb3d4299c951ab184b6990639a502e050362ba67b550c99f",
+  "original_version": 7,
+  "sha256_checksum": "5458ad8df4c17106c7e5d399dc4e656999d25b98ec8d0760ffd536236bee6496",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -22,8 +22,7 @@
   "extractor_test_status": "MOCK_PASS",
   "overall_status": "NEEDS_REVIEW",
   "review_reasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
-    "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
   "license_notice": true,
   "known_unsupported_methods": [],
@@ -33,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-05T14:51:40.454732+00:00",
+  "conversion_timestamp": "2026-12-06T14:50:42.932061+00:00",
   "passed": false
 }

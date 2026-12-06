@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Zinkmovies.cs3",
-  "original_version": 18,
-  "sha256_checksum": "04c097e44cf40f03d90475c4c69f177891fbbbf4a81761ccbe4633b1dcbcde94",
+  "original_version": 21,
+  "sha256_checksum": "1d0f63d7b8aad99f8cb8acde03b6af06e58a0a9de5ec0f6cfbfc83e359c0b3f5",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-05T14:52:06.796134+00:00",
+  "conversion_timestamp": "2026-12-06T14:51:03.284041+00:00",
   "passed": false
 }

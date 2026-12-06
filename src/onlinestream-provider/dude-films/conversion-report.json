@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3",
-  "original_version": 16,
-  "sha256_checksum": "3ecaa9c8f34c60f633f82954a96bb9931edef49dae1e204d0a284a6ac0cf3eab",
+  "original_version": 17,
+  "sha256_checksum": "dd0d493f0cf679e14422db70713144ea6428cec8fe794046f2573831c8037cb2",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-05T14:51:10.286277+00:00",
+  "conversion_timestamp": "2026-12-06T14:50:20.282087+00:00",
   "passed": false
 }

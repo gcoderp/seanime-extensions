@@ -414,7 +414,7 @@ class Provider {
     getSettings(): Settings {
         return {
             episodeServers: ["default", "vidstreaming", "streamwish", "mp4upload"],
-            supportsDub: true,
+            supportsDub: false,
         };
     }
 
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "div.film_list-wrap div.flw-item, article.bs, ul.items li, .result-item";
+        const itemSelector = ".cloudflare.com";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 

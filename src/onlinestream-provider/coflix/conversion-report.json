@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Coflix.cs3",
-  "original_version": 21,
-  "sha256_checksum": "b053cec33188f203e402ac213fa4e1a3c0d9f4a7796a04140a963ac2c1d84d1c",
+  "original_version": 22,
+  "sha256_checksum": "6ee4b3e4d87526fc9ec6f22e7bf50f63ef3f49ddfcee48d9025d808feac6dbda",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-05T14:51:05.856828+00:00",
+  "conversion_timestamp": "2026-12-06T14:50:17.116995+00:00",
   "passed": false
 }

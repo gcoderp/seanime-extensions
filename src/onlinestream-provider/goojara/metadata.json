@@ -2,14 +2,14 @@
   "extensionId": "goojara",
   "originalPluginName": "Goojara",
   "originalInternalName": "Goojara",
-  "originalVersion": 6,
+  "originalVersion": 7,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Goojara.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "397abda6c39ec0ac7785914d39ebbf9ffa3b126ad18f0b3ffe423ddcb5c43c46",
+  "cs3Sha256": "38075ec5e30093a44602b54f3ebf169a2eb9ccfdc3c76f4ee4dc67e02bc2486a",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-05T14:51:15.350958+00:00"
+  "convertedAt": "2026-12-06T14:50:24.435809+00:00"
 }

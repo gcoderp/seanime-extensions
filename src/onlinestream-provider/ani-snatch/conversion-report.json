@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniSnatch.cs3",
   "original_version": 2,
-  "sha256_checksum": "c07b14004ecc7fe4bc00d840cb26f20e2b2bb3f7cafff6d05e11c8a749bdd07f",
+  "sha256_checksum": "31ac401875a35b0cb23feba1d5ef0ea2d3b070809fade487ae23cbd924598821",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-05T14:50:58.694635+00:00",
+  "conversion_timestamp": "2026-12-06T14:50:11.434643+00:00",
   "passed": false
 }

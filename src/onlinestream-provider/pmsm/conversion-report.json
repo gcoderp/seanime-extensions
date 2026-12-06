@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pmsm.cs3",
   "original_version": 10,
-  "sha256_checksum": "b0f6fcc2d0ff1ab07a9802e49ee2f507a8c1fd6251ded8199410c5bac0a1515a",
+  "sha256_checksum": "80cb8774426aa70d3b3d962a39a57cbc09818467f85f3e7aa245ae598ecb2116",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-05T14:51:44.408598+00:00",
+  "conversion_timestamp": "2026-12-06T14:50:45.466749+00:00",
   "passed": false
 }

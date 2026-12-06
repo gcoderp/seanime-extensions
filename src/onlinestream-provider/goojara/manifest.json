@@ -3,7 +3,7 @@
   "name": "Goojara",
   "description": "Movies and Series (Mostly 720p)",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/goojara/manifest.json",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

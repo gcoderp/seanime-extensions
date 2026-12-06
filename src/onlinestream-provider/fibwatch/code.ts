@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "a#fwDownloadBtn, a.hidden-button.buttonDownloadnew, a[href*=url=]";
+        const itemSelector = ".cloudflare.com";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,7 +495,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "a.hidden-button.buttonDownloadnew, a#fwDownloadBtn, a[href*=url=]";
+        const epSelector = "a#fwDownloadBtn, a.hidden-button.buttonDownloadnew, a[href*=url=]";
         const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {

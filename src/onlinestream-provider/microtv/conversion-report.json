@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Microtv.cs3",
   "original_version": 3,
-  "sha256_checksum": "8367e93276b93eabb58e6e450074f4e52bf5b8c8a5ee19d509dcdad814dd749e",
+  "sha256_checksum": "12337f73027fec42e8fcc204ecf7784af00b8597a4a39dbd94795b7f3737ac28",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-05T14:51:30.369697+00:00",
+  "conversion_timestamp": "2026-12-06T14:50:35.448285+00:00",
   "passed": false
 }

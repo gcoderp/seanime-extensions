@@ -3,7 +3,7 @@
   "name": "AnimeDekhoProvider",
   "description": "Includes AnimeDekho,OnePace(DUB,SUB) and HindiSubAnime",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/anime-dekho-provider/manifest.json",
-  "version": "1.73.0",
+  "version": "1.76.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

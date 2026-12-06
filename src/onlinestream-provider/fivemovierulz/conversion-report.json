@@ -4,8 +4,8 @@
   "original_author": "darkdemon, Dilip",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fivemovierulz.cs3",
-  "original_version": 13,
-  "sha256_checksum": "bc918bf654d0144825f08b4793284c6fdaaa4be181a3197456cba9ca528d0933",
+  "original_version": 14,
+  "sha256_checksum": "acd238776ca6a38d2786b344b689878a732d3bae2774e7500645cdb5ac5823d8",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-05T14:51:11.959339+00:00",
+  "conversion_timestamp": "2026-12-06T14:50:21.725932+00:00",
   "passed": false
 }

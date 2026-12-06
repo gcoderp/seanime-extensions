@@ -2,21 +2,20 @@
   "extensionId": "anichi",
   "originalPluginName": "Anichi",
   "originalInternalName": "Anichi",
-  "originalVersion": 32,
+  "originalVersion": 35,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Hexated,Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "ccabd2ca1ea3da73a371eaadab6a9655956c9d2b757b7788fc9a404a32669149",
+  "cs3Sha256": "b725cf9e6b4ed9c15f8c4ff4b852c836490edc4855d4cdf975e5b38bd4738d79",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
   "liveTestStatus": "NOT_RUN",
   "reviewReasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
-    "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-05T14:50:48.005756+00:00"
+  "convertedAt": "2026-12-06T14:50:02.588414+00:00"
 }

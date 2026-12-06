@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pinoymoviepedia.cs3",
   "original_version": 5,
-  "sha256_checksum": "e138cf99bbe383c76521da070e85e0c104e3b7a570106ea7cdefdf6dedb8558b",
+  "sha256_checksum": "0694ece6d83cf6ec4085cb6fa95943d7ba3bb4546f1edcbc663c2306caa910ac",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-05T14:51:42.460396+00:00",
+  "conversion_timestamp": "2026-12-06T14:50:44.260869+00:00",
   "passed": false
 }

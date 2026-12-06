@@ -2,21 +2,20 @@
   "extensionId": "all-movie-land-provider",
   "originalPluginName": "AllMovieLandProvider",
   "originalInternalName": "AllMovieLandProvider",
-  "originalVersion": 26,
+  "originalVersion": 27,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "816d670e382ca905706825b1463d5e448fd9b6b93583697c87c9229e08ab43f5",
+  "cs3Sha256": "d69315b673d3bf6f478f41abb2b80aa21a90f0248f71563922c8e2e4def39da0",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
   "liveTestStatus": "NOT_RUN",
   "reviewReasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
-    "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-05T14:50:47.169486+00:00"
+  "convertedAt": "2026-12-06T14:50:01.778969+00:00"
 }

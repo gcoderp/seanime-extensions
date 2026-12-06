@@ -4,8 +4,8 @@
   "original_author": "Phisher98,Hexated,Peerless",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
-  "original_version": 26,
-  "sha256_checksum": "a668c47ab1edee637d37fa6b42d02050474c46651301fc4e106da66ba7c7b3ec",
+  "original_version": 27,
+  "sha256_checksum": "d92d65a4322f9773eaa393b3ac34f7c4cf835ceb2ddb2c58dc7e2f01de48e365",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -22,8 +22,7 @@
   "extractor_test_status": "MOCK_PASS",
   "overall_status": "NEEDS_REVIEW",
   "review_reasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
-    "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
   "license_notice": true,
   "known_unsupported_methods": [],
@@ -33,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-05T14:51:26.113403+00:00",
+  "conversion_timestamp": "2026-12-06T14:50:32.244502+00:00",
   "passed": false
 }

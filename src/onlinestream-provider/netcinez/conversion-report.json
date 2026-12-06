@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Netcinez.cs3",
   "original_version": 5,
-  "sha256_checksum": "ffdbc4bf4a1da1be81c6ba6bf27ff6899968d7bd1fe48d53a9cad1f0938db9cb",
+  "sha256_checksum": "c113ef60fc576aeb51ba4a5fc5e5095cfa6486074e6872f3b1e4967cb3a0e15b",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-05T14:51:37.173775+00:00",
+  "conversion_timestamp": "2026-12-06T14:50:40.245530+00:00",
   "passed": false
 }

@@ -2,14 +2,14 @@
   "extensionId": "cinefreak",
   "originalPluginName": "Cinefreak",
   "originalInternalName": "Cinefreak",
-  "originalVersion": 37,
+  "originalVersion": 40,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "0468d2a50f4a81bf8893f2971fafbd0f64960adbb541830b94b248881a4e3c1d",
+  "cs3Sha256": "8c118154019e596566d32cfe9c8137f2d4b692fab99ceb44bd2d872151855279",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-05T14:51:04.943119+00:00"
+  "convertedAt": "2026-12-06T14:50:16.333780+00:00"
 }

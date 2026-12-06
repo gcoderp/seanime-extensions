@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `coflix`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.21.0` (Upstream CS3 v21)
+- **Version:** `1.22.0` (Upstream CS3 v22)
 - **Language:** `fr`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `b053cec33188f203e402ac213fa4e1a3c0d9f4a7796a04140a963ac2c1d84d1c`
+- **CS3 SHA-256:** `6ee4b3e4d87526fc9ec6f22e7bf50f63ef3f49ddfcee48d9025d808feac6dbda`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

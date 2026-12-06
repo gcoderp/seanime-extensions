@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `all-movie-land-provider`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.26.0` (Upstream CS3 v26)
+- **Version:** `1.27.0` (Upstream CS3 v27)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `816d670e382ca905706825b1463d5e448fd9b6b93583697c87c9229e08ab43f5`
+- **CS3 SHA-256:** `d69315b673d3bf6f478f41abb2b80aa21a90f0248f71563922c8e2e4def39da0`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

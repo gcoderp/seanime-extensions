@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/LayarKacaProvider.cs3",
   "original_version": 10,
-  "sha256_checksum": "4cac03b71edf32ebbadd5cd9433164ac33509eb7274d9ce3e1339c71f0c0cf40",
+  "sha256_checksum": "1934c128d0e9cff62bdff31585cecf2f2cfda6739edb1b151aa041a1ee20d95c",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-05T14:51:27.723698+00:00",
+  "conversion_timestamp": "2026-12-06T14:50:33.482969+00:00",
   "passed": false
 }

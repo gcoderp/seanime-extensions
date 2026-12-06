@@ -1,12 +1,12 @@
 [
   {
-    "plugin_name": "Yablom",
-    "original_plugin_id": "Yablom",
-    "original_author": "ByAyzen",
-    "original_repository": "https://github.com/Kraptor123/Cs-Karma",
-    "original_download_url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Yablom.cs3",
-    "original_version": 7,
-    "sha256_checksum": "c99a033b82ff4bfa49d1dbcaff4aba4c0b6978e44de4b9eaa9f912c607a4edf6",
+    "plugin_name": "Dima toon",
+    "original_plugin_id": "dima-toon",
+    "original_author": "Abodabodd",
+    "original_repository": "https://github.com/Abodabodd/re-3arabi",
+    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/dima-toon.cs3",
+    "original_version": 2,
+    "sha256_checksum": "cc92b98d7eb1eac19ef9c450363ec88fc881ad2deb36aa51a93ae48d3ab45b85",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
@@ -32,7 +32,43 @@
     "error_messages": [
       "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
     ],
-    "conversion_timestamp": "2026-12-05T14:54:50.266589+00:00",
+    "conversion_timestamp": "2026-12-06T14:51:18.994354+00:00",
+    "passed": false
+  },
+  {
+    "plugin_name": "StreamingCommunity",
+    "original_plugin_id": "StreamingCommunity",
+    "original_author": "doGior",
+    "original_repository": "https://github.com/doGior/doGiorsHadEnough",
+    "original_download_url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/StreamingCommunity.cs3",
+    "original_version": 35,
+    "sha256_checksum": "c2b781eac5c6ee78de744b83c8f61c06c390e3eba35b01775f4ac519a1f8e971",
+    "license_spdx": "UNKNOWN",
+    "detected_provider_type": "onlinestream-provider",
+    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
+    "source_recovery_status": "RECOVERED",
+    "decompilation_status": "BINARY_DEX_IR_OK",
+    "kotlin_reconstruction_status": "SUCCESS",
+    "translation_status": "SUCCESS",
+    "typescript_compilation_status": "SUCCESS",
+    "seanime_compatibility_status": "FAIL",
+    "js_parse_status": "PASS",
+    "live_test_status": "NOT_RUN",
+    "search_test_status": "FAIL",
+    "episode_test_status": "FAIL",
+    "extractor_test_status": "FAIL",
+    "overall_status": "FAILED",
+    "review_reasons": [],
+    "license_notice": true,
+    "known_unsupported_methods": [],
+    "warnings": [
+      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
+      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
+    ],
+    "error_messages": [
+      "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
+    ],
+    "conversion_timestamp": "2026-12-06T14:52:10.649078+00:00",
     "passed": false
   },
   {
@@ -42,7 +78,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-05T14:56:20.062361+00:00"
+    "conversion_timestamp": "2026-12-06T14:54:26.311512+00:00"
   },
   {
     "plugin_name": "FanStreamGF",
@@ -51,7 +87,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-05T14:56:30.399405+00:00"
+    "conversion_timestamp": "2026-12-06T14:54:34.234887+00:00"
   },
   {
     "plugin_name": "GogoFlixGF",
@@ -60,7 +96,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-05T14:56:30.511545+00:00"
+    "conversion_timestamp": "2026-12-06T14:54:34.328785+00:00"
   },
   {
     "plugin_name": "FrembedGF",
@@ -69,7 +105,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-05T14:56:30.609466+00:00"
+    "conversion_timestamp": "2026-12-06T14:54:34.445094+00:00"
   },
   {
     "plugin_name": "FilmoFlixGF",
@@ -78,7 +114,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-05T14:56:30.719565+00:00"
+    "conversion_timestamp": "2026-12-06T14:54:34.672361+00:00"
   },
   {
     "plugin_name": "MovixGF",
@@ -87,7 +123,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-05T14:56:30.828512+00:00"
+    "conversion_timestamp": "2026-12-06T14:54:34.778155+00:00"
   },
   {
     "plugin_name": "AfterDarkGF",
@@ -96,7 +132,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-05T14:56:30.940971+00:00"
+    "conversion_timestamp": "2026-12-06T14:54:34.891962+00:00"
   },
   {
     "plugin_name": "SadisflixGF",
@@ -105,7 +141,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-05T14:56:31.878090+00:00"
+    "conversion_timestamp": "2026-12-06T14:54:35.720947+00:00"
   },
   {
     "plugin_name": "WookafrGF",
@@ -114,6 +150,6 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-05T14:56:31.967310+00:00"
+    "conversion_timestamp": "2026-12-06T14:54:35.830099+00:00"
   }
 ]
