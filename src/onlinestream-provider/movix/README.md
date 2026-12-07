@@ -8,7 +8,7 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 - **Version:** `1.34.0` (Upstream CS3 v34)
 - **Language:** `fr`
 - **Original Author(s):** ByAyzen
-- **Conversion Strategy:** `STRATEGY_1_GITHUB_SOURCE_RECOVERY`
+- **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
 - **CS3 SHA-256:** `317982039e3373d3ea3521efeee88ff61a452ed6e0b012e29a7d6b3686d16bf5`
 
 ## Installation in Seanime

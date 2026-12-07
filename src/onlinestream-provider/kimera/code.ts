@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Kimera
-// Original Class: ConvertedCloudstreamProvider
-// Strategy Used: STRATEGY_2_JADX_JAVA_AST
+// Original Class: KimeraPlugin
+// Strategy Used: STRATEGY_3_DEX_STRING_IR
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://kimeraweb.com";
-    private mirrorDomains: string[] = ["https://kimeraweb.com", "https://kimeraweb.com"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://kimeraweb.com/"};
+    private mainUrl: string = "https://api.tmdb.org";
+    private mirrorDomains: string[] = ["https://api.tmdb.org", "https://api.tmdb.org/3", "https://api.tmdb.org/3", "https://api.tmdb.org/3/search"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://api.tmdb.org/"};
 
     getSettings(): Settings {
         return {

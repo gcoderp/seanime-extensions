@@ -2,18 +2,20 @@
   "extensionId": "show-box",
   "originalPluginName": "ShowBox",
   "originalInternalName": "ShowBox",
-  "originalVersion": 25,
+  "originalVersion": 26,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "7a8d23361601fb36d98af1f5d59e40892d75e402034a87ddaaa672c580c93e52",
+  "cs3Sha256": "1df104516b17edd6dd62d688c667cecb4ebeb38129b2cf5474c87649a8947bcb",
   "converterVersion": "2.6.0",
-  "conversionStrategy": "STRATEGY_2_JADX_JAVA_AST",
-  "validationStatus": "SUCCESS",
+  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
+  "validationStatus": "NEEDS_REVIEW",
   "liveTestStatus": "NOT_RUN",
-  "reviewReasons": [],
-  "convertedAt": "2026-12-07T12:34:05.974911+00:00"
+  "reviewReasons": [
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+  ],
+  "convertedAt": "2026-12-07T17:47:13.127079+00:00"
 }
