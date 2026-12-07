@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: MovieNestBD
-// Original Class: MovieNestBDPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: ConvertedCloudstreamProvider
+// Strategy Used: STRATEGY_2_JADX_JAVA_AST
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,20 +407,20 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://api.tmdb.org";
-    private mirrorDomains: string[] = ["https://api.tmdb.org", "https://api.tmdb.org/3", "https://api.tmdb.org/3", "https://api.tmdb.org/3/find"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://api.tmdb.org/"};
+    private mainUrl: string = "https://xcloud.lol";
+    private mirrorDomains: string[] = ["https://xcloud.lol", "https://xcloud.lol"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://xcloud.lol/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["dood", "filemoon", "mp4upload", "streamtape", "streamwish", "vidhide", "voe"],
+            episodeServers: ["streamtape", "filemoon", "mp4upload", "streamwish", "vidhide", "voe", "dood"],
             supportsDub: false,
         };
     }
 
     private async searchSite(query: string): Promise<SearchResult[]> {
         const queryEncoded = encodeURIComponent((query || "").trim());
-        const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
+        const searchPath = "/search?q={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(
             searchPath,
             this.mirrorDomains,
@@ -428,8 +428,8 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = ".cloudflare.com";
-        const titleSelector = "h3 a, .film-name a, .title, a";
+        const itemSelector = "script[type=application/ld+json]";
+        const titleSelector = "a.movie-card";
         const results: SearchResult[] = [];
 
         $(itemSelector).each((_: number, el: GojaDocElement) => {
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "a.download-btn-action, a[class*=download-btn], a.button";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epSelector = "script[type=application/ld+json]";
+        const epNumSelector = "iframe";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
@@ -529,7 +529,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const serverSelector = "iframe[src], div.server-item[data-embed], a[data-video], source[src]";
+        const serverSelector = "a.movie-card";
         const candidateEmbeds: string[] = [];
 
         $(serverSelector).each((_: number, el: GojaDocElement) => {
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "dood";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "streamtape";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

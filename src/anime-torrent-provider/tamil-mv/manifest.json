@@ -1,0 +1,15 @@
+{
+  "id": "tamil-mv",
+  "name": "TamilMV",
+  "description": "Tamil, Telugu, Hindi, Malayalam, Kannada & English movies (direct stream / magnet / torrent)",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/anime-torrent-provider/tamil-mv/manifest.json",
+  "version": "1.2.0",
+  "author": "Phisher98",
+  "type": "anime-torrent-provider",
+  "language": "typescript",
+  "lang": "ta",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/anime-torrent-provider/tamil-mv/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_2_JADX_JAVA_AST; validation status SUCCESS.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/anime-torrent-provider/tamil-mv/code.js",
+  "icon": "https://www.1tamilmv.fr/uploads/monthly_2026_04/logo.png.a2fe3a46dd23c8b4b3798642925294b9.png"
+}

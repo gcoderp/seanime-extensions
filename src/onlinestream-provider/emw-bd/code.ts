@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: EmwBD
-// Original Class: EmwBDPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: ConvertedCloudstreamProvider
+// Strategy Used: STRATEGY_2_JADX_JAVA_AST
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,20 +407,20 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://lulustream.com";
-    private mirrorDomains: string[] = ["https://lulustream.com", "https://lulustream.com", "https://lulustream.com/e"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://lulustream.com/"};
+    private mainUrl: string = "https://ecloud.my.id";
+    private mirrorDomains: string[] = ["https://ecloud.my.id", "https://ecloud.my.id"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://ecloud.my.id/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["dood", "vidhide"],
+            episodeServers: ["vidhide", "dood"],
             supportsDub: true,
         };
     }
 
     private async searchSite(query: string): Promise<SearchResult[]> {
         const queryEncoded = encodeURIComponent((query || "").trim());
-        const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
+        const searchPath = "/wp-json/wp/v2/posts?search={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(
             searchPath,
             this.mirrorDomains,
@@ -429,7 +429,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const itemSelector = "#actual-download-buttons a[href], a[data-track][href]";
-        const titleSelector = "h3 a, .film-name a, .title, a";
+        const titleSelector = "a.next.page-numbers, link[rel=next], .nav-links a.next";
         const results: SearchResult[] = [];
 
         $(itemSelector).each((_: number, el: GojaDocElement) => {
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = ".content h3, .title";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epSelector = "#actual-download-buttons a[href], a[data-track][href]";
+        const epNumSelector = "#toxcloud-watch-btn";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
@@ -529,7 +529,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const serverSelector = "iframe[src], div.server-item[data-embed], a[data-video], source[src]";
+        const serverSelector = "#actual-download-buttons a[href], a[data-track][href]";
         const candidateEmbeds: string[] = [];
 
         $(serverSelector).each((_: number, el: GojaDocElement) => {
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "dood";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "vidhide";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

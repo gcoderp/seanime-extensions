@@ -8,10 +8,10 @@
   "sha256_checksum": "d3d32cb496f62a8422c99658f608a725590b79cd5dbf64e950e9d8c3b9b9470e",
   "license_spdx": "GPL-3.0",
   "detected_provider_type": "onlinestream-provider",
-  "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
-  "source_recovery_status": "RECOVERED",
-  "decompilation_status": "BINARY_DEX_IR_OK",
-  "kotlin_reconstruction_status": "SUCCESS",
+  "strategy": "STRATEGY_2_JADX_JAVA_AST",
+  "source_recovery_status": "DEX_FALLBACK",
+  "decompilation_status": "JADX_OK",
+  "kotlin_reconstruction_status": "PARTIAL",
   "translation_status": "SUCCESS",
   "typescript_compilation_status": "SUCCESS",
   "seanime_compatibility_status": "PASS",
@@ -28,6 +28,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-06T14:53:23.213741+00:00",
+  "conversion_timestamp": "2026-12-07T12:50:14.043821+00:00",
   "passed": true
 }

@@ -12,9 +12,9 @@
   "license": "GPL-3.0",
   "cs3Sha256": "0535a7b4e7ee1c8204a3fb2d9f0da73be6987af8925d4a95c94e8b7050bbf247",
   "converterVersion": "2.6.0",
-  "conversionStrategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
+  "conversionStrategy": "STRATEGY_2_JADX_JAVA_AST",
   "validationStatus": "SUCCESS",
   "liveTestStatus": "NOT_RUN",
   "reviewReasons": [],
-  "convertedAt": "2026-12-06T14:53:22.207089+00:00"
+  "convertedAt": "2026-12-07T12:50:11.057320+00:00"
 }

@@ -7,7 +7,7 @@
     ],
     "statuses": [
       "SUCCESS",
-      "NEEDS_REVIEW"
+      "SUCCESS"
     ]
   },
   {
@@ -40,7 +40,7 @@
     ],
     "statuses": [
       "SUCCESS",
-      "NEEDS_REVIEW"
+      "SUCCESS"
     ]
   },
   {
@@ -81,6 +81,17 @@
     "paths": [
       "src/onlinestream-provider/stremio-x",
       "src/anime-torrent-provider/stremio-x"
+    ],
+    "statuses": [
+      "NEEDS_REVIEW",
+      "SUCCESS"
+    ]
+  },
+  {
+    "id": "tamil-mv",
+    "paths": [
+      "src/onlinestream-provider/tamil-mv",
+      "src/anime-torrent-provider/tamil-mv"
     ],
     "statuses": [
       "NEEDS_REVIEW",
