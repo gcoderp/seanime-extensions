@@ -407,13 +407,13 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://gofile.io";
-    private mirrorDomains: string[] = ["https://gofile.io", "https://api.gofile.io", "https://gofile.io"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://gofile.io/"};
+    private mainUrl: string = "https://vtbe.to";
+    private mirrorDomains: string[] = ["https://vtbe.to", "https://vtbe.to"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://vtbe.to/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["default", "vidstreaming", "streamwish", "mp4upload"],
+            episodeServers: ["filemoon", "streamwish", "vidhide"],
             supportsDub: false,
         };
     }
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "default";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "filemoon";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

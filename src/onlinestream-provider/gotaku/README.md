@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `gotaku`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.3.0` (Upstream CS3 v3)
+- **Version:** `1.4.0` (Upstream CS3 v4)
 - **Language:** `en`
 - **Original Author(s):** phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `55df5481c07a38ef5d946693b664047b851f06b9cf44ffe516f88877936a7f25`
+- **CS3 SHA-256:** `3a03f0a9f21c7aeded34f10ca4c1a729f3448f1ce08371f2429e9741ca63558f`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

@@ -2,14 +2,14 @@
   "extensionId": "torra-stream",
   "originalPluginName": "TorraStream",
   "originalInternalName": "TorraStream",
-  "originalVersion": 103,
+  "originalVersion": 104,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "a08d83ab2dce8caff02737ec867198a28291627ce6cd712d44d0a6402ab5def4",
+  "cs3Sha256": "e28cfd6af8438f4cc485edcb97802d34610198e0a7e835bcfb6218e9bcfa3f46",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:20.296269+00:00"
+  "convertedAt": "2026-12-08T17:23:53.784553+00:00"
 }

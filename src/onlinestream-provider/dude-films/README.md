@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `dude-films`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.18.0` (Upstream CS3 v18)
+- **Version:** `1.19.0` (Upstream CS3 v19)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `6bcea162b34b9553ce785fbaab8c7f4df07504d0da6ca5b9aa631ff5ae6e7c5e`
+- **CS3 SHA-256:** `21e1efafc3c5dd5eed05ce84e3f90589bbe884e488207a7706d011f0f5bcff60`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

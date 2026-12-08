@@ -407,13 +407,13 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://api.tmdb.org";
-    private mirrorDomains: string[] = ["https://api.tmdb.org", "https://api.tmdb.org/3", "https://api.tmdb.org/3", "https://api.tmdb.org/3/tv"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://api.tmdb.org/"};
+    private mainUrl: string = "https://fiml4k.fun";
+    private mirrorDomains: string[] = ["https://fiml4k.fun", "https://fiml4k.fun", "https://fiml4k.fun/api/auth/device/code", "https://fiml4k.fun/api/auth/device/poll"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://fiml4k.fun/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["default", "vidstreaming", "streamwish", "mp4upload"],
+            episodeServers: ["filemoon", "streamwish", "vidhide"],
             supportsDub: false,
         };
     }
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = ".cloudflare.com";
+        const itemSelector = ".btn.btn-primary.btn-user.btn-success1.m-1";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,7 +495,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "ul.episodes li a, div.eplister ul li a, .ep-item a, a.ep-link";
+        const epSelector = ".cloudflare.com";
         const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "default";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "filemoon";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

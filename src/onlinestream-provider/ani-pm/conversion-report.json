@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
-  "original_version": 2,
-  "sha256_checksum": "cc9106f010f248a33d682e3adcb4e151bc7a5f85e0f9461ed2fc30e62a3eaf51",
+  "original_version": 3,
+  "sha256_checksum": "faf39c660b582cb1767f787ae28ec9108fe07247f7c4d840559f71095c40511a",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,11 +27,12 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
+    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-07T17:46:42.407595+00:00",
+  "conversion_timestamp": "2026-12-08T17:22:58.416187+00:00",
   "passed": false
 }

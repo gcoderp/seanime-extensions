@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Netcinez.cs3",
-  "original_version": 5,
-  "sha256_checksum": "c113ef60fc576aeb51ba4a5fc5e5095cfa6486074e6872f3b1e4967cb3a0e15b",
+  "original_version": 6,
+  "sha256_checksum": "851ad347647071737b850e2d68e47157df61c56611ce040ceaeae2236bdcc268",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,11 +27,12 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
+    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-07T17:47:05.647263+00:00",
+  "conversion_timestamp": "2026-12-08T17:23:34.350769+00:00",
   "passed": false
 }

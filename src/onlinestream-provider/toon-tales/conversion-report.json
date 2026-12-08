@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
-  "original_version": 5,
-  "sha256_checksum": "f4396437041b902c6bd22cf0eff9456574b2e0afa2cfeec4aa7dd3e8f1050fee",
+  "original_version": 6,
+  "sha256_checksum": "05152311b7eb330441e51d3fc11306074c7978843f50076c9cd4a9ed96f63d6a",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,11 +27,12 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
+    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-07T17:47:18.100373+00:00",
+  "conversion_timestamp": "2026-12-08T17:23:50.230393+00:00",
   "passed": false
 }

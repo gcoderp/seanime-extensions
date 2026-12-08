@@ -2,14 +2,14 @@
   "extensionId": "mass-tamilan-provider",
   "originalPluginName": "MassTamilanProvider",
   "originalInternalName": "MassTamilanProvider",
-  "originalVersion": 9,
+  "originalVersion": 10,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MassTamilanProvider.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98,LikDev-256"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "32a7b446e4115ffd3aebde14e441f6f393ca5496a790cb808b09cb8e2c54f923",
+  "cs3Sha256": "31cca1b6ab536d6b80b05dd60ab30f25c2549039da9e8655af377fa66b5fb77e",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:01.524269+00:00"
+  "convertedAt": "2026-12-08T17:23:28.572494+00:00"
 }

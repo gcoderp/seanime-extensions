@@ -2,14 +2,14 @@
   "extensionId": "animexin",
   "originalPluginName": "Animexin",
   "originalInternalName": "Animexin",
-  "originalVersion": 27,
+  "originalVersion": 28,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "cad466a98d23be6adb016ff2e5729dbe6e91e9252d2006ffa80db20827fb87f0",
+  "cs3Sha256": "1630b62f15e2ec195ee913caf5b1d06ed5a9d6b095f5c0712e9c998ec3669604",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:46:42.387348+00:00"
+  "convertedAt": "2026-12-08T17:22:58.414890+00:00"
 }

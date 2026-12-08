@@ -407,13 +407,13 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://gofile.io";
-    private mirrorDomains: string[] = ["https://gofile.io", "https://api.gofile.io", "https://gofile.io"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://gofile.io/"};
+    private mainUrl: string = "https://vtbe.to";
+    private mirrorDomains: string[] = ["https://vtbe.to", "https://vtbe.to"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://vtbe.to/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["filemoon"],
+            episodeServers: ["filemoon", "streamwish", "vidhide"],
             supportsDub: true,
         };
     }
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = ".cloudflare.com";
+        const itemSelector = ".btn.btn-primary.btn-user.btn-success1.m-1";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,7 +495,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = ".pro-btn-group a";
+        const epSelector = ".cloudflare.com";
         const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {

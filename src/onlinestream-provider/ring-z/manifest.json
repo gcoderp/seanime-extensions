@@ -3,7 +3,7 @@
   "name": "RingZ",
   "description": "Ringz App",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/ring-z/manifest.json",
-  "version": "1.12.0",
+  "version": "1.13.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

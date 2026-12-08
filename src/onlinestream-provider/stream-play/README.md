@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `stream-play`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.741.0` (Upstream CS3 v741)
+- **Version:** `1.743.0` (Upstream CS3 v743)
 - **Language:** `en`
 - **Original Author(s):** Phisher98, Hexated
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `b329b5ba730c137b1894b0156520ac6a4d8776eea3ccd2e1422a6ccb4d0cc47b`
+- **CS3 SHA-256:** `0fe278bd11a5d2acf2d374d2f7fa8d884bdf3d83fb081dc7118c21536668f967`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

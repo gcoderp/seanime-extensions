@@ -4,8 +4,8 @@
   "original_author": "Phisher98,Hexated",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kickassanime.cs3",
-  "original_version": 30,
-  "sha256_checksum": "5354c8b120213dd7d65adb803a5f8c8341cd9255942f21e8d4e9f5284ec52918",
+  "original_version": 31,
+  "sha256_checksum": "86bcd64bddf99929f54b3dde19f2693bc12f422f6f4e051273242ab237c91ee4",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,11 +27,12 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
+    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-07T17:46:58.556204+00:00",
+  "conversion_timestamp": "2026-12-08T17:23:24.311320+00:00",
   "passed": false
 }

@@ -2,14 +2,14 @@
   "extensionId": "piratexplay",
   "originalPluginName": "Piratexplay",
   "originalInternalName": "Piratexplay",
-  "originalVersion": 6,
+  "originalVersion": 7,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Piratexplay.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "6efb052fef611ba8bf3265e12c5cbd60fa408fb2c3f6eb8846c65d686eda21e5",
+  "cs3Sha256": "0ae85c000e485ce53e2e40a6f2d7f283317282cad7e6ff4bd636c2c775218176",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:09.867211+00:00"
+  "convertedAt": "2026-12-08T17:23:40.032374+00:00"
 }

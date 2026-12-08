@@ -4,8 +4,8 @@
   "original_author": "ycngmn",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anizone.cs3",
-  "original_version": 16,
-  "sha256_checksum": "88b760176c43f66ccb3d5a277634eec1c3655f94251bbb65c56fa42f32965285",
+  "original_version": 17,
+  "sha256_checksum": "ce831023a38ec3e5795bcb5cd9b9eb3f5ccc5d0db1e7cdb604c0fed29b9dc95c",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,11 +27,12 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
+    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-07T17:46:44.512772+00:00",
+  "conversion_timestamp": "2026-12-08T17:23:02.263204+00:00",
   "passed": false
 }

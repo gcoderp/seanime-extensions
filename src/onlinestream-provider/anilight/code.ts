@@ -413,7 +413,7 @@ class Provider {
 
     getSettings(): Settings {
         return {
-            episodeServers: ["voe"],
+            episodeServers: ["voe", "filemoon", "streamwish", "vidhide"],
             supportsDub: true,
         };
     }
@@ -495,7 +495,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = ".cloudflare.com";
+        const epSelector = ".btn.btn-primary.btn-user.btn-success1.m-1";
         const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {

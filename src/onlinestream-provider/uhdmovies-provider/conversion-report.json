@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
-  "original_version": 50,
-  "sha256_checksum": "01bdd71d4c1504f9c83a140d206d85786e701bef6d51cc6649055c98b8421be5",
+  "original_version": 51,
+  "sha256_checksum": "3398af483760b94679935f49091273974edc79f05915e50ddefce1f0f57e4e06",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-07T17:47:20.297426+00:00",
+  "conversion_timestamp": "2026-12-08T17:23:53.785748+00:00",
   "passed": false
 }

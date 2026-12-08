@@ -2,14 +2,14 @@
   "extensionId": "chikianimation",
   "originalPluginName": "Chikianimation",
   "originalInternalName": "Chikianimation",
-  "originalVersion": 2,
+  "originalVersion": 3,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Chikianimation.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "cf69f6ae15f056394b85c2d765fc8cb04b43fe881151b9d0f5553b9ce6e83e6a",
+  "cs3Sha256": "408fca2f3d38f535cd244afc8e3f0310344a075aafef1de236bdd5b0a9ca2dc5",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:46:46.064789+00:00"
+  "convertedAt": "2026-12-08T17:23:05.554022+00:00"
 }

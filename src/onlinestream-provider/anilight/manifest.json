@@ -3,7 +3,7 @@
   "name": "Anilight",
   "description": "Anilight Anime Provider",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/anilight/manifest.json",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

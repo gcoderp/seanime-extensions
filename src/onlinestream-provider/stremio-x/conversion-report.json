@@ -4,8 +4,8 @@
   "original_author": "Hexated,phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioX.cs3",
-  "original_version": 31,
-  "sha256_checksum": "683094f2b7a8e350979aafd042223a6533ed1d935fcd4177cb709d6dd8b313ef",
+  "original_version": 32,
+  "sha256_checksum": "34567ac0aef8ebfeda633c139fc49930fc439d824e2329ccfca9022bdc9bc9cc",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,11 +27,12 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
+    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-07T17:47:14.619471+00:00",
+  "conversion_timestamp": "2026-12-08T17:23:46.196650+00:00",
   "passed": false
 }

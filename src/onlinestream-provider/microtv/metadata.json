@@ -2,14 +2,14 @@
   "extensionId": "microtv",
   "originalPluginName": "Microtv",
   "originalInternalName": "Microtv",
-  "originalVersion": 3,
+  "originalVersion": 4,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Microtv.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "12337f73027fec42e8fcc204ecf7784af00b8597a4a39dbd94795b7f3737ac28",
+  "cs3Sha256": "ceb2bfcabb25aa31584591f67f2f398ad6ad884c62a8d9a404c4aba7365a8624",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:02.537025+00:00"
+  "convertedAt": "2026-12-08T17:23:30.040144+00:00"
 }

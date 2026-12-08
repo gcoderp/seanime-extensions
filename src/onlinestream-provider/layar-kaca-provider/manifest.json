@@ -3,7 +3,7 @@
   "name": "LayarKacaProvider",
   "description": "Converted from LayarKacaProvider",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/layar-kaca-provider/manifest.json",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "author": "Hexated,Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

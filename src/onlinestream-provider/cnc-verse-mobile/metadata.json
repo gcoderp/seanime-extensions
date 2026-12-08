@@ -2,20 +2,21 @@
   "extensionId": "cnc-verse-mobile",
   "originalPluginName": "CNC Verse Mobile",
   "originalInternalName": "CNC Verse Mobile",
-  "originalVersion": 14,
+  "originalVersion": 15,
   "originalDownloadUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse Mobile.cs3",
   "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "originalAuthors": [
     "NivinCNC"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "92757725aea5ea0c38ff6df7b0122ec407a1cbc7a2d31eee71c6eadadd62b5f5",
+  "cs3Sha256": "7a68bbe1c984cd73b2c52867a8dba5ca2d67f87861c399e8f67a7908c85cbad0",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
   "liveTestStatus": "NOT_RUN",
   "reviewReasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
+    "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-07T17:48:25.200382+00:00"
+  "convertedAt": "2026-12-08T17:25:30.175762+00:00"
 }

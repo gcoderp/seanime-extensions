@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `quick-iptv`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.8.0` (Upstream CS3 v8)
+- **Version:** `1.9.0` (Upstream CS3 v9)
 - **Language:** `en`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `da841c6446bda31df4ca6a0e6b540de64c0632ffc68a75b228113af2be7097cc`
+- **CS3 SHA-256:** `530fe8239360d515b468d5140e0b9722b433590e4b7238a506253e668de4ca0f`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

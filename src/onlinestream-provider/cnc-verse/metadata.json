@@ -2,14 +2,14 @@
   "extensionId": "cnc-verse",
   "originalPluginName": "CNC Verse",
   "originalInternalName": "CNC Verse",
-  "originalVersion": 116,
+  "originalVersion": 117,
   "originalDownloadUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse.cs3",
   "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "originalAuthors": [
     "NivinCNC"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "66278a65fac657e57c11d37121ac448f0276f850d80dd4dabf471eb4e0f330cd",
+  "cs3Sha256": "7163e5cf6c0653b796af364045e86fcb075ec2d532dca502aeba1d9040aae7e6",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-07T17:48:24.648026+00:00"
+  "convertedAt": "2026-12-08T17:25:29.418622+00:00"
 }

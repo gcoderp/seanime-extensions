@@ -390,13 +390,13 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://gofile.io";
-        this.mirrorDomains = ["https://gofile.io", "https://api.gofile.io", "https://gofile.io"];
-        this.defaultHeaders = { "Referer": "https://gofile.io/" };
+        this.mainUrl = "https://vtbe.to";
+        this.mirrorDomains = ["https://vtbe.to", "https://vtbe.to"];
+        this.defaultHeaders = { "Referer": "https://vtbe.to/" };
     }
     getSettings() {
         return {
-            episodeServers: ["filemoon"],
+            episodeServers: ["filemoon", "streamwish", "vidhide"],
             supportsDub: true,
         };
     }
@@ -405,7 +405,7 @@ class Provider {
         const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(searchPath, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
-        const itemSelector = ".cloudflare.com";
+        const itemSelector = ".btn.btn-primary.btn-user.btn-success1.m-1";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results = [];
         $(itemSelector).each((_, el) => {
@@ -458,7 +458,7 @@ class Provider {
         const { text: html } = await CsCompat.fetchWithMirrorFallback(targetUrl, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
         const episodes = [];
-        const epSelector = ".pro-btn-group a";
+        const epSelector = ".cloudflare.com";
         const epNumSelector = ".epl-num, .ep-num";
         $(epSelector).each((idx, el) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";

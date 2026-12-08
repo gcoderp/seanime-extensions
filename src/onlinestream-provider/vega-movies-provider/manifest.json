@@ -3,7 +3,7 @@
   "name": "VegaMoviesProvider",
   "description": "VegaMovies and Rogmovies: Bollywood, Hollywood, dubbed movies, series, anime and K-dramas",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/vega-movies-provider/manifest.json",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": "megix, NivinCNC",
   "type": "onlinestream-provider",
   "language": "typescript",

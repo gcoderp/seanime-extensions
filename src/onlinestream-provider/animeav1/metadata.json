@@ -2,14 +2,14 @@
   "extensionId": "animeav1",
   "originalPluginName": "Animeav1",
   "originalInternalName": "Animeav1",
-  "originalVersion": 12,
+  "originalVersion": 13,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animeav1.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "e249e9609380cc61eee32bd6da19e3a5112cbaadf6658b9f743f7325e5814ea5",
+  "cs3Sha256": "4badcd1c8d13001dc11f5ebff48c569b6015dbf728bfe724962aa7dd6351293e",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:46:38.289574+00:00"
+  "convertedAt": "2026-12-08T17:22:51.526840+00:00"
 }

@@ -2,14 +2,14 @@
   "extensionId": "kisskh-provider",
   "originalPluginName": "KisskhProvider",
   "originalInternalName": "KisskhProvider",
-  "originalVersion": 27,
+  "originalVersion": 28,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98,Hexated,Peerless"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "d92d65a4322f9773eaa393b3ac34f7c4cf835ceb2ddb2c58dc7e2f01de48e365",
+  "cs3Sha256": "c7a639605180797a667f63e23101e0aead6d5fb88294c93fd7a904a742311943",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:00.087259+00:00"
+  "convertedAt": "2026-12-08T17:23:26.404570+00:00"
 }

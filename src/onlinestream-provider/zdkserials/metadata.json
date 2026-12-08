@@ -2,14 +2,14 @@
   "extensionId": "zdkserials",
   "originalPluginName": "ZDKSerials",
   "originalInternalName": "ZDKSerials",
-  "originalVersion": 2,
+  "originalVersion": 3,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ZDKSerials.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "f2e5c9b24ba275d7389bf77903414c8a7081fa9d8a821f315597b7c328fbc99b",
+  "cs3Sha256": "948cd47601285c3af7104fa9ae42cedf27e11e46db1e0898be6591b32fa6528c",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:24.479616+00:00"
+  "convertedAt": "2026-12-08T17:24:00.387160+00:00"
 }

@@ -3,7 +3,7 @@
   "name": "MovieBoxProviderIN",
   "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/movie-box-provider-in/manifest.json",
-  "version": "1.57.0",
+  "version": "1.58.0",
   "author": "NivinCNC",
   "type": "onlinestream-provider",
   "language": "typescript",

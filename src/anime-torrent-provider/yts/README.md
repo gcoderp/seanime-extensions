@@ -5,11 +5,11 @@ Automatically converted Seanime `anime-torrent-provider` extension from Cloudstr
 ## Overview
 - **Extension ID:** `yts`
 - **Provider Type:** `anime-torrent-provider`
-- **Version:** `1.12.0` (Upstream CS3 v12)
+- **Version:** `1.13.0` (Upstream CS3 v13)
 - **Language:** `en`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `b13c76351f27b500349d3c90f11ffe45b7c61a96b1427aca67292cd6f927a7b0`
+- **CS3 SHA-256:** `5e61d45dd260471e9ae48655f5df368dde6b2dcce55d8d3b521d673c7a5ad695`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

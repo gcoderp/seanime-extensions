@@ -3,7 +3,7 @@
   "name": "MassTamilanProvider",
   "description": "Indian Multi-language Music Provider",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/mass-tamilan-provider/manifest.json",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "author": "Phisher98,LikDev-256",
   "type": "onlinestream-provider",
   "language": "typescript",

@@ -2,14 +2,14 @@
   "extensionId": "istream-flare",
   "originalPluginName": "IStreamFlare",
   "originalInternalName": "IStreamFlare",
-  "originalVersion": 11,
+  "originalVersion": 12,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "b86a01d20ada8c3afc260b4d91f85629b01f5060573fe9c536bed00b52aef3ff",
+  "cs3Sha256": "ad964d007b6433b01fcecdef2eb2592b14b9c588f7bf1ccf5412372b2a46abaf",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:46:57.522988+00:00"
+  "convertedAt": "2026-12-08T17:23:22.912102+00:00"
 }

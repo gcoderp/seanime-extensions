@@ -3,7 +3,7 @@
   "name": "Ultima",
   "description": "The ultimate all-in-one home screen: mix sections from all your extensions, smart rows (Trending Everywhere, Fresh, Surprise Me), unified ranked search, section health, cloud sync and watch party",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/ultima/manifest.json",
-  "version": "1.76.0",
+  "version": "1.77.0",
   "author": "RowdyRushya,Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

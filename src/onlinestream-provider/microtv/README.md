@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `microtv`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.3.0` (Upstream CS3 v3)
+- **Version:** `1.4.0` (Upstream CS3 v4)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `12337f73027fec42e8fcc204ecf7784af00b8597a4a39dbd94795b7f3737ac28`
+- **CS3 SHA-256:** `ceb2bfcabb25aa31584591f67f2f398ad6ad884c62a8d9a404c4aba7365a8624`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

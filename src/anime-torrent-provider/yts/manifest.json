@@ -3,7 +3,7 @@
   "name": "YTS",
   "description": "YTS Movies 4K Support (Torrent)",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/anime-torrent-provider/yts/manifest.json",
-  "version": "1.12.0",
+  "version": "1.13.0",
   "author": "Phisher98",
   "type": "anime-torrent-provider",
   "language": "typescript",

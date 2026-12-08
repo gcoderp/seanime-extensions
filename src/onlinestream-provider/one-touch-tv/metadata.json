@@ -2,14 +2,14 @@
   "extensionId": "one-touch-tv",
   "originalPluginName": "OneTouchTV",
   "originalInternalName": "OneTouchTV",
-  "originalVersion": 7,
+  "originalVersion": 8,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OneTouchTV.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "5458ad8df4c17106c7e5d399dc4e656999d25b98ec8d0760ffd536236bee6496",
+  "cs3Sha256": "62de1bbb8c5706cf4e8a26db38c6df35d3f321317d002e9bfc59dc74f774fcdd",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:08.220248+00:00"
+  "convertedAt": "2026-12-08T17:23:37.925403+00:00"
 }

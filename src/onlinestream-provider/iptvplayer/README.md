@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `iptvplayer`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.10.0` (Upstream CS3 v10)
+- **Version:** `1.11.0` (Upstream CS3 v11)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98,Adippe
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `10463aa366e47715abf892c0da4e616df9c891cb94d933a3aa8289fa437b80d1`
+- **CS3 SHA-256:** `88ec72eb2802d5aaebf5d21b2fb5776aa4f9a94bfc9c9828fcff1a5760ef26cb`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

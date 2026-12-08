@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `kickassanime`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.30.0` (Upstream CS3 v30)
+- **Version:** `1.31.0` (Upstream CS3 v31)
 - **Language:** `en`
 - **Original Author(s):** Phisher98,Hexated
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `5354c8b120213dd7d65adb803a5f8c8341cd9255942f21e8d4e9f5284ec52918`
+- **CS3 SHA-256:** `86bcd64bddf99929f54b3dde19f2693bc12f422f6f4e051273242ab237c91ee4`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `public-sports-iptv`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.5.0` (Upstream CS3 v5)
+- **Version:** `1.6.0` (Upstream CS3 v6)
 - **Language:** `en`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `d532768de344e69674546da8285c0b70e7aa26dad771630ce63904bcf68021f4`
+- **CS3 SHA-256:** `eccb9a29ba86d3d8c5adcbcf600aa5ddfb7e8284678594166789319b9602acbd`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

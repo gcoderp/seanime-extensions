@@ -2,14 +2,14 @@
   "extensionId": "kartoons",
   "originalPluginName": "Kartoons",
   "originalInternalName": "Kartoons",
-  "originalVersion": 17,
+  "originalVersion": 18,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kartoons.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "c91ddb1fc314e1460081a45a9508d6573755b590822ef4d0ba9d916d32086cef",
+  "cs3Sha256": "17d7e9b3ee64f6e51868d8a75019f20e45a5fc7c4a67da34692691eaffe9aaaf",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:46:58.555017+00:00"
+  "convertedAt": "2026-12-08T17:23:24.310034+00:00"
 }

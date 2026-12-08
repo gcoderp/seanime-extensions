@@ -2,14 +2,14 @@
   "extensionId": "animesalt",
   "originalPluginName": "Animesalt",
   "originalInternalName": "Animesalt",
-  "originalVersion": 18,
+  "originalVersion": 19,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animesalt.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "9bd8885bf9deeed8a7a6a0844cfec67bcc16d3730c1d67446f2922df386cba9f",
+  "cs3Sha256": "4213aab23cf83fa972bdced69e98f88543aea51da2ede32c3f2f0a76a02bda14",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:46:41.862335+00:00"
+  "convertedAt": "2026-12-08T17:22:57.644578+00:00"
 }

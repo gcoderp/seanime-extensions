@@ -2,14 +2,14 @@
   "extensionId": "kickassanime",
   "originalPluginName": "Kickassanime",
   "originalInternalName": "Kickassanime",
-  "originalVersion": 30,
+  "originalVersion": 31,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kickassanime.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98,Hexated"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "5354c8b120213dd7d65adb803a5f8c8341cd9255942f21e8d4e9f5284ec52918",
+  "cs3Sha256": "86bcd64bddf99929f54b3dde19f2693bc12f422f6f4e051273242ab237c91ee4",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:46:59.054347+00:00"
+  "convertedAt": "2026-12-08T17:23:24.993812+00:00"
 }

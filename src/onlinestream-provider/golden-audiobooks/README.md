@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `golden-audiobooks`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.1.0` (Upstream CS3 v1)
+- **Version:** `1.2.0` (Upstream CS3 v2)
 - **Language:** `en`
 - **Original Author(s):** phisher98, Anonymous Contributor
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `70310156fe671a16822a2e1b743dad23f6fed0240e72aaae6a5ef90b1d85ebaa`
+- **CS3 SHA-256:** `bd485ac7e45493e889869ecb7525a0c693391e3861d314610e77df52383ebd97`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

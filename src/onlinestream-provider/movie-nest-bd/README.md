@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `movie-nest-bd`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.5.0` (Upstream CS3 v5)
+- **Version:** `1.6.0` (Upstream CS3 v6)
 - **Language:** `bn`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `ced95ae2b1d2afed332c0724460e2626f87b3b6e1bdad975a307dbe420194630`
+- **CS3 SHA-256:** `cddc8f4e8db750ffa8c51aa9691aa8d875e6242fb9da4a7167555b0c83c2c863`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

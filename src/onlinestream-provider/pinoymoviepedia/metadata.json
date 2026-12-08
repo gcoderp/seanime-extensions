@@ -2,14 +2,14 @@
   "extensionId": "pinoymoviepedia",
   "originalPluginName": "Pinoymoviepedia",
   "originalInternalName": "Pinoymoviepedia",
-  "originalVersion": 5,
+  "originalVersion": 6,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pinoymoviepedia.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "0694ece6d83cf6ec4085cb6fa95943d7ba3bb4546f1edcbc663c2306caa910ac",
+  "cs3Sha256": "425d6523f8d7bf5d2af487f8842a942b871c2cdf84c79afa748964244883cd11",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:09.273079+00:00"
+  "convertedAt": "2026-12-08T17:23:39.346595+00:00"
 }

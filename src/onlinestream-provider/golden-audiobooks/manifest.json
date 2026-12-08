@@ -3,7 +3,7 @@
   "name": "GoldenAudiobooks",
   "description": "GoldenAudiobooks \u2014 Free online audiobooks streaming with chapter navigation.",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/golden-audiobooks/manifest.json",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "phisher98, Anonymous Contributor",
   "type": "onlinestream-provider",
   "language": "typescript",

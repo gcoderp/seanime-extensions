@@ -2,14 +2,14 @@
   "extensionId": "ring-z",
   "originalPluginName": "RingZ",
   "originalInternalName": "RingZ",
-  "originalVersion": 12,
+  "originalVersion": 13,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RingZ.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "ffe6065c7b34768bb944025e7f9b9b87988ae9f6af1ed9eff5f4e877c9dc1109",
+  "cs3Sha256": "dfe337fa2d0d1f6f8f3bde616e8439c578a6316a3147a8252eb24b92689415b2",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:12.545766+00:00"
+  "convertedAt": "2026-12-08T17:23:43.463356+00:00"
 }

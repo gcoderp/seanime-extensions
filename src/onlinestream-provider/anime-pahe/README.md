@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `anime-pahe`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.64.0` (Upstream CS3 v64)
+- **Version:** `1.65.0` (Upstream CS3 v65)
 - **Language:** `en`
 - **Original Author(s):** Cloudburst,Lorem Ipsum,Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `49ed222af9277924ad7cca7584011556cb0651dadb64083ccc0811b4c578d2f1`
+- **CS3 SHA-256:** `f095daa0d98e1ef1d6afe3d92eebbf187491e35a0b375653df287d5ddad1959f`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

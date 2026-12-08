@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `fibwatch`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.17.0` (Upstream CS3 v17)
+- **Version:** `1.18.0` (Upstream CS3 v18)
 - **Language:** `bn`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `a660bf77b1c4394cbe85ac8a379e2802bfcccfb7333a206165a5ba3904b68217`
+- **CS3 SHA-256:** `698f3f92b5eecb2c0903ab606b98ca7dc2fc23163d3eff81bc43660dc92fc3d9`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

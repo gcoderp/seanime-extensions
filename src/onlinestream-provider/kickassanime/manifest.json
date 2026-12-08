@@ -3,7 +3,7 @@
   "name": "Kickassanime",
   "description": "Converted from Kickassanime",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/kickassanime/manifest.json",
-  "version": "1.30.0",
+  "version": "1.31.0",
   "author": "Phisher98,Hexated",
   "type": "onlinestream-provider",
   "language": "typescript",

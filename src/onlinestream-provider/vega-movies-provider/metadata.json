@@ -2,7 +2,7 @@
   "extensionId": "vega-movies-provider",
   "originalPluginName": "VegaMoviesProvider",
   "originalInternalName": "VegaMoviesProvider",
-  "originalVersion": 2,
+  "originalVersion": 3,
   "originalDownloadUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/VegaMoviesProvider.cs3",
   "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "originalAuthors": [
@@ -10,7 +10,7 @@
     "NivinCNC"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "b19d3fc5f7e1b9a1baa7776ba609bc9622e07e7cd30e36c344e0d6ecf4e07d29",
+  "cs3Sha256": "9c948bed9c142bdcd2f14bf5586c17159e92179738590bbaa2490bd13dcfa43b",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:48:42.819790+00:00"
+  "convertedAt": "2026-12-08T17:25:56.198221+00:00"
 }

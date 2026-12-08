@@ -2,14 +2,14 @@
   "extensionId": "movies4u",
   "originalPluginName": "Movies4u",
   "originalInternalName": "Movies4u",
-  "originalVersion": 23,
+  "originalVersion": 24,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Movies4u.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "8fcf44943ca611b2f7646dd65306451454a841207debc1c57731dbe3f1a085ae",
+  "cs3Sha256": "16f53ef87e0188a3ae070e5f1985f129243dbd36fe3cb5f8f22fe816451fe548",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:04.110632+00:00"
+  "convertedAt": "2026-12-08T17:23:32.213669+00:00"
 }

@@ -396,7 +396,7 @@ class Provider {
     }
     getSettings() {
         return {
-            episodeServers: ["kwik"],
+            episodeServers: ["kwik", "filemoon", "streamwish", "vidhide"],
             supportsDub: true,
         };
     }

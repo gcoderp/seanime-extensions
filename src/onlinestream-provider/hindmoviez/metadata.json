@@ -2,14 +2,14 @@
   "extensionId": "hindmoviez",
   "originalPluginName": "Hindmoviez",
   "originalInternalName": "Hindmoviez",
-  "originalVersion": 22,
+  "originalVersion": 23,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hindmoviez.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "45e82312222d76146ecb21b590fb566dd97c7dbe74a5337131c9039fc91df86e",
+  "cs3Sha256": "afb67a3ce3dd428d1cee8c6a30932619af177f5edba69264c10dab67f4f283bd",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:46:56.006459+00:00"
+  "convertedAt": "2026-12-08T17:23:20.672746+00:00"
 }

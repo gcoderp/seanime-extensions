@@ -4,8 +4,8 @@
   "original_author": "NivinCNC",
   "original_repository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "original_download_url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse.cs3",
-  "original_version": 116,
-  "sha256_checksum": "66278a65fac657e57c11d37121ac448f0276f850d80dd4dabf471eb4e0f330cd",
+  "original_version": 117,
+  "sha256_checksum": "7163e5cf6c0653b796af364045e86fcb075ec2d532dca502aeba1d9040aae7e6",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-07T17:48:24.142784+00:00",
+  "conversion_timestamp": "2026-12-08T17:25:28.672596+00:00",
   "passed": false
 }

@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `ring-z`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.12.0` (Upstream CS3 v12)
+- **Version:** `1.13.0` (Upstream CS3 v13)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `ffe6065c7b34768bb944025e7f9b9b87988ae9f6af1ed9eff5f4e877c9dc1109`
+- **CS3 SHA-256:** `dfe337fa2d0d1f6f8f3bde616e8439c578a6316a3147a8252eb24b92689415b2`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

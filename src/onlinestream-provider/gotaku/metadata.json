@@ -2,14 +2,14 @@
   "extensionId": "gotaku",
   "originalPluginName": "Gotaku",
   "originalInternalName": "Gotaku",
-  "originalVersion": 3,
+  "originalVersion": 4,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Gotaku.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "55df5481c07a38ef5d946693b664047b851f06b9cf44ffe516f88877936a7f25",
+  "cs3Sha256": "3a03f0a9f21c7aeded34f10ca4c1a729f3448f1ce08371f2429e9741ca63558f",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:46:53.803086+00:00"
+  "convertedAt": "2026-12-08T17:23:17.632714+00:00"
 }

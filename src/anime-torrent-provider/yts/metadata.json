@@ -2,14 +2,14 @@
   "extensionId": "yts",
   "originalPluginName": "YTS",
   "originalInternalName": "YTS",
-  "originalVersion": 12,
+  "originalVersion": 13,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/YTS.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "b13c76351f27b500349d3c90f11ffe45b7c61a96b1427aca67292cd6f927a7b0",
+  "cs3Sha256": "5e61d45dd260471e9ae48655f5df368dde6b2dcce55d8d3b521d673c7a5ad695",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:23.945172+00:00"
+  "convertedAt": "2026-12-08T17:23:59.617700+00:00"
 }

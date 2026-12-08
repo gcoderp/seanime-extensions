@@ -2,14 +2,14 @@
   "extensionId": "anizone",
   "originalPluginName": "Anizone",
   "originalInternalName": "Anizone",
-  "originalVersion": 16,
+  "originalVersion": 17,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anizone.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "ycngmn"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "88b760176c43f66ccb3d5a277634eec1c3655f94251bbb65c56fa42f32965285",
+  "cs3Sha256": "ce831023a38ec3e5795bcb5cd9b9eb3f5ccc5d0db1e7cdb604c0fed29b9dc95c",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:46:45.015413+00:00"
+  "convertedAt": "2026-12-08T17:23:03.219043+00:00"
 }

@@ -5,11 +5,11 @@ Automatically converted Seanime `anime-torrent-provider` extension from Cloudstr
 ## Overview
 - **Extension ID:** `stremio-addon`
 - **Provider Type:** `anime-torrent-provider`
-- **Version:** `1.20.0` (Upstream CS3 v20)
+- **Version:** `1.21.0` (Upstream CS3 v21)
 - **Language:** `en`
 - **Original Author(s):** Hexated,phisher98,erynith
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `07824cb7e11d151222827140f451894ae6041df70675d64692fe6f82ea92e0b1`
+- **CS3 SHA-256:** `c65059c393f9dc1365a27a4b3cce0be206bbd8e95eb1149aa373d66908973ad0`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

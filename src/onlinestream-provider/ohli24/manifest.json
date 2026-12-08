@@ -3,7 +3,7 @@
   "name": "OHLI24",
   "description": "Anime and movies with Korean subtitles only (no Korean audio)",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/ohli24/manifest.json",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

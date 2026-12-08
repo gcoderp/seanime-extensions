@@ -2,14 +2,14 @@
   "extensionId": "ohli24",
   "originalPluginName": "OHLI24",
   "originalInternalName": "OHLI24",
-  "originalVersion": 7,
+  "originalVersion": 8,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OHLI24.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "56e103f079f4d72e16089f8ac359380971da71d4a9d875e144a2b88ec1505a55",
+  "cs3Sha256": "44d041c0adec8a0c77c95c0bff876057c44016abb8956f1758f0766dde480599",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:07.225971+00:00"
+  "convertedAt": "2026-12-08T17:23:36.445116+00:00"
 }

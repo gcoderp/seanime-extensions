@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `topcartoons`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.5.0` (Upstream CS3 v5)
+- **Version:** `1.6.0` (Upstream CS3 v6)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `52d27050623b74771d74b898c4a7f0a91568232c9b0565bee9bf61a4fb8f0930`
+- **CS3 SHA-256:** `6003ff298c5982b82a898d9e031da13afa348848288a80cef55e18cb5d65b56f`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

@@ -2,14 +2,14 @@
   "extensionId": "pmsm",
   "originalPluginName": "Pmsm",
   "originalInternalName": "Pmsm",
-  "originalVersion": 10,
+  "originalVersion": 11,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pmsm.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98,Duro92"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "80cb8774426aa70d3b3d962a39a57cbc09818467f85f3e7aa245ae598ecb2116",
+  "cs3Sha256": "e9b3c390281a3a99b249d4f736a4d58c92e49453051da198572d7f772e05b120",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:10.351491+00:00"
+  "convertedAt": "2026-12-08T17:23:40.726965+00:00"
 }

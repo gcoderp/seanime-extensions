@@ -3,7 +3,7 @@
   "name": "Topstreamfilm",
   "description": "Filme  and Serien (German)",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/topstreamfilm/manifest.json",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "author": "Phisher",
   "type": "onlinestream-provider",
   "language": "typescript",

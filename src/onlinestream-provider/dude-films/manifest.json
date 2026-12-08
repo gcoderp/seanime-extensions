@@ -3,7 +3,7 @@
   "name": "DudeFilms",
   "description": "Watch Movies & TvSeries (Multi-Lang)",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/dude-films/manifest.json",
-  "version": "1.18.0",
+  "version": "1.19.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

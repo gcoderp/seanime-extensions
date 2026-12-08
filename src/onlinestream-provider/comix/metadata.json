@@ -2,14 +2,14 @@
   "extensionId": "comix",
   "originalPluginName": "Comix",
   "originalInternalName": "Comix",
-  "originalVersion": 11,
+  "originalVersion": 12,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Comix.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "0b317bc5cc54fca9da1a7b79a088570a1602638bc2ec74272d749e4eefdb7b4b",
+  "cs3Sha256": "818af16bb331152bbddc483710161484fadf682d62dbadb469e6ede65ae162ae",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:46:48.209352+00:00"
+  "convertedAt": "2026-12-08T17:23:08.829999+00:00"
 }

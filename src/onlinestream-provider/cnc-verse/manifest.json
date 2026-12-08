@@ -3,7 +3,7 @@
   "name": "CNC Verse",
   "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cnc-verse/manifest.json",
-  "version": "1.116.0",
+  "version": "1.117.0",
   "author": "NivinCNC",
   "type": "onlinestream-provider",
   "language": "typescript",

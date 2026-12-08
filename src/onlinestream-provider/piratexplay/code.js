@@ -390,13 +390,13 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://playhydrax.com";
-        this.mirrorDomains = ["https://playhydrax.com", "https://playhydrax.com", "https://playhydrax.com"];
-        this.defaultHeaders = { "Referer": "https://playhydrax.com/" };
+        this.mainUrl = "https://gofile.io";
+        this.mirrorDomains = ["https://gofile.io", "https://api.gofile.io", "https://gofile.io", "https://gofile.io/d"];
+        this.defaultHeaders = { "Referer": "https://gofile.io/" };
     }
     getSettings() {
         return {
-            episodeServers: ["vidhide", "streamwish"],
+            episodeServers: ["filemoon", "streamwish", "vidhide"],
             supportsDub: false,
         };
     }
@@ -495,7 +495,7 @@ class Provider {
                 candidateEmbeds.push(embedUrl);
             }
         });
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "vidhide";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "filemoon";
         const preferred = candidateEmbeds.filter((u) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u) => preferred.indexOf(u) === -1));
         const videoSources = [];

@@ -1,12 +1,48 @@
 [
   {
+    "plugin_name": "Egydead",
+    "original_plugin_id": "Egydead",
+    "original_author": "Abodabodd",
+    "original_repository": "https://github.com/Abodabodd/re-3arabi",
+    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Egydead.cs3",
+    "original_version": 4,
+    "sha256_checksum": "1c1c31fc1338d3439a90aacb6198326831a3e7af4d52e7aef5b14f30d0397b05",
+    "license_spdx": "UNKNOWN",
+    "detected_provider_type": "onlinestream-provider",
+    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
+    "source_recovery_status": "RECOVERED",
+    "decompilation_status": "BINARY_DEX_IR_OK",
+    "kotlin_reconstruction_status": "SUCCESS",
+    "translation_status": "SUCCESS",
+    "typescript_compilation_status": "SUCCESS",
+    "seanime_compatibility_status": "FAIL",
+    "js_parse_status": "PASS",
+    "live_test_status": "NOT_RUN",
+    "search_test_status": "FAIL",
+    "episode_test_status": "FAIL",
+    "extractor_test_status": "FAIL",
+    "overall_status": "FAILED",
+    "review_reasons": [],
+    "license_notice": true,
+    "known_unsupported_methods": [],
+    "warnings": [
+      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
+      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
+    ],
+    "error_messages": [
+      "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
+    ],
+    "conversion_timestamp": "2026-12-08T17:24:21.681902+00:00",
+    "passed": false
+  },
+  {
     "plugin_name": "MuiflixGF",
     "original_plugin_id": "muiflixgf",
     "overall_status": "FAILED",
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-07T17:50:11.403609+00:00"
+    "conversion_timestamp": "2026-12-08T17:28:09.646436+00:00"
   },
   {
     "plugin_name": "FanStreamGF",
@@ -15,7 +51,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-07T17:50:18.352130+00:00"
+    "conversion_timestamp": "2026-12-08T17:28:18.033158+00:00"
   },
   {
     "plugin_name": "GogoFlixGF",
@@ -24,7 +60,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-07T17:50:18.443200+00:00"
+    "conversion_timestamp": "2026-12-08T17:28:18.144676+00:00"
   },
   {
     "plugin_name": "FrembedGF",
@@ -33,7 +69,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-07T17:50:18.490532+00:00"
+    "conversion_timestamp": "2026-12-08T17:28:18.242573+00:00"
   },
   {
     "plugin_name": "FilmoFlixGF",
@@ -42,7 +78,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-07T17:50:18.551187+00:00"
+    "conversion_timestamp": "2026-12-08T17:28:18.330145+00:00"
   },
   {
     "plugin_name": "MovixGF",
@@ -51,7 +87,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-07T17:50:18.602444+00:00"
+    "conversion_timestamp": "2026-12-08T17:28:18.417617+00:00"
   },
   {
     "plugin_name": "AfterDarkGF",
@@ -60,7 +96,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-07T17:50:18.652336+00:00"
+    "conversion_timestamp": "2026-12-08T17:28:18.512480+00:00"
   },
   {
     "plugin_name": "SadisflixGF",
@@ -69,7 +105,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-07T17:50:19.210522+00:00"
+    "conversion_timestamp": "2026-12-08T17:28:19.309381+00:00"
   },
   {
     "plugin_name": "WookafrGF",
@@ -78,6 +114,6 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-07T17:50:19.263177+00:00"
+    "conversion_timestamp": "2026-12-08T17:28:19.413314+00:00"
   }
 ]

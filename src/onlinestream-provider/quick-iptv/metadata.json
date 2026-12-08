@@ -2,14 +2,14 @@
   "extensionId": "quick-iptv",
   "originalPluginName": "QuickIPTV",
   "originalInternalName": "QuickIPTV",
-  "originalVersion": 8,
+  "originalVersion": 9,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/QuickIPTV.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "da841c6446bda31df4ca6a0e6b540de64c0632ffc68a75b228113af2be7097cc",
+  "cs3Sha256": "530fe8239360d515b468d5140e0b9722b433590e4b7238a506253e668de4ca0f",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-07T17:47:11.538546+00:00"
+  "convertedAt": "2026-12-08T17:23:42.094225+00:00"
 }
