@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://kaa.lt";
-        this.mirrorDomains = ["https://kaa.lt", "https://kaa.lt"];
-        this.defaultHeaders = { "Referer": "https://kaa.lt/" };
+        this.mainUrl = "https://www.dailymotion.com";
+        this.mirrorDomains = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
+        this.defaultHeaders = { "Referer": "https://www.dailymotion.com/" };
     }
     getSettings() {
         return {

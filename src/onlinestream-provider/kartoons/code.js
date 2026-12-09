@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://kartoons.to";
-        this.mirrorDomains = ["https://kartoons.to", "https://api.kartoons.to", "https://kartoons.to", "https://kartoons.to"];
-        this.defaultHeaders = { "Referer": "https://kartoons.to/" };
+        this.mainUrl = "https://www.dailymotion.com";
+        this.mirrorDomains = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
+        this.defaultHeaders = { "Referer": "https://www.dailymotion.com/" };
     }
     getSettings() {
         return {

@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimePahe.cs3",
   "original_version": 65,
-  "sha256_checksum": "f095daa0d98e1ef1d6afe3d92eebbf187491e35a0b375653df287d5ddad1959f",
+  "sha256_checksum": "b8806bb9a987b0d40dae15de36894ef7ea16b9cbecfe0b703b29fd33436397c4",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-08T17:22:55.954220+00:00",
+  "conversion_timestamp": "2026-12-09T19:35:49.687996+00:00",
   "passed": false
 }

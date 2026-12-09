@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://v3-cinemeta.strem.io";
-        this.mirrorDomains = ["https://v3-cinemeta.strem.io", "https://v3-cinemeta.strem.io/meta", "https://v3-cinemeta.strem.io/meta"];
-        this.defaultHeaders = { "Referer": "https://v3-cinemeta.strem.io/" };
+        this.mainUrl = "https://www.dailymotion.com";
+        this.mirrorDomains = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
+        this.defaultHeaders = { "Referer": "https://www.dailymotion.com/" };
     }
     getSettings() {
         return {

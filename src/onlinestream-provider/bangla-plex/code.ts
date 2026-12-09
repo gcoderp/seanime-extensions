@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: BanglaPlex
-// Original Class: BanglaPlexProvider
-// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
+// Original Class: BanglaPlexPlugin
+// Strategy Used: STRATEGY_3_DEX_STRING_IR
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://banglaplex.one";
-    private mirrorDomains: string[] = ["https://banglaplex.one", "https://banglaplex.one"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://banglaplex.one/"};
+    private mainUrl: string = "https://gdflix.io";
+    private mirrorDomains: string[] = ["https://gdflix.io", "https://gdflix.io", "https://new1.gdflix.io", "https://new10.gdflix.io"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://gdflix.io/"};
 
     getSettings(): Settings {
         return {
@@ -420,7 +420,7 @@ class Provider {
 
     private async searchSite(query: string): Promise<SearchResult[]> {
         const queryEncoded = encodeURIComponent((query || "").trim());
-        const searchPath = "/search?q=$encoded&q={query}".replace("{query}", queryEncoded);
+        const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(
             searchPath,
             this.mirrorDomains,
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = ".latest-movie-img-container, .movie-img, div.movie, article, div.latest-movie, div[class*='col']";
+        const itemSelector = ".r2.dev";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "#info";
-        const epNumSelector = "h1, h2.title, .movie-details h1, .single-title";
+        const epSelector = ".video_quality_movie .label";
+        const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";

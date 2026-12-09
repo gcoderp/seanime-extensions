@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://api.tmdb.org";
-    private mirrorDomains: string[] = ["https://api.tmdb.org", "https://api.tmdb.org/3", "https://api.tmdb.org/3/find", "https://image.tmdb.org/t/p/original"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://api.tmdb.org/"};
+    private mainUrl: string = "https://www.dailymotion.com";
+    private mirrorDomains: string[] = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://www.dailymotion.com/"};
 
     getSettings(): Settings {
         return {

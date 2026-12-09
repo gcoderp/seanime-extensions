@@ -15,7 +15,7 @@ In Seanime: **Extensions → Marketplace → Change repository**, paste the URL 
 To install a single extension instead: **Extensions → Add extensions**, paste the
 `manifest.json` link from the table below, then click **Find**.
 
-## Extensions (20)
+## Extensions (26)
 
 | # | Extension | Type | Recovered from | Version | Manifest link |
 | --- | --- | --- | --- | --- | --- |
@@ -27,22 +27,28 @@ To install a single extension instead: **Extensions → Add extensions**, paste 
 | 6 | **StremioX** <br>`stremio-x` | Anime torrent | JADX (Java) | 1.31.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/anime-torrent-provider/stremio-x/manifest.json) |
 | 7 | **TamilMV** <br>`tamil-mv` | Anime torrent | JADX (Java) | 1.2.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/anime-torrent-provider/tamil-mv/manifest.json) |
 | 8 | **ViStreamProvider** <br>`vi-stream-provider` | Anime torrent | JADX (Java) | 1.35.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/anime-torrent-provider/vi-stream-provider/manifest.json) |
-| 9 | **9kMovies** <br>`9k-movies` | Online streaming | Kotlin source | 1.15.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/9k-movies/manifest.json) |
-| 10 | **AltadefinizioneProvider** <br>`altadefinizione-provider` | Online streaming | Kotlin source | 1.1.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/altadefinizione-provider/manifest.json) |
-| 11 | **BanglaPlex** <br>`bangla-plex` | Online streaming | Kotlin source | 1.5.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bangla-plex/manifest.json) |
-| 12 | **CimaClub** <br>`cima-club` | Online streaming | Kotlin source | 1.3.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cima-club/manifest.json) |
-| 13 | **Cimalight** <br>`cimalight` | Online streaming | Kotlin source | 1.3.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cimalight/manifest.json) |
-| 14 | **CineStream** <br>`cine-stream` | Online streaming | Kotlin source | 1.487.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cine-stream/manifest.json) |
-| 15 | **EgyWatch** <br>`egy` | Online streaming | Kotlin source | 1.3.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/egy/manifest.json) |
-| 16 | **GogoAnime** <br>`gogo-anime-provider` | Online streaming | Kotlin source | 1.12.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/gogo-anime-provider/manifest.json) |
-| 17 | **MendigoFlix** <br>`mendigo-flix` | Online streaming | Kotlin source | 1.3.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/mendigo-flix/manifest.json) |
-| 18 | **Mlsbd** <br>`mlsbd` | Online streaming | Kotlin source | 1.18.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/mlsbd/manifest.json) |
-| 19 | **SpiegelTV** <br>`spiegel-tv` | Online streaming | Kotlin source | 1.1.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/spiegel-tv/manifest.json) |
-| 20 | **StreamCenter** <br>`stream-center` | Online streaming | Kotlin source | 1.15.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/stream-center/manifest.json) |
+| 9 | **BdixBdipTV** <br>`bdix-bdip-tv` | Online streaming | Kotlin source | 1.10.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bdix-bdip-tv/manifest.json) |
+| 10 | **CineDoze** <br>`cine-doze` | Online streaming | Kotlin source | 1.1.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cine-doze/manifest.json) |
+| 11 | **CineStream** <br>`cine-stream` | Online streaming | Kotlin source | 1.487.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cine-stream/manifest.json) |
+| 12 | **EmwBD** <br>`emw-bd` | Online streaming | Kotlin source | 1.21.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/emw-bd/manifest.json) |
+| 13 | **GogoAnime** <br>`gogo-anime-provider` | Online streaming | Kotlin source | 1.12.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/gogo-anime-provider/manifest.json) |
+| 14 | **IptvOrg** <br>`iptv-org` | Online streaming | Kotlin source | 1.2.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/iptv-org/manifest.json) |
+| 15 | **KellerKino** <br>`keller-kino` | Online streaming | Kotlin source | 1.1.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/keller-kino/manifest.json) |
+| 16 | **Kinoger** <br>`kinoger` | Online streaming | Kotlin source | 1.6.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/kinoger/manifest.json) |
+| 17 | **KinoKing** <br>`kino-king` | Online streaming | Kotlin source | 1.1.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/kino-king/manifest.json) |
+| 18 | **Krmzy** <br>`krmzy` | Online streaming | Kotlin source | 1.2.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/krmzy/manifest.json) |
+| 19 | **Megakino** <br>`megakino` | Online streaming | Kotlin source | 1.6.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/megakino/manifest.json) |
+| 20 | **Mlsbd** <br>`mlsbd` | Online streaming | Kotlin source | 1.18.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/mlsbd/manifest.json) |
+| 21 | **MoviPK** <br>`movi-pk` | Online streaming | Kotlin source | 1.5.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/movi-pk/manifest.json) |
+| 22 | **OnShort** <br>`on-short` | Online streaming | Kotlin source | 1.4.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/on-short/manifest.json) |
+| 23 | **Serienstream** <br>`serienstream` | Online streaming | Kotlin source | 1.6.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/serienstream/manifest.json) |
+| 24 | **Sokuja** <br>`sokuja` | Online streaming | Kotlin source | 1.3.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/sokuja/manifest.json) |
+| 25 | **StreamCenter** <br>`stream-center` | Online streaming | Kotlin source | 1.15.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/stream-center/manifest.json) |
+| 26 | **TheMoviesFlix** <br>`the-movies-flix` | Online streaming | Kotlin source | 1.7.0 | [manifest.json](https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/the-movies-flix/manifest.json) |
 
-> 427 further conversion(s) are held in `reports/needs-review.json` and are **not** published: they parse, but their scraper could not be recovered with enough confidence (string-pool reconstruction, generic selectors, or no base URL).
+> 420 further conversion(s) are held in `reports/needs-review.json` and are **not** published: they parse, but their scraper could not be recovered with enough confidence (string-pool reconstruction, generic selectors, or no base URL).
 
-_Generated by cloudstream-seanime-converter 2.6.0 on 2026-12-08 17:28 UTC. Every extension above passed the static, parse and contract gates; `liveTestStatus` is recorded per extension in `reports/`._
+_Generated by cloudstream-seanime-converter 2.6.0 on 2026-12-09 19:42 UTC. Every extension above passed the static, parse and contract gates; `liveTestStatus` is recorded per extension in `reports/`._
 
 <!-- END GENERATED:EXTENSIONS -->
 

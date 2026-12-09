@@ -301,8 +301,8 @@ class AniListResolver {
 }
 
 class Provider {
-    private mainUrl: string = "https://yts.bz";
-    private defaultHeaders: Record<string, string> = {"Referer": "https://yts.bz/"};
+    private mainUrl: string = "https://www.dailymotion.com";
+    private defaultHeaders: Record<string, string> = {"Referer": "https://www.dailymotion.com/"};
 
     getSettings(): TorrentProviderSettings {
         return {

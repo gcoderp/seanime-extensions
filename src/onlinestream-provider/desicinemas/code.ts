@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://flow.tvlogy.to";
-    private mirrorDomains: string[] = ["https://flow.tvlogy.to", "https://flow.tvlogy.to", "https://flow.tvlogy.to", "https://tvlogy.to"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://flow.tvlogy.to/"};
+    private mainUrl: string = "https://www.dailymotion.com";
+    private mirrorDomains: string[] = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://www.dailymotion.com/"};
 
     getSettings(): Settings {
         return {

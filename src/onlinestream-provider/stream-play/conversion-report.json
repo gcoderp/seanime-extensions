@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
   "original_version": 743,
-  "sha256_checksum": "0fe278bd11a5d2acf2d374d2f7fa8d884bdf3d83fb081dc7118c21536668f967",
+  "sha256_checksum": "077550124efd1e64a1fb3447f0b769b2af92e982da80eaa7ca06a2adf192cbe8",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-08T17:23:44.236897+00:00",
+  "conversion_timestamp": "2026-12-09T19:36:47.870293+00:00",
   "passed": false
 }

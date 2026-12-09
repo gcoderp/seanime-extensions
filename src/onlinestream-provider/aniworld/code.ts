@@ -407,14 +407,14 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://aniworld.to";
-    private mirrorDomains: string[] = ["https://aniworld.to", "https://aniworld.to"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://aniworld.to/"};
+    private mainUrl: string = "https://api.tmdb.org";
+    private mirrorDomains: string[] = ["https://api.tmdb.org", "https://api.tmdb.org/3", "https://api.tmdb.org/3/find", "https://api.tmdb.org/3/tv"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://api.tmdb.org/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["default", "vidstreaming", "streamwish", "mp4upload"],
-            supportsDub: false,
+            episodeServers: ["filemoon", "dood", "streamwish", "vidhide"],
+            supportsDub: true,
         };
     }
 
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "div#stream > ul:first-child li";
+        const itemSelector = "#player-prepare-form input[name=_token]";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,7 +495,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "div.carousel";
+        const epSelector = "#season-nav a[href], div#stream > ul:first-child li a[href]";
         const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "default";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "filemoon";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

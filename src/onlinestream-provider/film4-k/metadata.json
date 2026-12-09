@@ -2,14 +2,14 @@
   "extensionId": "film4-k",
   "originalPluginName": "Film4K",
   "originalInternalName": "Film4K",
-  "originalVersion": 20,
+  "originalVersion": 21,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Film4K.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "f35b1b4f1b30204c0ecead92fe447787f1b68ad777af26784d897b95747d9912",
+  "cs3Sha256": "d3fda3ae18dd0995e59ee976f923e4d9f3b2244bbe6b89847ea6327d7d0b0735",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-08T17:23:13.606481+00:00"
+  "convertedAt": "2026-12-09T19:36:10.860114+00:00"
 }

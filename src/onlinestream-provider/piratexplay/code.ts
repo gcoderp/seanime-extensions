@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://gofile.io";
-    private mirrorDomains: string[] = ["https://gofile.io", "https://api.gofile.io", "https://gofile.io", "https://gofile.io/d"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://gofile.io/"};
+    private mainUrl: string = "https://www.dailymotion.com";
+    private mirrorDomains: string[] = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://www.dailymotion.com/"};
 
     getSettings(): Settings {
         return {

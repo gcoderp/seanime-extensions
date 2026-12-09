@@ -3,7 +3,7 @@
   "name": "Film4K",
   "description": "Film4K - movies and series with HLS streams, Vietnamese dub and subtitles",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/film4-k/manifest.json",
-  "version": "1.20.0",
+  "version": "1.21.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

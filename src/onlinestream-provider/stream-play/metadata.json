@@ -10,7 +10,7 @@
     "Hexated"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "0fe278bd11a5d2acf2d374d2f7fa8d884bdf3d83fb081dc7118c21536668f967",
+  "cs3Sha256": "077550124efd1e64a1fb3447f0b769b2af92e982da80eaa7ca06a2adf192cbe8",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-08T17:23:45.396136+00:00"
+  "convertedAt": "2026-12-09T19:36:49.242734+00:00"
 }

@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MassTamilanProvider.cs3",
   "original_version": 10,
-  "sha256_checksum": "31cca1b6ab536d6b80b05dd60ab30f25c2549039da9e8655af377fa66b5fb77e",
+  "sha256_checksum": "88988ba2a64eb0a061adacb6d7c7f4796846ab8e0fa1092b9101bf616d1c5bd0",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-08T17:23:27.843553+00:00",
+  "conversion_timestamp": "2026-12-09T19:36:27.010986+00:00",
   "passed": false
 }

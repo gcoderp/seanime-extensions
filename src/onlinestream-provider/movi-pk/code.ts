@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: MoviPK
-// Original Class: MoviPKPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: MoviPKProvider
+// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://bembed.net";
-    private mirrorDomains: string[] = ["https://bembed.net", "https://bembed.net"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://bembed.net/"};
+    private mainUrl: string = "https://www.movi.pk";
+    private mirrorDomains: string[] = ["https://www.movi.pk", "https://www.movi.pk"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://www.movi.pk/", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"};
 
     getSettings(): Settings {
         return {
@@ -420,7 +420,7 @@ class Provider {
 
     private async searchSite(query: string): Promise<SearchResult[]> {
         const queryEncoded = encodeURIComponent((query || "").trim());
-        const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
+        const searchPath = "/?s=$encoded&q={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(
             searchPath,
             this.mirrorDomains,
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "#player2 iframe";
+        const itemSelector = ".ml-mask.jt";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = ".ml-mask.jt";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epSelector = ".mvic-desc > h3, h1";
+        const epNumSelector = ".mvi-content img[itemprop=image], img.hidden.lazyload, img.hidden[itemprop=image]";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";

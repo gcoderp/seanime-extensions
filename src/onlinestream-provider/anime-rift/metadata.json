@@ -11,12 +11,11 @@
   "license": "UNKNOWN",
   "cs3Sha256": "5f3f44990d0ac7cd750773b5a971595ed393083bd1575fcae73501db208bf2de",
   "converterVersion": "2.6.0",
-  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
+  "conversionStrategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
   "validationStatus": "NEEDS_REVIEW",
   "liveTestStatus": "NOT_RUN",
   "reviewReasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-08T17:24:13.205844+00:00"
+  "convertedAt": "2026-12-09T19:37:26.748887+00:00"
 }

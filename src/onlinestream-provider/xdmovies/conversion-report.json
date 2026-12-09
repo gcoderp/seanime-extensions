@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
   "original_version": 39,
-  "sha256_checksum": "d8cccac435055f55a81f67e508e269e5876eb44f43e80069ad3cc85967b4ba88",
+  "sha256_checksum": "a8f775e10b39a54bbd73b0e1b8862fd20491a215fce0a0860a02922366cad4d6",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-08T17:23:57.332138+00:00",
+  "conversion_timestamp": "2026-12-09T19:37:04.352182+00:00",
   "passed": false
 }

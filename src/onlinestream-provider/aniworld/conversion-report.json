@@ -1,11 +1,11 @@
 {
   "plugin_name": "Aniworld",
   "original_plugin_id": "Aniworld",
-  "original_author": "Hexated, Bnyro",
-  "original_repository": "https://github.com/Bnyro/GermanProviders",
-  "original_download_url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/Aniworld.cs3",
-  "original_version": 1,
-  "sha256_checksum": "6e0d9c7fc5adeadd04cd887622938b437b2cda514d76935468fa6f95c0753b81",
+  "original_author": "Phisher98,Hexated",
+  "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
+  "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Aniworld.cs3",
+  "original_version": 29,
+  "sha256_checksum": "d08ef4bf9d77645a213a6c16a9ad27419a7586503b62c1a49d0a83669a2a5b66",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,11 +27,12 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
+    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-08T17:27:35.098821+00:00",
+  "conversion_timestamp": "2026-12-09T19:35:56.779788+00:00",
   "passed": false
 }

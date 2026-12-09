@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
   "original_version": 47,
-  "sha256_checksum": "ddc87daaf3269383614420058494ec1cc8e8fc34f302f3bc66e2ca0785dcc1d6",
+  "sha256_checksum": "4b6d511d0b74e2a7b785de140e8402cabd2697a7241ad7802094b3e272818548",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-08T17:23:14.376772+00:00",
+  "conversion_timestamp": "2026-12-09T19:36:11.945867+00:00",
   "passed": false
 }

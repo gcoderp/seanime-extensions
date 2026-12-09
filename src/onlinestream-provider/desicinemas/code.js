@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://flow.tvlogy.to";
-        this.mirrorDomains = ["https://flow.tvlogy.to", "https://flow.tvlogy.to", "https://flow.tvlogy.to", "https://tvlogy.to"];
-        this.defaultHeaders = { "Referer": "https://flow.tvlogy.to/" };
+        this.mainUrl = "https://www.dailymotion.com";
+        this.mirrorDomains = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
+        this.defaultHeaders = { "Referer": "https://www.dailymotion.com/" };
     }
     getSettings() {
         return {

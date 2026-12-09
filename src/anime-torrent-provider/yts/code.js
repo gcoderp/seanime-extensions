@@ -300,8 +300,8 @@ class AniListResolver {
 }
 class Provider {
     constructor() {
-        this.mainUrl = "https://yts.bz";
-        this.defaultHeaders = { "Referer": "https://yts.bz/" };
+        this.mainUrl = "https://www.dailymotion.com";
+        this.defaultHeaders = { "Referer": "https://www.dailymotion.com/" };
     }
     getSettings() {
         return {

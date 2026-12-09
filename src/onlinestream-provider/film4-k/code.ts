@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://fiml4k.fun";
-    private mirrorDomains: string[] = ["https://fiml4k.fun", "https://fiml4k.fun", "https://fiml4k.fun/api/auth/device/code", "https://fiml4k.fun/api/auth/device/poll"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://fiml4k.fun/"};
+    private mainUrl: string = "https://api.tmdb.org";
+    private mirrorDomains: string[] = ["https://api.tmdb.org", "https://api.tmdb.org/3", "https://api.tmdb.org/3", "https://api.tmdb.org/3/tv"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://api.tmdb.org/"};
 
     getSettings(): Settings {
         return {

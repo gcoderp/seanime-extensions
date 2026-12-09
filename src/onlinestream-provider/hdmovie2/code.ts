@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://hdm2.biz";
-    private mirrorDomains: string[] = ["https://hdm2.biz", "https://hdm2.biz", "https://hdm2.biz"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://hdm2.biz/"};
+    private mainUrl: string = "https://www.dailymotion.com";
+    private mirrorDomains: string[] = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://www.dailymotion.com/"};
 
     getSettings(): Settings {
         return {

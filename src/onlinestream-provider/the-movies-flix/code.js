@@ -2,8 +2,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: TheMoviesFlix
-// Original Class: TheMoviesFlixPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: TheMoviesFlixProvider
+// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
 // ============================================================================
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
 // Injected into converted TypeScript extensions to bridge Cloudstream Kotlin idioms cleanly inside Goja.
@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://hubcloud.mov";
-        this.mirrorDomains = ["https://hubcloud.mov", "https://hubcloud.mov"];
-        this.defaultHeaders = { "Referer": "https://hubcloud.mov/" };
+        this.mainUrl = "https://themoviesflix.talk";
+        this.mirrorDomains = ["https://themoviesflix.talk", "https://themoviesflix.talk"];
+        this.defaultHeaders = { "Referer": "https://themoviesflix.talk/", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" };
     }
     getSettings() {
         return {
@@ -402,10 +402,10 @@ class Provider {
     }
     async searchSite(query) {
         const queryEncoded = encodeURIComponent((query || "").trim());
-        const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
+        const searchPath = "/?s=$encoded&q={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(searchPath, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
-        const itemSelector = ".featured-thumbnail img, img";
+        const itemSelector = ".latestPost.excerpt";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results = [];
         $(itemSelector).each((_, el) => {
@@ -458,8 +458,8 @@ class Provider {
         const { text: html } = await CsCompat.fetchWithMirrorFallback(targetUrl, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
         const episodes = [];
-        const epSelector = ".latestPost.excerpt";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epSelector = ".title.single-title.entry-title, h1";
+        const epNumSelector = ".thecontent.clearfix";
         $(epSelector).each((idx, el) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
             if (!rawHref)

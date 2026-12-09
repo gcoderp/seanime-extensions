@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3",
   "original_version": 104,
-  "sha256_checksum": "e28cfd6af8438f4cc485edcb97802d34610198e0a7e835bcfb6218e9bcfa3f46",
+  "sha256_checksum": "0c206e93d16a0fff80605c92b408d7a43cee59cc1eb2350548a808825da9da1e",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "anime-torrent-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -34,6 +34,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-08T17:23:52.882165+00:00",
+  "conversion_timestamp": "2026-12-09T19:36:58.999738+00:00",
   "passed": false
 }

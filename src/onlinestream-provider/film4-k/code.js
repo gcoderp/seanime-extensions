@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://fiml4k.fun";
-        this.mirrorDomains = ["https://fiml4k.fun", "https://fiml4k.fun", "https://fiml4k.fun/api/auth/device/code", "https://fiml4k.fun/api/auth/device/poll"];
-        this.defaultHeaders = { "Referer": "https://fiml4k.fun/" };
+        this.mainUrl = "https://api.tmdb.org";
+        this.mirrorDomains = ["https://api.tmdb.org", "https://api.tmdb.org/3", "https://api.tmdb.org/3", "https://api.tmdb.org/3/tv"];
+        this.defaultHeaders = { "Referer": "https://api.tmdb.org/" };
     }
     getSettings() {
         return {
