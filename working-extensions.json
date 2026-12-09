@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T21:05:56.990Z",
+  "generatedAt": "2026-12-09T23:51:15.094Z",
   "marketplace": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/marketplace.json",
   "runtime": "seanime-goja-compat/1",
   "options": {
@@ -97,14 +97,14 @@
     }
   ],
   "summary": {
-    "checked": 12,
+    "checked": 18,
     "working": 0,
-    "failed": 12,
-    "durationMs": 28303,
+    "failed": 18,
+    "durationMs": 51327,
     "byStatus": {
       "working": 0,
-      "no_search_results": 7,
-      "search_timeout": 2,
+      "no_search_results": 14,
+      "search_timeout": 1,
       "no_episodes": 1,
       "no_stream": 0,
       "stream_unreachable": 0,
@@ -123,44 +123,20 @@
   "working": [],
   "failed": [
     {
-      "id": "9k-movies",
-      "name": "9kMovies",
-      "type": "onlinestream-provider",
-      "status": "no_episodes",
-      "error": null,
-      "durationMs": 26772
-    },
-    {
-      "id": "altadefinizione-provider",
-      "name": "AltadefinizioneProvider",
+      "id": "bdix-bdip-tv",
+      "name": "BdixBdipTV",
       "type": "onlinestream-provider",
       "status": "search_timeout",
-      "error": "fetch failed",
-      "durationMs": 561
+      "error": "search() timed out after 20000ms",
+      "durationMs": 20097
     },
     {
-      "id": "bangla-plex",
-      "name": "BanglaPlex",
+      "id": "cine-doze",
+      "name": "CineDoze",
       "type": "onlinestream-provider",
       "status": "no_search_results",
       "error": null,
-      "durationMs": 3739
-    },
-    {
-      "id": "cima-club",
-      "name": "CimaClub",
-      "type": "onlinestream-provider",
-      "status": "no_search_results",
-      "error": null,
-      "durationMs": 13228
-    },
-    {
-      "id": "cimalight",
-      "name": "Cimalight",
-      "type": "onlinestream-provider",
-      "status": "no_search_results",
-      "error": null,
-      "durationMs": 3451
+      "durationMs": 7881
     },
     {
       "id": "cine-stream",
@@ -168,15 +144,15 @@
       "type": "onlinestream-provider",
       "status": "no_search_results",
       "error": null,
-      "durationMs": 4172
+      "durationMs": 4439
     },
     {
-      "id": "egy",
-      "name": "EgyWatch",
+      "id": "emw-bd",
+      "name": "EmwBD",
       "type": "onlinestream-provider",
-      "status": "search_error",
-      "error": "Unsupported selector: pseudo \":\" in \"a:17.0.1\"",
-      "durationMs": 4696
+      "status": "no_search_results",
+      "error": null,
+      "durationMs": 1815
     },
     {
       "id": "gogo-anime-provider",
@@ -184,15 +160,55 @@
       "type": "onlinestream-provider",
       "status": "no_search_results",
       "error": null,
-      "durationMs": 15425
+      "durationMs": 16306
     },
     {
-      "id": "mendigo-flix",
-      "name": "MendigoFlix",
+      "id": "iptv-org",
+      "name": "IptvOrg",
       "type": "onlinestream-provider",
-      "status": "search_timeout",
-      "error": "fetch failed",
-      "durationMs": 405
+      "status": "search_error",
+      "error": "Unsupported selector: pseudo \":\" in \"#EXTVLCOPT:(.*)=(.*)\"",
+      "durationMs": 361
+    },
+    {
+      "id": "keller-kino",
+      "name": "KellerKino",
+      "type": "onlinestream-provider",
+      "status": "no_search_results",
+      "error": null,
+      "durationMs": 1619
+    },
+    {
+      "id": "kino-king",
+      "name": "KinoKing",
+      "type": "onlinestream-provider",
+      "status": "no_search_results",
+      "error": null,
+      "durationMs": 16719
+    },
+    {
+      "id": "kinoger",
+      "name": "Kinoger",
+      "type": "onlinestream-provider",
+      "status": "no_search_results",
+      "error": null,
+      "durationMs": 1877
+    },
+    {
+      "id": "krmzy",
+      "name": "Krmzy",
+      "type": "onlinestream-provider",
+      "status": "no_search_results",
+      "error": null,
+      "durationMs": 7011
+    },
+    {
+      "id": "megakino",
+      "name": "Megakino",
+      "type": "onlinestream-provider",
+      "status": "no_search_results",
+      "error": null,
+      "durationMs": 17135
     },
     {
       "id": "mlsbd",
@@ -200,15 +216,39 @@
       "type": "onlinestream-provider",
       "status": "no_search_results",
       "error": null,
-      "durationMs": 3562
+      "durationMs": 1755
     },
     {
-      "id": "spiegel-tv",
-      "name": "SpiegelTV",
+      "id": "movi-pk",
+      "name": "MoviPK",
       "type": "onlinestream-provider",
       "status": "no_search_results",
       "error": null,
-      "durationMs": 5407
+      "durationMs": 18004
+    },
+    {
+      "id": "on-short",
+      "name": "OnShort",
+      "type": "onlinestream-provider",
+      "status": "no_episodes",
+      "error": null,
+      "durationMs": 28990
+    },
+    {
+      "id": "serienstream",
+      "name": "Serienstream",
+      "type": "onlinestream-provider",
+      "status": "no_search_results",
+      "error": null,
+      "durationMs": 15634
+    },
+    {
+      "id": "sokuja",
+      "name": "Sokuja",
+      "type": "onlinestream-provider",
+      "status": "no_search_results",
+      "error": null,
+      "durationMs": 16211
     },
     {
       "id": "stream-center",
@@ -216,88 +256,38 @@
       "type": "onlinestream-provider",
       "status": "search_error",
       "error": "Unsupported selector: pseudo \":\" in \"#EXT-X-I-FRAME-STREAM-INF:\"",
-      "durationMs": 2886
+      "durationMs": 2496
+    },
+    {
+      "id": "the-movies-flix",
+      "name": "TheMoviesFlix",
+      "type": "onlinestream-provider",
+      "status": "no_search_results",
+      "error": null,
+      "durationMs": 8700
     }
   ],
   "results": [
     {
-      "id": "9k-movies",
-      "name": "9kMovies",
+      "id": "bdix-bdip-tv",
+      "name": "BdixBdipTV",
       "type": "onlinestream-provider",
-      "version": "1.15.0",
-      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/9k-movies/manifest.json",
-      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/9k-movies/code.js",
-      "status": "no_episodes",
-      "error": null,
-      "target": 501,
-      "search": {
-        "attempts": [
-          {
-            "query": "Doraemon",
-            "results": 30,
-            "requests": 1,
-            "httpStatus": 200,
-            "networkFailures": 0
-          }
-        ],
-        "count": 30,
-        "top": "The Great Shamsuddin Family 2025 Hindi (ORG 5.1) 4K 1080p 720p 480p  ESubs",
-        "score": 0
-      },
-      "episodes": {
-        "count": 0
-      },
-      "stream": null,
-      "torrent": null,
-      "durationMs": 26772
-    },
-    {
-      "id": "altadefinizione-provider",
-      "name": "AltadefinizioneProvider",
-      "type": "onlinestream-provider",
-      "version": "1.1.0",
-      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/altadefinizione-provider/manifest.json",
-      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/altadefinizione-provider/code.js",
+      "version": "1.10.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bdix-bdip-tv/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bdix-bdip-tv/code.js",
       "status": "search_timeout",
-      "error": "fetch failed",
+      "error": "search() timed out after 20000ms",
       "target": 21,
       "search": {
         "attempts": [
           {
             "query": "ONE PIECE",
             "results": 0,
-            "requests": 2,
-            "httpStatus": 0,
-            "networkFailures": 2,
-            "lastError": "fetch failed",
-            "error": "fetch failed"
-          }
-        ],
-        "count": 0
-      },
-      "episodes": null,
-      "stream": null,
-      "torrent": null,
-      "durationMs": 561
-    },
-    {
-      "id": "bangla-plex",
-      "name": "BanglaPlex",
-      "type": "onlinestream-provider",
-      "version": "1.5.0",
-      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bangla-plex/manifest.json",
-      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bangla-plex/code.js",
-      "status": "no_search_results",
-      "error": null,
-      "target": 501,
-      "search": {
-        "attempts": [
-          {
-            "query": "Doraemon",
-            "results": 0,
             "requests": 1,
-            "httpStatus": 403,
-            "networkFailures": 0
+            "httpStatus": 0,
+            "networkFailures": 1,
+            "lastError": "fetch failed",
+            "error": "search() timed out after 20000ms"
           }
         ],
         "count": 0
@@ -305,15 +295,15 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 3739
+      "durationMs": 20097
     },
     {
-      "id": "cima-club",
-      "name": "CimaClub",
+      "id": "cine-doze",
+      "name": "CineDoze",
       "type": "onlinestream-provider",
-      "version": "1.3.0",
-      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cima-club/manifest.json",
-      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cima-club/code.js",
+      "version": "1.1.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cine-doze/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cine-doze/code.js",
       "status": "no_search_results",
       "error": null,
       "target": 501,
@@ -332,34 +322,7 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 13228
-    },
-    {
-      "id": "cimalight",
-      "name": "Cimalight",
-      "type": "onlinestream-provider",
-      "version": "1.3.0",
-      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cimalight/manifest.json",
-      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cimalight/code.js",
-      "status": "no_search_results",
-      "error": null,
-      "target": 501,
-      "search": {
-        "attempts": [
-          {
-            "query": "Doraemon",
-            "results": 0,
-            "requests": 1,
-            "httpStatus": 403,
-            "networkFailures": 0
-          }
-        ],
-        "count": 0
-      },
-      "episodes": null,
-      "stream": null,
-      "torrent": null,
-      "durationMs": 3451
+      "durationMs": 7881
     },
     {
       "id": "cine-stream",
@@ -386,17 +349,17 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 4172
+      "durationMs": 4439
     },
     {
-      "id": "egy",
-      "name": "EgyWatch",
+      "id": "emw-bd",
+      "name": "EmwBD",
       "type": "onlinestream-provider",
-      "version": "1.3.0",
-      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/egy/manifest.json",
-      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/egy/code.js",
-      "status": "search_error",
-      "error": "Unsupported selector: pseudo \":\" in \"a:17.0.1\"",
+      "version": "1.21.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/emw-bd/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/emw-bd/code.js",
+      "status": "no_search_results",
+      "error": null,
       "target": 501,
       "search": {
         "attempts": [
@@ -404,9 +367,8 @@
             "query": "Doraemon",
             "results": 0,
             "requests": 1,
-            "httpStatus": 404,
-            "networkFailures": 0,
-            "error": "Unsupported selector: pseudo \":\" in \"a:17.0.1\""
+            "httpStatus": 403,
+            "networkFailures": 0
           }
         ],
         "count": 0
@@ -414,7 +376,7 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 4696
+      "durationMs": 1815
     },
     {
       "id": "gogo-anime-provider",
@@ -432,7 +394,7 @@
             "query": "Doraemon",
             "results": 0,
             "requests": 1,
-            "httpStatus": 429,
+            "httpStatus": 200,
             "networkFailures": 0
           }
         ],
@@ -441,28 +403,27 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 15425
+      "durationMs": 16306
     },
     {
-      "id": "mendigo-flix",
-      "name": "MendigoFlix",
+      "id": "iptv-org",
+      "name": "IptvOrg",
       "type": "onlinestream-provider",
-      "version": "1.3.0",
-      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/mendigo-flix/manifest.json",
-      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/mendigo-flix/code.js",
-      "status": "search_timeout",
-      "error": "fetch failed",
-      "target": 21,
+      "version": "1.2.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/iptv-org/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/iptv-org/code.js",
+      "status": "search_error",
+      "error": "Unsupported selector: pseudo \":\" in \"#EXTVLCOPT:(.*)=(.*)\"",
+      "target": 501,
       "search": {
         "attempts": [
           {
-            "query": "ONE PIECE",
+            "query": "Doraemon",
             "results": 0,
-            "requests": 2,
-            "httpStatus": 0,
-            "networkFailures": 2,
-            "lastError": "fetch failed",
-            "error": "fetch failed"
+            "requests": 1,
+            "httpStatus": 404,
+            "networkFailures": 0,
+            "error": "Unsupported selector: pseudo \":\" in \"#EXTVLCOPT:(.*)=(.*)\""
           }
         ],
         "count": 0
@@ -470,7 +431,142 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 405
+      "durationMs": 361
+    },
+    {
+      "id": "keller-kino",
+      "name": "KellerKino",
+      "type": "onlinestream-provider",
+      "version": "1.1.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/keller-kino/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/keller-kino/code.js",
+      "status": "no_search_results",
+      "error": null,
+      "target": 501,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon",
+            "results": 0,
+            "requests": 1,
+            "httpStatus": 403,
+            "networkFailures": 0
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 1619
+    },
+    {
+      "id": "kino-king",
+      "name": "KinoKing",
+      "type": "onlinestream-provider",
+      "version": "1.1.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/kino-king/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/kino-king/code.js",
+      "status": "no_search_results",
+      "error": null,
+      "target": 501,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon",
+            "results": 0,
+            "requests": 1,
+            "httpStatus": 200,
+            "networkFailures": 0
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 16719
+    },
+    {
+      "id": "kinoger",
+      "name": "Kinoger",
+      "type": "onlinestream-provider",
+      "version": "1.6.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/kinoger/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/kinoger/code.js",
+      "status": "no_search_results",
+      "error": null,
+      "target": 501,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon",
+            "results": 0,
+            "requests": 1,
+            "httpStatus": 403,
+            "networkFailures": 0
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 1877
+    },
+    {
+      "id": "krmzy",
+      "name": "Krmzy",
+      "type": "onlinestream-provider",
+      "version": "1.2.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/krmzy/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/krmzy/code.js",
+      "status": "no_search_results",
+      "error": null,
+      "target": 501,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon",
+            "results": 0,
+            "requests": 1,
+            "httpStatus": 404,
+            "networkFailures": 0
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 7011
+    },
+    {
+      "id": "megakino",
+      "name": "Megakino",
+      "type": "onlinestream-provider",
+      "version": "1.6.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/megakino/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/megakino/code.js",
+      "status": "no_search_results",
+      "error": null,
+      "target": 501,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon",
+            "results": 0,
+            "requests": 1,
+            "httpStatus": 200,
+            "networkFailures": 0
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 17135
     },
     {
       "id": "mlsbd",
@@ -497,15 +593,15 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 3562
+      "durationMs": 1755
     },
     {
-      "id": "spiegel-tv",
-      "name": "SpiegelTV",
+      "id": "movi-pk",
+      "name": "MoviPK",
       "type": "onlinestream-provider",
-      "version": "1.1.0",
-      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/spiegel-tv/manifest.json",
-      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/spiegel-tv/code.js",
+      "version": "1.5.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/movi-pk/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/movi-pk/code.js",
       "status": "no_search_results",
       "error": null,
       "target": 501,
@@ -515,7 +611,7 @@
             "query": "Doraemon",
             "results": 0,
             "requests": 1,
-            "httpStatus": 400,
+            "httpStatus": 200,
             "networkFailures": 0
           }
         ],
@@ -524,7 +620,92 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 5407
+      "durationMs": 18004
+    },
+    {
+      "id": "on-short",
+      "name": "OnShort",
+      "type": "onlinestream-provider",
+      "version": "1.4.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/on-short/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/on-short/code.js",
+      "status": "no_episodes",
+      "error": null,
+      "target": 501,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon",
+            "results": 12,
+            "requests": 1,
+            "httpStatus": 200,
+            "networkFailures": 0
+          }
+        ],
+        "count": 12,
+        "top": "64 EPAltarboyReelShort",
+        "score": 0
+      },
+      "episodes": {
+        "count": 0
+      },
+      "stream": null,
+      "torrent": null,
+      "durationMs": 28990
+    },
+    {
+      "id": "serienstream",
+      "name": "Serienstream",
+      "type": "onlinestream-provider",
+      "version": "1.6.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/serienstream/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/serienstream/code.js",
+      "status": "no_search_results",
+      "error": null,
+      "target": 501,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon",
+            "results": 0,
+            "requests": 1,
+            "httpStatus": 429,
+            "networkFailures": 0
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 15634
+    },
+    {
+      "id": "sokuja",
+      "name": "Sokuja",
+      "type": "onlinestream-provider",
+      "version": "1.3.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/sokuja/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/sokuja/code.js",
+      "status": "no_search_results",
+      "error": null,
+      "target": 501,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon",
+            "results": 0,
+            "requests": 1,
+            "httpStatus": 404,
+            "networkFailures": 0
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 16211
     },
     {
       "id": "stream-center",
@@ -552,7 +733,34 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 2886
+      "durationMs": 2496
+    },
+    {
+      "id": "the-movies-flix",
+      "name": "TheMoviesFlix",
+      "type": "onlinestream-provider",
+      "version": "1.7.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/the-movies-flix/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/the-movies-flix/code.js",
+      "status": "no_search_results",
+      "error": null,
+      "target": 501,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon",
+            "results": 0,
+            "requests": 1,
+            "httpStatus": 200,
+            "networkFailures": 0
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 8700
     }
   ]
 }
