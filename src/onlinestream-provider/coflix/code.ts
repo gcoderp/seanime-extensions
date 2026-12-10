@@ -3,7 +3,7 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Coflix
-// Original Class: CoflixProvider
+// Original Class: CoflixPlugin
 // Strategy Used: STRATEGY_3_DEX_STRING_IR
 // ============================================================================
 
@@ -407,14 +407,14 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://api.tmdb.org";
-    private mirrorDomains: string[] = ["https://api.tmdb.org", "https://api.tmdb.org/3", "https://api.tmdb.org/3", "https://api.tmdb.org/3/search"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://api.tmdb.org/"};
+    private mainUrl: string = "https://coflix.meme";
+    private mirrorDomains: string[] = ["https://coflix.meme", "https://coflix.meme"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://coflix.meme/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["filemoon", "vidhide", "streamwish", "voe"],
-            supportsDub: false,
+            episodeServers: ["dood", "filemoon", "streamtape", "streamwish", "vidhide", "voe"],
+            supportsDub: true,
         };
     }
 
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "#cfCastPanelCasting a.cf-cast-tag--photo";
+        const itemSelector = "#EXTINF:([\\d.]+)";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,7 +495,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "#cfCastPanelRealisateurs span.cf-cast-name";
+        const epSelector = ".cf-stat-item[title='A\u00f1o'], .cf-stat-item[title='Ann\u00e9e'], .md-card-badge.year, .cf-movie-meta";
         const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "filemoon";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "dood";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

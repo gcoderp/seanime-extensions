@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `cinemacity`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.37.0` (Upstream CS3 v37)
+- **Version:** `1.38.0` (Upstream CS3 v38)
 - **Language:** `en`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `3ba0381073a323c4080cce9d2a99fbc9acf7916cbe41cdc21ad194978729f218`
+- **CS3 SHA-256:** `85bfb62ebfcdcd6f973f5bbd405a574ed2e54341e9f9429391c36c35bad4eb31`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

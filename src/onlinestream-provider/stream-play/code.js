@@ -391,7 +391,7 @@ ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
         this.mainUrl = "https://enc-dec.app";
-        this.mirrorDomains = ["https://enc-dec.app", "https://enc-dec.app/api", "https://enc-dec.app/api/dec-cinejoy", "https://enc-dec.app/api/dec-flixcloud?type=stream"];
+        this.mirrorDomains = ["https://enc-dec.app", "https://enc-dec.app", "https://enc-dec.app/api", "https://enc-dec.app/api/dec-cinejoy"];
         this.defaultHeaders = { "Referer": "https://enc-dec.app/" };
     }
     getSettings() {

@@ -4,8 +4,8 @@
   "original_author": "Phisher98,Hexated",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Aniworld.cs3",
-  "original_version": 29,
-  "sha256_checksum": "d08ef4bf9d77645a213a6c16a9ad27419a7586503b62c1a49d0a83669a2a5b66",
+  "original_version": 30,
+  "sha256_checksum": "04f3fd349d0c8bf10efc44e0058b0356966327850e252b125a558eaf558acf6a",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:35:56.779788+00:00",
+  "conversion_timestamp": "2026-12-10T21:34:21.305067+00:00",
   "passed": false
 }

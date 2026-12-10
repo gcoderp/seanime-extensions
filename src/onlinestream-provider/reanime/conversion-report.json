@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Reanime.cs3",
   "original_version": 5,
-  "sha256_checksum": "7111cdcdb496005955a5deeaf60d3bb1456d627f7ef497c4d89619a3ad015480",
+  "sha256_checksum": "d84fbd2d990a4aea4882929dcc0facd7efe61d2c990d243997c81d2f36feeebb",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:36:44.680256+00:00",
+  "conversion_timestamp": "2026-12-10T21:34:45.785966+00:00",
   "passed": false
 }

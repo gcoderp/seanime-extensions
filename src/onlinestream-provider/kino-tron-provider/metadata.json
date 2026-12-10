@@ -2,14 +2,14 @@
   "extensionId": "kino-tron-provider",
   "originalPluginName": "KinoTronProvider",
   "originalInternalName": "KinoTronProvider",
-  "originalVersion": 19,
+  "originalVersion": 20,
   "originalDownloadUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/KinoTronProvider.cs3",
   "originalRepositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "originalAuthors": [
     "CakesTwix"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "543933599ead4f2f656d7b9e448f1b4cce8e613563e24160204f93d178e95d9c",
+  "cs3Sha256": "c41d59b0e84aff9b2fb7ad4f792699bc8a9b5f60631129481a9c4e8fddf476e9",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:40:37.063267+00:00"
+  "convertedAt": "2026-12-10T21:36:46.373739+00:00"
 }

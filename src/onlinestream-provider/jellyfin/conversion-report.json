@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Jellyfin.cs3",
-  "original_version": 11,
-  "sha256_checksum": "e52281c5931d23f39ca7448ae300bb4c849f7ad687baed1741817a5130ef4ac6",
+  "original_version": 12,
+  "sha256_checksum": "3d57d4e1bdb4850df65cb84e0c7a8ba9529e8ce84af5e3a1b96f45cbfe455724",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:36:21.189119+00:00",
+  "conversion_timestamp": "2026-12-10T21:34:33.265127+00:00",
   "passed": false
 }

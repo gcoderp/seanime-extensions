@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "original_download_url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/EneyidaProvider.cs3",
   "original_version": 20,
-  "sha256_checksum": "2947d81d3b8aeace00ad5efe95bd753a08fb65853e1fbdd5e495a86026f1079c",
+  "sha256_checksum": "8fb1f6c023cc7e116522ec5d59ce7f71e162801e253b3f9a292a48da1dabde67",
   "license_spdx": "GPL-3.0",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -31,6 +31,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:40:34.312122+00:00",
+  "conversion_timestamp": "2026-12-10T21:36:44.831884+00:00",
   "passed": false
 }

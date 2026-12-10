@@ -2,20 +2,18 @@
   "extensionId": "uaserials-pro-provider",
   "originalPluginName": "UASerialsProProvider",
   "originalInternalName": "UASerialsProProvider",
-  "originalVersion": 29,
+  "originalVersion": 37,
   "originalDownloadUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/UASerialsProProvider.cs3",
   "originalRepositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "originalAuthors": [
     "CakesTwix"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "d6dff69efb4c3e4a9bed261224650bb7dda694d617a5c5131dcad494ae10a759",
+  "cs3Sha256": "2b9e884bfb7bd158cce096532a1c9bc10a9e78a5c63a4f7b85f9ddd7ab611d6e",
   "converterVersion": "2.6.0",
-  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
-  "validationStatus": "NEEDS_REVIEW",
+  "conversionStrategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
+  "validationStatus": "SUCCESS",
   "liveTestStatus": "NOT_RUN",
-  "reviewReasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
-  ],
-  "convertedAt": "2026-12-09T19:40:45.087797+00:00"
+  "reviewReasons": [],
+  "convertedAt": "2026-12-10T21:36:51.666922+00:00"
 }

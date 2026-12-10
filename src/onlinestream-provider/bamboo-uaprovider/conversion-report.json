@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "original_download_url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/BambooUAProvider.cs3",
   "original_version": 14,
-  "sha256_checksum": "7e9e63c5b42a7bb25c9bf1b4ebbfe5efceccfeba10a0db5322188569c597c50c",
+  "sha256_checksum": "89bfd1b6aff3589d7ebf1187543975d71e02ff796db15c9f0ef74b81605341fd",
   "license_spdx": "GPL-3.0",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -31,6 +31,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:40:30.229416+00:00",
+  "conversion_timestamp": "2026-12-10T21:36:42.768226+00:00",
   "passed": false
 }

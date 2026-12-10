@@ -2,14 +2,14 @@
   "extensionId": "zinkmovies",
   "originalPluginName": "Zinkmovies",
   "originalInternalName": "Zinkmovies",
-  "originalVersion": 23,
+  "originalVersion": 24,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Zinkmovies.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "49604051a3f0ddb33e7d5d39068a4524d16ceec18977c355b95dc96cc48e9224",
+  "cs3Sha256": "f304720507c108c176398cd8af10d2b03ef8f577c8b3a259b1127ba53e27d83c",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:37:10.024961+00:00"
+  "convertedAt": "2026-12-10T21:34:56.920460+00:00"
 }

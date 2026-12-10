@@ -408,7 +408,7 @@ class ExtractorDispatcher {
 
 class Provider {
     private mainUrl: string = "https://enc-dec.app";
-    private mirrorDomains: string[] = ["https://enc-dec.app", "https://enc-dec.app/api", "https://enc-dec.app/api/dec-cinejoy", "https://enc-dec.app/api/dec-flixcloud?type=stream"];
+    private mirrorDomains: string[] = ["https://enc-dec.app", "https://enc-dec.app", "https://enc-dec.app/api", "https://enc-dec.app/api/dec-cinejoy"];
     private defaultHeaders: Record<string, string> = {"Referer": "https://enc-dec.app/"};
 
     getSettings(): Settings {

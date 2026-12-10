@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "original_download_url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/DoramyWorldProvider.cs3",
   "original_version": 4,
-  "sha256_checksum": "e1a863fa7645675d6d974c269d3394ffd63e3745b770fe00c942225cbfab3b27",
+  "sha256_checksum": "9e1446316b0f84dcb3fcbdece0d0fbc74e1814d38397956a06141aa17dd37506",
   "license_spdx": "GPL-3.0",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -31,6 +31,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:40:33.464016+00:00",
+  "conversion_timestamp": "2026-12-10T21:36:44.319112+00:00",
   "passed": false
 }

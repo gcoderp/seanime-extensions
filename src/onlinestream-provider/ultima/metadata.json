@@ -2,14 +2,14 @@
   "extensionId": "ultima",
   "originalPluginName": "Ultima",
   "originalInternalName": "Ultima",
-  "originalVersion": 78,
+  "originalVersion": 79,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Ultima.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "RowdyRushya,Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "e0c7803d683220a5ecc9e3427e6f42782b8ddd3f70368b9d53f8d6f96fcd52f7",
+  "cs3Sha256": "a50fa1bc9d3f44dc546439b226a09203a709673a1639a74e46c00412e3d78ee5",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:37:02.392406+00:00"
+  "convertedAt": "2026-12-10T21:34:53.595208+00:00"
 }

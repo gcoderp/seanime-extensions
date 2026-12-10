@@ -9,7 +9,7 @@
     "CakesTwix"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "448da6344df546f1fd0cb3771c6ee9f1700ad2de55ac043ccee0aac6bb27bfc1",
+  "cs3Sha256": "8f393d2aaeefab4c7cc13d6c20490c37635506d3680719520e46c4fd92c77d41",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -19,5 +19,5 @@
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-09T19:40:41.358881+00:00"
+  "convertedAt": "2026-12-10T21:36:49.009285+00:00"
 }

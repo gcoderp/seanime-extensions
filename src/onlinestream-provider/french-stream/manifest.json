@@ -1,0 +1,15 @@
+{
+  "id": "french-stream",
+  "name": "FrenchStream",
+  "description": "FrenchStream (fs16.lol) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/french-stream/manifest.json",
+  "version": "1.29.0",
+  "author": "streamflix-reborn2",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "fr",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/french-stream/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/french-stream/code.js",
+  "icon": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/FrenchStreamIcon.png"
+}

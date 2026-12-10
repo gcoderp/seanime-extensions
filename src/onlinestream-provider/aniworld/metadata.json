@@ -2,14 +2,14 @@
   "extensionId": "aniworld",
   "originalPluginName": "Aniworld",
   "originalInternalName": "Aniworld",
-  "originalVersion": 29,
+  "originalVersion": 30,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Aniworld.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98,Hexated"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "d08ef4bf9d77645a213a6c16a9ad27419a7586503b62c1a49d0a83669a2a5b66",
+  "cs3Sha256": "04f3fd349d0c8bf10efc44e0058b0356966327850e252b125a558eaf558acf6a",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:35:57.704370+00:00"
+  "convertedAt": "2026-12-10T21:34:21.761404+00:00"
 }

@@ -1,0 +1,15 @@
+{
+  "id": "wiflix",
+  "name": "Wiflix",
+  "description": "Wiflix (flemmix.bio) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/wiflix/manifest.json",
+  "version": "1.15.0",
+  "author": "streamflix-reborn2",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "fr",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/wiflix/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/wiflix/code.js",
+  "icon": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/WiflixIcon.png"
+}

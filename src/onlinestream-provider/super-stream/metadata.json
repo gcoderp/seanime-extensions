@@ -2,14 +2,14 @@
   "extensionId": "super-stream",
   "originalPluginName": "SuperStream",
   "originalInternalName": "SuperStream",
-  "originalVersion": 58,
+  "originalVersion": 59,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "a61a2817e486e8efc561de9b6e1015f4550fd7ae5a537203412f1ecaae4d6802",
+  "cs3Sha256": "59bfb39509bd5fcfbcc48c15e33d2e1d94d9135f3addd3257411176499a9793f",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:36:52.369996+00:00"
+  "convertedAt": "2026-12-10T21:34:49.402287+00:00"
 }

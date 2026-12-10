@@ -4,8 +4,8 @@
   "original_author": "deleteBlack666",
   "original_repository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "original_download_url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/SimpsonsUATvProvider.cs3",
-  "original_version": 9,
-  "sha256_checksum": "8d11c9ea07fd5f63a01e75d0a402e0a132c8db0cd7d23aabe23a7a85256df900",
+  "original_version": 10,
+  "sha256_checksum": "0ea31a7d7e2f105544b744a8e48eca29459c78f2ec3b6c91767abeead510941d",
   "license_spdx": "GPL-3.0",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -31,6 +31,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:40:39.663545+00:00",
+  "conversion_timestamp": "2026-12-10T21:36:47.949982+00:00",
   "passed": false
 }

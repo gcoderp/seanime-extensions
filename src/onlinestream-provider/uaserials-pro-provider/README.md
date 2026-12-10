@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `uaserials-pro-provider`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.29.0` (Upstream CS3 v29)
+- **Version:** `1.37.0` (Upstream CS3 v37)
 - **Language:** `uk`
 - **Original Author(s):** CakesTwix
-- **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `d6dff69efb4c3e4a9bed261224650bb7dda694d617a5c5131dcad494ae10a759`
+- **Conversion Strategy:** `STRATEGY_1_GITHUB_SOURCE_RECOVERY`
+- **CS3 SHA-256:** `2b9e884bfb7bd158cce096532a1c9bc10a9e78a5c63a4f7b85f9ddd7ab611d6e`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

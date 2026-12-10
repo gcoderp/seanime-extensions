@@ -2,14 +2,14 @@
   "extensionId": "jellyfin",
   "originalPluginName": "Jellyfin",
   "originalInternalName": "Jellyfin",
-  "originalVersion": 11,
+  "originalVersion": 12,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Jellyfin.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "e52281c5931d23f39ca7448ae300bb4c849f7ad687baed1741817a5130ef4ac6",
+  "cs3Sha256": "3d57d4e1bdb4850df65cb84e0c7a8ba9529e8ce84af5e3a1b96f45cbfe455724",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:36:21.973827+00:00"
+  "convertedAt": "2026-12-10T21:34:33.724965+00:00"
 }

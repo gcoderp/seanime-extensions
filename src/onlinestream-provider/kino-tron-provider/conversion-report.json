@@ -4,8 +4,8 @@
   "original_author": "CakesTwix",
   "original_repository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "original_download_url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/KinoTronProvider.cs3",
-  "original_version": 19,
-  "sha256_checksum": "543933599ead4f2f656d7b9e448f1b4cce8e613563e24160204f93d178e95d9c",
+  "original_version": 20,
+  "sha256_checksum": "c41d59b0e84aff9b2fb7ad4f792699bc8a9b5f60631129481a9c4e8fddf476e9",
   "license_spdx": "GPL-3.0",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -31,6 +31,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:40:36.217198+00:00",
+  "conversion_timestamp": "2026-12-10T21:36:45.877745+00:00",
   "passed": false
 }

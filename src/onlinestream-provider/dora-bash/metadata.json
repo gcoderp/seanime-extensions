@@ -2,14 +2,14 @@
   "extensionId": "dora-bash",
   "originalPluginName": "DoraBash",
   "originalInternalName": "DoraBash",
-  "originalVersion": 24,
+  "originalVersion": 25,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DoraBash.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "077877ee13546d6e267e4100b2328467de5a91139bd920ced244a7b22b269268",
+  "cs3Sha256": "da9e8ec604ed53ec7d5948f51e00765ef3191db67dd7ff6aaaf006fb2cdf22c7",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:36:07.396614+00:00"
+  "convertedAt": "2026-12-10T21:34:26.308574+00:00"
 }

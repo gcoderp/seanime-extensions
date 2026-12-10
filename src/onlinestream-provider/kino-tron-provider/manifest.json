@@ -3,7 +3,7 @@
   "name": "KinoTronProvider",
   "description": "\u0422\u0432\u0456\u0439 KinoTron, \u0434\u0435 \u0444\u0456\u043b\u044c\u043c\u0438 \u0437\u0430\u0432\u0436\u0434\u0438 \u0443\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u043e\u044e.",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/kino-tron-provider/manifest.json",
-  "version": "1.19.0",
+  "version": "1.20.0",
   "author": "CakesTwix",
   "type": "onlinestream-provider",
   "language": "typescript",

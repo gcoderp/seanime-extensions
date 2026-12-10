@@ -4,8 +4,8 @@
   "original_author": "CakesTwix",
   "original_repository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "original_download_url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/UAFlixProvider.cs3",
-  "original_version": 26,
-  "sha256_checksum": "9284ecde179523c85eb5f6c1c43b01ddeaa16f4a685a21f75f3e54e2c45d1134",
+  "original_version": 27,
+  "sha256_checksum": "a24f0fa62b0a218e91370adf68bba4b1d06f4600e4433c980ffb274c046b09b1",
   "license_spdx": "GPL-3.0",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -31,6 +31,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:40:41.360293+00:00",
+  "conversion_timestamp": "2026-12-10T21:36:49.009805+00:00",
   "passed": false
 }

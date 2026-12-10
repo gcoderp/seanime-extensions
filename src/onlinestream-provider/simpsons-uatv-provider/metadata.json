@@ -2,14 +2,14 @@
   "extensionId": "simpsons-uatv-provider",
   "originalPluginName": "SimpsonsUATvProvider",
   "originalInternalName": "SimpsonsUATvProvider",
-  "originalVersion": 9,
+  "originalVersion": 10,
   "originalDownloadUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/SimpsonsUATvProvider.cs3",
   "originalRepositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "originalAuthors": [
     "deleteBlack666"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "8d11c9ea07fd5f63a01e75d0a402e0a132c8db0cd7d23aabe23a7a85256df900",
+  "cs3Sha256": "0ea31a7d7e2f105544b744a8e48eca29459c78f2ec3b6c91767abeead510941d",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:40:40.487358+00:00"
+  "convertedAt": "2026-12-10T21:36:48.452346+00:00"
 }

@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeCloud.cs3",
   "original_version": 12,
-  "sha256_checksum": "e6b38b7dc248858c69651c94c6315278682513a0964d825e2a0f4262d26d85c8",
+  "sha256_checksum": "00ac97af3bbd0771daad486a900e0d5a8fcc3ab668daf262c2fd7459f3687981",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:35:44.669118+00:00",
+  "conversion_timestamp": "2026-12-10T21:34:16.284965+00:00",
   "passed": false
 }

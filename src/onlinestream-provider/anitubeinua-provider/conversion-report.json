@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "original_download_url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/AnitubeinuaProvider.cs3",
   "original_version": 22,
-  "sha256_checksum": "0151709a66775fce683573e8bd0f798b853271ebee602a14d1d35d2c63172032",
+  "sha256_checksum": "9a4da468b63af45b603f8478b03c088ea20793f881ffd41d1eca693dce6a17ec",
   "license_spdx": "GPL-3.0",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -31,6 +31,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:40:29.391319+00:00",
+  "conversion_timestamp": "2026-12-10T21:36:42.241816+00:00",
   "passed": false
 }

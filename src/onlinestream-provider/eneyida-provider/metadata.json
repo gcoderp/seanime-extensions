@@ -9,7 +9,7 @@
     "CakesTwix"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "2947d81d3b8aeace00ad5efe95bd753a08fb65853e1fbdd5e495a86026f1079c",
+  "cs3Sha256": "8fb1f6c023cc7e116522ec5d59ce7f71e162801e253b3f9a292a48da1dabde67",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:40:35.339488+00:00"
+  "convertedAt": "2026-12-10T21:36:45.364012+00:00"
 }

@@ -3,7 +3,7 @@
   "name": "Anichi",
   "description": "AllManga/Mkissa Source",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/anichi/manifest.json",
-  "version": "1.36.0",
+  "version": "1.37.0",
   "author": "Hexated,Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

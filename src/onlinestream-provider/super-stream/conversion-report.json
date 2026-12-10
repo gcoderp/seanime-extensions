@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
-  "original_version": 58,
-  "sha256_checksum": "a61a2817e486e8efc561de9b6e1015f4550fd7ae5a537203412f1ecaae4d6802",
+  "original_version": 59,
+  "sha256_checksum": "59bfb39509bd5fcfbcc48c15e33d2e1d94d9135f3addd3257411176499a9793f",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:36:51.172789+00:00",
+  "conversion_timestamp": "2026-12-10T21:34:48.930625+00:00",
   "passed": false
 }

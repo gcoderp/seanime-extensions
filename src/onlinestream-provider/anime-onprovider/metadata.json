@@ -10,7 +10,7 @@
     "deleteBlack666"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "b95a4e971a40a80f56f99bc5e15418c9486503db8d8535552762aecde91850cd",
+  "cs3Sha256": "c96c014f101f4361cb792f4adbc74a5095ebd39fdb0e04983acf09d2a99f1b2f",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -19,5 +19,5 @@
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-09T19:40:28.532431+00:00"
+  "convertedAt": "2026-12-10T21:36:41.730629+00:00"
 }

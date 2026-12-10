@@ -1,11 +1,11 @@
 {
   "plugin_name": "Coflix",
   "original_plugin_id": "Coflix",
-  "original_author": "Phisher98",
-  "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
-  "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Coflix.cs3",
-  "original_version": 23,
-  "sha256_checksum": "94354971d549515d5dd8e364dabc43a86b54691a74e665a3610ab246cfd19c77",
+  "original_author": "streamflix-reborn2",
+  "original_repository": "https://github.com/zzikozz/test",
+  "original_download_url": "https://github.com/zzikozz/test/raw/refs/heads/main/CoflixProvider.cs3",
+  "original_version": 16,
+  "sha256_checksum": "af50db75ccb6c5cbb34d87c2faa7d991126f1911cd62305bb7eef4d09546f623",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,12 +27,11 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
-    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-09T19:36:03.446986+00:00",
+  "conversion_timestamp": "2026-12-10T21:37:32.767232+00:00",
   "passed": false
 }

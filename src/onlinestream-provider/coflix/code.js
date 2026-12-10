@@ -2,7 +2,7 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Coflix
-// Original Class: CoflixProvider
+// Original Class: CoflixPlugin
 // Strategy Used: STRATEGY_3_DEX_STRING_IR
 // ============================================================================
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -390,14 +390,14 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://api.tmdb.org";
-        this.mirrorDomains = ["https://api.tmdb.org", "https://api.tmdb.org/3", "https://api.tmdb.org/3", "https://api.tmdb.org/3/search"];
-        this.defaultHeaders = { "Referer": "https://api.tmdb.org/" };
+        this.mainUrl = "https://coflix.meme";
+        this.mirrorDomains = ["https://coflix.meme", "https://coflix.meme"];
+        this.defaultHeaders = { "Referer": "https://coflix.meme/" };
     }
     getSettings() {
         return {
-            episodeServers: ["filemoon", "vidhide", "streamwish", "voe"],
-            supportsDub: false,
+            episodeServers: ["dood", "filemoon", "streamtape", "streamwish", "vidhide", "voe"],
+            supportsDub: true,
         };
     }
     async searchSite(query) {
@@ -405,7 +405,7 @@ class Provider {
         const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(searchPath, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
-        const itemSelector = "#cfCastPanelCasting a.cf-cast-tag--photo";
+        const itemSelector = "#EXTINF:([\\d.]+)";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results = [];
         $(itemSelector).each((_, el) => {
@@ -458,7 +458,7 @@ class Provider {
         const { text: html } = await CsCompat.fetchWithMirrorFallback(targetUrl, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
         const episodes = [];
-        const epSelector = "#cfCastPanelRealisateurs span.cf-cast-name";
+        const epSelector = ".cf-stat-item[title='A\u00f1o'], .cf-stat-item[title='Ann\u00e9e'], .md-card-badge.year, .cf-movie-meta";
         const epNumSelector = ".epl-num, .ep-num";
         $(epSelector).each((idx, el) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
@@ -495,7 +495,7 @@ class Provider {
                 candidateEmbeds.push(embedUrl);
             }
         });
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "filemoon";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "dood";
         const preferred = candidateEmbeds.filter((u) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u) => preferred.indexOf(u) === -1));
         const videoSources = [];

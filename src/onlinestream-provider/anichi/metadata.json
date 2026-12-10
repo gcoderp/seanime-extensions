@@ -2,14 +2,14 @@
   "extensionId": "anichi",
   "originalPluginName": "Anichi",
   "originalInternalName": "Anichi",
-  "originalVersion": 36,
+  "originalVersion": 37,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Hexated,Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "7472db41ca61a55bd8908ca05fe20cf7da964d5436c142e277f8b3e724725f29",
+  "cs3Sha256": "46f137d145e2c14a5457e8112029613cd3c94682f2cfa4748e7e3a74d9ca330c",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:35:39.929821+00:00"
+  "convertedAt": "2026-12-10T21:34:13.847679+00:00"
 }

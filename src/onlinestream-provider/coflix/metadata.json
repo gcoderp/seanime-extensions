@@ -2,14 +2,14 @@
   "extensionId": "coflix",
   "originalPluginName": "Coflix",
   "originalInternalName": "Coflix",
-  "originalVersion": 23,
-  "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Coflix.cs3",
-  "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+  "originalVersion": 16,
+  "originalDownloadUrl": "https://github.com/zzikozz/test/raw/refs/heads/main/CoflixProvider.cs3",
+  "originalRepositoryUrl": "https://github.com/zzikozz/test",
   "originalAuthors": [
-    "Phisher98"
+    "streamflix-reborn2"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "94354971d549515d5dd8e364dabc43a86b54691a74e665a3610ab246cfd19c77",
+  "cs3Sha256": "af50db75ccb6c5cbb34d87c2faa7d991126f1911cd62305bb7eef4d09546f623",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:36:04.295107+00:00"
+  "convertedAt": "2026-12-10T21:37:33.431757+00:00"
 }

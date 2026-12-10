@@ -2,14 +2,14 @@
   "extensionId": "uaflix-provider",
   "originalPluginName": "UAFlixProvider",
   "originalInternalName": "UAFlixProvider",
-  "originalVersion": 26,
+  "originalVersion": 27,
   "originalDownloadUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/UAFlixProvider.cs3",
   "originalRepositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "originalAuthors": [
     "CakesTwix"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "9284ecde179523c85eb5f6c1c43b01ddeaa16f4a685a21f75f3e54e2c45d1134",
+  "cs3Sha256": "a24f0fa62b0a218e91370adf68bba4b1d06f4600e4433c980ffb274c046b09b1",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:40:42.514263+00:00"
+  "convertedAt": "2026-12-10T21:36:49.494394+00:00"
 }
