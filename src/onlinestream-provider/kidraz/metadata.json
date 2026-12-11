@@ -1,0 +1,21 @@
+{
+  "extensionId": "kidraz",
+  "originalPluginName": "Kidraz",
+  "originalInternalName": "Kidraz",
+  "originalVersion": 2,
+  "originalDownloadUrl": "https://github.com/zzikozz/test/raw/refs/heads/main/KidrazProvider.cs3",
+  "originalRepositoryUrl": "https://github.com/zzikozz/test",
+  "originalAuthors": [
+    "streamflix-reborn2"
+  ],
+  "license": "UNKNOWN",
+  "cs3Sha256": "83954c4508f79919f211655755708259baaad237afc1154d492323dbbf610bf5",
+  "converterVersion": "2.6.0",
+  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
+  "validationStatus": "NEEDS_REVIEW",
+  "liveTestStatus": "NOT_RUN",
+  "reviewReasons": [
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+  ],
+  "convertedAt": "2026-12-11T22:41:05.329414+00:00"
+}

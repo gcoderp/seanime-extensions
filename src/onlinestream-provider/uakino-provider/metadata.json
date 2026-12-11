@@ -2,14 +2,14 @@
   "extensionId": "uakino-provider",
   "originalPluginName": "UakinoProvider",
   "originalInternalName": "UakinoProvider",
-  "originalVersion": 37,
+  "originalVersion": 39,
   "originalDownloadUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/UakinoProvider.cs3",
   "originalRepositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "originalAuthors": [
     "CakesTwix"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "b86689af701a73fff2a744ef19b79f960a38da52327e6e7cf8233fc33043be08",
+  "cs3Sha256": "b8b1fccbf88f8de402f608951e9d74362c1954426d52bfb1dde7bb3663023a4d",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-09T19:40:44.251999+00:00"
+  "convertedAt": "2026-12-11T22:40:07.367644+00:00"
 }

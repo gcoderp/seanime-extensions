@@ -4,8 +4,8 @@
   "original_author": "streamflix-reborn2",
   "original_repository": "https://github.com/zzikozz/test",
   "original_download_url": "https://github.com/zzikozz/test/raw/refs/heads/main/CoflixProvider.cs3",
-  "original_version": 16,
-  "sha256_checksum": "af50db75ccb6c5cbb34d87c2faa7d991126f1911cd62305bb7eef4d09546f623",
+  "original_version": 21,
+  "sha256_checksum": "ed1bc8680d6862b65210103f7d4ce62cd53e8f39469ba5f240eedd5ba82dc96f",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-10T21:37:32.767232+00:00",
+  "conversion_timestamp": "2026-12-11T22:41:03.645968+00:00",
   "passed": false
 }

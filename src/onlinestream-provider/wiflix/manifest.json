@@ -3,7 +3,7 @@
   "name": "Wiflix",
   "description": "Wiflix (flemmix.bio) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/wiflix/manifest.json",
-  "version": "1.15.0",
+  "version": "1.17.0",
   "author": "streamflix-reborn2",
   "type": "onlinestream-provider",
   "language": "typescript",

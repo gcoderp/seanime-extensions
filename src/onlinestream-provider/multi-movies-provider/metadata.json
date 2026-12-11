@@ -2,14 +2,14 @@
   "extensionId": "multi-movies-provider",
   "originalPluginName": "MultiMoviesProvider",
   "originalInternalName": "MultiMoviesProvider",
-  "originalVersion": 58,
+  "originalVersion": 59,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MultiMoviesProvider.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "cfe1396064b86556121e98bc09dedd291903484bd59dc3a1daf01ba3d043cd81",
+  "cs3Sha256": "b2189f22a5da4c164fc4f88fb35dfc30fb291f792f8c48d2001ccbacf761809c",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-10T21:34:40.709410+00:00"
+  "convertedAt": "2026-12-11T22:36:56.859324+00:00"
 }

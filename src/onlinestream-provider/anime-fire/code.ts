@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: AnimeFire
-// Original Class: AnimeFire
-// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
+// Original Class: AnimeFireProvider
+// Strategy Used: STRATEGY_3_DEX_STRING_IR
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://animefire.io";
-    private mirrorDomains: string[] = ["https://animefire.io", "https://animefire.io", "https://animefire.io/animes", "https://animefire.io/video"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://animefire.io/"};
+    private mainUrl: string = "https://www.blogger.com";
+    private mirrorDomains: string[] = ["https://www.blogger.com", "https://www.blogger.com", "https://www.blogger.com", "https://www.blogger.com/_/BloggerVideoPlayerUi/data/batchexecute"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://www.blogger.com/"};
 
     getSettings(): Settings {
         return {
@@ -420,7 +420,7 @@ class Provider {
 
     private async searchSite(query: string): Promise<SearchResult[]> {
         const queryEncoded = encodeURIComponent((query || "").trim());
-        const searchPath = "$SEARCH_PATH/${query.trim().replace(?q={query}".replace("{query}", queryEncoded);
+        const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(
             searchPath,
             this.mirrorDomains,
@@ -429,7 +429,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const itemSelector = ".anime-poster img";
-        const titleSelector = "a[href*='/animes/'], a[href*='/filmes/']";
+        const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
         $(itemSelector).each((_: number, el: GojaDocElement) => {
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "div.divSinopse span.spanAnimeInfo";
-        const epNumSelector = "div.divSinopse";
+        const epSelector = ".card-footer span";
+        const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";

@@ -2,14 +2,14 @@
   "extensionId": "fibwatch",
   "originalPluginName": "Fibwatch",
   "originalInternalName": "Fibwatch",
-  "originalVersion": 18,
+  "originalVersion": 19,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fibwatch.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "d13f78aa51b2e393ae14e32ce7171ef6f9f9babd085992c10877a5ae7759c0e9",
+  "cs3Sha256": "3b0093df7f8ed5bc9003cbe65bf7d5992215fd3d166d05e92c57db7a3bbeb6a0",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-10T21:34:27.281984+00:00"
+  "convertedAt": "2026-12-11T22:36:34.707013+00:00"
 }

@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `multi-movies-provider`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.58.0` (Upstream CS3 v58)
+- **Version:** `1.59.0` (Upstream CS3 v59)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `cfe1396064b86556121e98bc09dedd291903484bd59dc3a1daf01ba3d043cd81`
+- **CS3 SHA-256:** `b2189f22a5da4c164fc4f88fb35dfc30fb291f792f8c48d2001ccbacf761809c`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

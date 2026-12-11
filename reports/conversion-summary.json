@@ -1,11 +1,11 @@
 {
-  "last_run_timestamp": "2026-12-10T21:37:41.140747+00:00",
+  "last_run_timestamp": "2026-12-11T22:41:18.478037+00:00",
   "converter_version": "2.6.0",
   "mode": "live",
-  "total_processed": 423,
-  "successful_count": 11,
-  "failed_count": 14,
-  "needs_review_count": 398,
+  "total_processed": 425,
+  "successful_count": 18,
+  "failed_count": 12,
+  "needs_review_count": 395,
   "skipped_count": 0,
-  "published_in_marketplace": 22
+  "published_in_marketplace": 28
 }

@@ -3,7 +3,7 @@
   "name": "Coflix",
   "description": "Coflix (coflix.meme) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/coflix/manifest.json",
-  "version": "1.16.0",
+  "version": "1.21.0",
   "author": "streamflix-reborn2",
   "type": "onlinestream-provider",
   "language": "typescript",

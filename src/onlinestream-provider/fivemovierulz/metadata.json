@@ -2,7 +2,7 @@
   "extensionId": "fivemovierulz",
   "originalPluginName": "Fivemovierulz",
   "originalInternalName": "Fivemovierulz",
-  "originalVersion": 16,
+  "originalVersion": 17,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fivemovierulz.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
@@ -10,7 +10,7 @@
     "Dilip"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "7f006ac938797763b51ca390d1e34b171921b323257ccf2ef36204687127eacd",
+  "cs3Sha256": "d9718c2c0cb31488e8ff66ac913f88b3c66f408eac50126627be62d3f702e6da",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-10T21:34:28.186203+00:00"
+  "convertedAt": "2026-12-11T22:36:36.258579+00:00"
 }

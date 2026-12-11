@@ -1,0 +1,15 @@
+{
+  "id": "un-jour-un-film",
+  "name": "1jour1film",
+  "description": "1jour1film (1jour1film1226.cfd) : films et s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/un-jour-un-film/manifest.json",
+  "version": "1.2.0",
+  "author": "streamflix-reborn2",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "fr",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/un-jour-un-film/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/un-jour-un-film/code.js",
+  "icon": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/UnJourUnFilmIcon.jpg"
+}

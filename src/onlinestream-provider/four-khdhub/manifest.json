@@ -3,7 +3,7 @@
   "name": "FourKHDHub",
   "description": "4K Movies Extension by HDHUB4U",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/four-khdhub/manifest.json",
-  "version": "1.47.0",
+  "version": "1.48.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",
