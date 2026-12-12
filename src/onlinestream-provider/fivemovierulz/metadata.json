@@ -10,7 +10,7 @@
     "Dilip"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "d9718c2c0cb31488e8ff66ac913f88b3c66f408eac50126627be62d3f702e6da",
+  "cs3Sha256": "fd78c0b119cdbd5f3080fff3bef578ab27f3650216980b4e411f52b8a20920ca",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-11T22:36:36.258579+00:00"
+  "convertedAt": "2026-12-12T21:12:54.279722+00:00"
 }

@@ -4,8 +4,8 @@
   "original_author": "streamflix-reborn2",
   "original_repository": "https://github.com/zzikozz/test",
   "original_download_url": "https://github.com/zzikozz/test/raw/refs/heads/main/KidrazProvider.cs3",
-  "original_version": 2,
-  "sha256_checksum": "83954c4508f79919f211655755708259baaad237afc1154d492323dbbf610bf5",
+  "original_version": 3,
+  "sha256_checksum": "87d5d15b9cc9ec7862f8078ae52226acbc0baf2c675fe8328e1009deafd296fd",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-11T22:41:04.497067+00:00",
+  "conversion_timestamp": "2026-12-12T21:16:34.946134+00:00",
   "passed": false
 }

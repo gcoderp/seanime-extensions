@@ -1,12 +1,12 @@
 [
   {
-    "plugin_name": "Dima toon",
-    "original_plugin_id": "dima-toon",
-    "original_author": "Abodabodd",
-    "original_repository": "https://github.com/Abodabodd/re-3arabi",
-    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/dima-toon.cs3",
-    "original_version": 2,
-    "sha256_checksum": "cc92b98d7eb1eac19ef9c450363ec88fc881ad2deb36aa51a93ae48d3ab45b85",
+    "plugin_name": "AnimeUnity",
+    "original_plugin_id": "AnimeUnity",
+    "original_author": "doGior",
+    "original_repository": "https://github.com/doGior/doGiorsHadEnough",
+    "original_download_url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/AnimeUnity.cs3",
+    "original_version": 30,
+    "sha256_checksum": "285f4d34eb72f0d7ea3fd3702c0209540abffd6f99e0ca33db64ea32f55166ab",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
@@ -32,17 +32,53 @@
     "error_messages": [
       "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
     ],
-    "conversion_timestamp": "2026-12-11T22:37:40.732341+00:00",
+    "conversion_timestamp": "2026-12-12T21:14:30.766793+00:00",
     "passed": false
   },
   {
-    "plugin_name": "Egydead",
-    "original_plugin_id": "Egydead",
-    "original_author": "Abodabodd",
-    "original_repository": "https://github.com/Abodabodd/re-3arabi",
-    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Egydead.cs3",
+    "plugin_name": "OK",
+    "original_plugin_id": "OK",
+    "original_author": "ByAyzen",
+    "original_repository": "https://github.com/Kraptor123/Cs-Karma",
+    "original_download_url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/OK.cs3",
+    "original_version": 9,
+    "sha256_checksum": "91b4686bd7c505b7a97ad3676add3c4c43114d166ba8caabebceaaeef9f81bcd",
+    "license_spdx": "UNKNOWN",
+    "detected_provider_type": "onlinestream-provider",
+    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
+    "source_recovery_status": "RECOVERED",
+    "decompilation_status": "BINARY_DEX_IR_OK",
+    "kotlin_reconstruction_status": "SUCCESS",
+    "translation_status": "SUCCESS",
+    "typescript_compilation_status": "SUCCESS",
+    "seanime_compatibility_status": "FAIL",
+    "js_parse_status": "PASS",
+    "live_test_status": "NOT_RUN",
+    "search_test_status": "FAIL",
+    "episode_test_status": "FAIL",
+    "extractor_test_status": "FAIL",
+    "overall_status": "FAILED",
+    "review_reasons": [],
+    "license_notice": true,
+    "known_unsupported_methods": [],
+    "warnings": [
+      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
+      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
+    ],
+    "error_messages": [
+      "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
+    ],
+    "conversion_timestamp": "2026-12-12T21:15:31.888736+00:00",
+    "passed": false
+  },
+  {
+    "plugin_name": "Subsplease",
+    "original_plugin_id": "Subsplease",
+    "original_author": "ByAyzen",
+    "original_repository": "https://github.com/Kraptor123/Cs-Karma",
+    "original_download_url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Subsplease.cs3",
     "original_version": 4,
-    "sha256_checksum": "1c1c31fc1338d3439a90aacb6198326831a3e7af4d52e7aef5b14f30d0397b05",
+    "sha256_checksum": "a318b63f10570e4946ab57870c5240d620629abc1600c0c95efe2c6ad5170709",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
@@ -68,43 +104,7 @@
     "error_messages": [
       "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
     ],
-    "conversion_timestamp": "2026-12-11T22:37:42.798536+00:00",
-    "passed": false
-  },
-  {
-    "plugin_name": "CineAgora",
-    "original_plugin_id": "CineAgora",
-    "original_author": "lawlietbr",
-    "original_repository": "https://github.com/lawlietbr/lietrepo",
-    "original_download_url": "https://github.com/lawlietbr/lietrepo/raw/refs/heads/main/builds/CineAgora.cs3",
-    "original_version": 1,
-    "sha256_checksum": "200a2f2d6293d9fff75e36ef4475248d5868b6bf57905842a037719a245d1544",
-    "license_spdx": "UNKNOWN",
-    "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
-    "source_recovery_status": "RECOVERED",
-    "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "SUCCESS",
-    "translation_status": "SUCCESS",
-    "typescript_compilation_status": "SUCCESS",
-    "seanime_compatibility_status": "FAIL",
-    "js_parse_status": "PASS",
-    "live_test_status": "NOT_RUN",
-    "search_test_status": "FAIL",
-    "episode_test_status": "FAIL",
-    "extractor_test_status": "FAIL",
-    "overall_status": "FAILED",
-    "review_reasons": [],
-    "license_notice": true,
-    "known_unsupported_methods": [],
-    "warnings": [
-      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
-      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
-    ],
-    "error_messages": [
-      "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
-    ],
-    "conversion_timestamp": "2026-12-11T22:40:12.426103+00:00",
+    "conversion_timestamp": "2026-12-12T21:15:35.732024+00:00",
     "passed": false
   },
   {
@@ -114,7 +114,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-11T22:41:08.374609+00:00"
+    "conversion_timestamp": "2026-12-12T21:16:38.449967+00:00"
   },
   {
     "plugin_name": "FanStreamGF",
@@ -123,7 +123,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-11T22:41:16.799253+00:00"
+    "conversion_timestamp": "2026-12-12T21:16:47.370830+00:00"
   },
   {
     "plugin_name": "GogoFlixGF",
@@ -132,7 +132,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-11T22:41:16.885737+00:00"
+    "conversion_timestamp": "2026-12-12T21:16:47.441303+00:00"
   },
   {
     "plugin_name": "FrembedGF",
@@ -141,7 +141,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-11T22:41:16.986649+00:00"
+    "conversion_timestamp": "2026-12-12T21:16:47.566310+00:00"
   },
   {
     "plugin_name": "FilmoFlixGF",
@@ -150,7 +150,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-11T22:41:17.079687+00:00"
+    "conversion_timestamp": "2026-12-12T21:16:47.640594+00:00"
   },
   {
     "plugin_name": "MovixGF",
@@ -159,7 +159,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-11T22:41:17.174423+00:00"
+    "conversion_timestamp": "2026-12-12T21:16:47.709505+00:00"
   },
   {
     "plugin_name": "AfterDarkGF",
@@ -168,7 +168,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-11T22:41:17.298781+00:00"
+    "conversion_timestamp": "2026-12-12T21:16:47.782603+00:00"
   },
   {
     "plugin_name": "SadisflixGF",
@@ -177,7 +177,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-11T22:41:18.151950+00:00"
+    "conversion_timestamp": "2026-12-12T21:16:48.654700+00:00"
   },
   {
     "plugin_name": "WookafrGF",
@@ -186,6 +186,6 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-11T22:41:18.262185+00:00"
+    "conversion_timestamp": "2026-12-12T21:16:48.760943+00:00"
   }
 ]

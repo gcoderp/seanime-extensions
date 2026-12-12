@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fivemovierulz.cs3",
   "original_version": 17,
-  "sha256_checksum": "d9718c2c0cb31488e8ff66ac913f88b3c66f408eac50126627be62d3f702e6da",
+  "sha256_checksum": "fd78c0b119cdbd5f3080fff3bef578ab27f3650216980b4e411f52b8a20920ca",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-11T22:36:35.480057+00:00",
+  "conversion_timestamp": "2026-12-12T21:12:53.653137+00:00",
   "passed": false
 }

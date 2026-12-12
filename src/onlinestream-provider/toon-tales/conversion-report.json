@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
   "original_version": 6,
-  "sha256_checksum": "b15f1000e87ed979c6beaf71ff7c6373ac72a473b119e8f8e23221d2acc00d60",
+  "sha256_checksum": "868750b44afec3d3b54a5d311aff317e0745953823bdbc903a17135e399929d3",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-11T22:37:13.593096+00:00",
+  "conversion_timestamp": "2026-12-12T21:13:25.828590+00:00",
   "passed": false
 }

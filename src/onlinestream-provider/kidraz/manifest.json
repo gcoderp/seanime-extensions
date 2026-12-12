@@ -3,7 +3,7 @@
   "name": "Kidraz",
   "description": "Kidraz (zagziv.com) : films en streaming VF/VOSTFR. CloudStream extension.",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/kidraz/manifest.json",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": "streamflix-reborn2",
   "type": "onlinestream-provider",
   "language": "typescript",

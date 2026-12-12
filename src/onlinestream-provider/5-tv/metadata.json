@@ -2,20 +2,18 @@
   "extensionId": "5-tv",
   "originalPluginName": "5TV",
   "originalInternalName": "5TV",
-  "originalVersion": 3,
+  "originalVersion": 4,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/5TV.cs3",
   "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
   "originalAuthors": [
     "Abodabodd"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "c6a3061cac406cc259c82996c07bcff9a8737e73228437832a67b799eb26009b",
+  "cs3Sha256": "f995405fd4dbdaac21b9d0eb0059dc3af2d9f1064b35d502ee330182126eae7d",
   "converterVersion": "2.6.0",
-  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
-  "validationStatus": "NEEDS_REVIEW",
+  "conversionStrategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
+  "validationStatus": "SUCCESS",
   "liveTestStatus": "NOT_RUN",
-  "reviewReasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
-  ],
-  "convertedAt": "2026-12-11T22:37:28.506579+00:00"
+  "reviewReasons": [],
+  "convertedAt": "2026-12-12T21:13:40.934824+00:00"
 }

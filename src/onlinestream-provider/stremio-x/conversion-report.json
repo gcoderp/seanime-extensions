@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioX.cs3",
   "original_version": 33,
-  "sha256_checksum": "b7646febf83157e8a49f48f63095d7bb7dd4445dd5b8b50f19997b3803ee06ac",
+  "sha256_checksum": "e09fa5e5595285437928a1b45318734b27bd4d2660e1285c3e3dfa9e485752bf",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-11T22:37:09.855564+00:00",
+  "conversion_timestamp": "2026-12-12T21:13:22.508840+00:00",
   "passed": false
 }

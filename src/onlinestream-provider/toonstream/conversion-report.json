@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Toonstream.cs3",
   "original_version": 16,
-  "sha256_checksum": "f99372c7cb0706a51a317a4f4937a209936176985cff929f2ae61e57a3817ff2",
+  "sha256_checksum": "8d2eca9c5f595985e410c5b58c2c46b3099f1805c72960234c1631e26f9a7c6e",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-11T22:37:12.906537+00:00",
+  "conversion_timestamp": "2026-12-12T21:13:25.166568+00:00",
   "passed": false
 }

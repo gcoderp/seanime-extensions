@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ZDKSerials.cs3",
   "original_version": 3,
-  "sha256_checksum": "1204a51b732c2905dc407d4f288ae2571c7a06300ec744e43c4764abdb4c7337",
+  "sha256_checksum": "91a9b4d15e32c20cec5620ae3ec7166684684d9475dc6e84674195165e62077e",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-11T22:37:21.952435+00:00",
+  "conversion_timestamp": "2026-12-12T21:13:34.064118+00:00",
   "passed": false
 }

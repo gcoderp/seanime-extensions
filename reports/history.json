@@ -1,16 +1,5 @@
 [
   {
-    "last_run_timestamp": "2026-11-04T10:32:39.213099+00:00",
-    "converter_version": "2.6.0",
-    "mode": "live",
-    "total_processed": 418,
-    "successful_count": 310,
-    "failed_count": 20,
-    "needs_review_count": 88,
-    "skipped_count": 0,
-    "published_in_marketplace": 293
-  },
-  {
     "last_run_timestamp": "2026-11-04T12:29:25.637618+00:00",
     "converter_version": "2.6.0",
     "mode": "fixtures",
@@ -548,5 +537,16 @@
     "needs_review_count": 395,
     "skipped_count": 0,
     "published_in_marketplace": 28
+  },
+  {
+    "last_run_timestamp": "2026-12-12T21:16:48.929545+00:00",
+    "converter_version": "2.6.0",
+    "mode": "live",
+    "total_processed": 425,
+    "successful_count": 18,
+    "failed_count": 12,
+    "needs_review_count": 395,
+    "skipped_count": 0,
+    "published_in_marketplace": 27
   }
 ]
