@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: KinostrainProvider
-// Original Class: KinostrainProviderPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: KinostrainProvider
+// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://api.datavex.ws";
-    private mirrorDomains: string[] = ["https://api.datavex.ws", "https://api.datavex.ws"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://api.datavex.ws/"};
+    private mainUrl: string = "https://kinostrain.com";
+    private mirrorDomains: string[] = ["https://kinostrain.com", "https://api.kinostrain.com/api/search?q=", "https://kinostrain.com"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://kinostrain.com/"};
 
     getSettings(): Settings {
         return {

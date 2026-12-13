@@ -1,0 +1,15 @@
+{
+  "id": "xcine",
+  "name": "Xcine",
+  "description": "Enth\u00e4lt: Xcine, Movie4k, Streamcloud, Kinokiste",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/xcine/manifest.json",
+  "version": "1.15.0",
+  "author": "Bnyro",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "de",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/xcine/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/xcine/code.js",
+  "icon": "https://www.google.com/s2/favicons?domain=https://xcine.ru&sz=%size%"
+}

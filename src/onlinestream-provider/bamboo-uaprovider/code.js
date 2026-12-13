@@ -2,8 +2,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: BambooUAProvider
-// Original Class: BambooUAProviderPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: BambooUAProvider
+// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
 // ============================================================================
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
 // Injected into converted TypeScript extensions to bridge Cloudstream Kotlin idioms cleanly inside Goja.
@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://ashdi.vip";
-        this.mirrorDomains = ["https://ashdi.vip", "https://ashdi.vip"];
-        this.defaultHeaders = { "Referer": "https://ashdi.vip/" };
+        this.mainUrl = "https://bambooua.com";
+        this.mirrorDomains = ["https://bambooua.com", "https://bambooua.com"];
+        this.defaultHeaders = { "Referer": "https://bambooua.com/" };
     }
     getSettings() {
         return {
@@ -402,7 +402,7 @@ class Provider {
     }
     async searchSite(query) {
         const queryEncoded = encodeURIComponent((query || "").trim());
-        const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
+        const searchPath = "/search?do={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(searchPath, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
         const itemSelector = ".favorites-slider article.swiper-slide";
@@ -458,8 +458,8 @@ class Provider {
         const { text: html } = await CsCompat.fetchWithMirrorFallback(targetUrl, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
         const episodes = [];
-        const epSelector = ".player-footer_tabs a[href]";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epSelector = "script[type*=json]";
+        const epNumSelector = "div.poster img";
         $(epSelector).each((idx, el) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
             if (!rawHref)

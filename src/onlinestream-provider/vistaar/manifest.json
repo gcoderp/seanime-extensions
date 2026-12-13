@@ -1,0 +1,15 @@
+{
+  "id": "vistaar",
+  "name": "Vistaar",
+  "description": "Jio TV channels (sign in with your own number to unlock your plan's channels) plus free live channels from iptv-org",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/vistaar/manifest.json",
+  "version": "1.1.0",
+  "author": "Phisher98",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "hi",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/vistaar/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/vistaar/code.js",
+  "icon": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Vistaar.png"
+}

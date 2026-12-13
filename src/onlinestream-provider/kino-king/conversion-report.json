@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/Bnyro/GermanProviders",
   "original_download_url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/KinoKing.cs3",
   "original_version": 1,
-  "sha256_checksum": "d8109caff4f539bcff50a0afffa857e2ecac4a25d4d5a48ba5358b6a1a7ef6d8",
+  "sha256_checksum": "37f4045132f72901abfe75008a0c99f66c0006722e6e075c23a7cdba33639b2f",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-12T21:16:26.446457+00:00",
+  "conversion_timestamp": "2026-12-13T20:36:55.426228+00:00",
   "passed": false
 }
