@@ -301,8 +301,8 @@ class AniListResolver {
 }
 
 class Provider {
-    private mainUrl: string = "https://api.tmdb.org";
-    private defaultHeaders: Record<string, string> = {"Referer": "https://api.tmdb.org/"};
+    private mainUrl: string = "https://validate.multiup2.workers.dev";
+    private defaultHeaders: Record<string, string> = {"Referer": "https://validate.multiup2.workers.dev/"};
 
     getSettings(): TorrentProviderSettings {
         return {

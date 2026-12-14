@@ -2,8 +2,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: AnimeRift
-// Original Class: AnimeRiftPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: AnimeRift
+// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
 // ============================================================================
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
 // Injected into converted TypeScript extensions to bridge Cloudstream Kotlin idioms cleanly inside Goja.
@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://gateway.kindlewick.xyz";
-        this.mirrorDomains = ["https://gateway.kindlewick.xyz", "https://gateway.kindlewick.xyz/api/v5", "https://gateway.kindlewick.xyz/api/v5/auth/register/device?restore_session=1", "https://gateway.kindlewick.xyz/api/v5/library/details"];
-        this.defaultHeaders = { "Referer": "https://gateway.kindlewick.xyz/" };
+        this.mainUrl = "https://gateway.kindlewick.xyz/api/v5";
+        this.mirrorDomains = ["https://gateway.kindlewick.xyz/api/v5", "https://gateway.kindlewick.xyz/api/v5", "https://gateway.kindlewick.xyz/api/v5/auth/register/device?restore_session=1", "https://gateway.kindlewick.xyz/api/v5/library/details"];
+        this.defaultHeaders = { "Referer": "https://gateway.kindlewick.xyz/api/v5/", "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36" };
     }
     getSettings() {
         return {

@@ -300,8 +300,8 @@ class AniListResolver {
 }
 class Provider {
     constructor() {
-        this.mainUrl = "https://api.tmdb.org";
-        this.defaultHeaders = { "Referer": "https://api.tmdb.org/" };
+        this.mainUrl = "https://validate.multiup2.workers.dev";
+        this.defaultHeaders = { "Referer": "https://validate.multiup2.workers.dev/" };
     }
     getSettings() {
         return {

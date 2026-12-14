@@ -1,16 +1,16 @@
 {
   "plugin_name": "LayarKaca",
   "original_plugin_id": "LayarKaca",
-  "original_author": "kraptor, Phisher98, Hexated",
-  "original_repository": "https://github.com/Kraptor123/Cs-Karma",
-  "original_download_url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/LayarKaca.cs3",
-  "original_version": 17,
-  "sha256_checksum": "cf87d075af9e675fd98a3f66c654e16f143d551d698025414adbfdfe041e62d4",
-  "license_spdx": "UNKNOWN",
+  "original_author": "Hexated, Asm0d3usX",
+  "original_repository": "https://github.com/Asm0d3usX/CloudX",
+  "original_download_url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/LayarKaca.cs3",
+  "original_version": 1,
+  "sha256_checksum": "e7a563424684c5c8c1e19781ef5e0eafafbfc8c1516acdda45af354d09dea7d1",
+  "license_spdx": "MIT",
   "detected_provider_type": "onlinestream-provider",
-  "strategy": "STRATEGY_3_DEX_STRING_IR",
+  "strategy": "STRATEGY_2_JADX_JAVA_AST",
   "source_recovery_status": "DEX_FALLBACK",
-  "decompilation_status": "BINARY_DEX_IR_OK",
+  "decompilation_status": "JADX_OK",
   "kotlin_reconstruction_status": "PARTIAL",
   "translation_status": "SUCCESS",
   "typescript_compilation_status": "SUCCESS",
@@ -20,19 +20,14 @@
   "search_test_status": "MOCK_PASS",
   "episode_test_status": "MOCK_PASS",
   "extractor_test_status": "MOCK_PASS",
-  "overall_status": "NEEDS_REVIEW",
-  "review_reasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
-  ],
-  "license_notice": true,
+  "overall_status": "SUCCESS",
+  "review_reasons": [],
+  "license_notice": false,
   "known_unsupported_methods": [],
   "warnings": [
-    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
-    "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
-    "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-13T20:35:59.921759+00:00",
-  "passed": false
+  "conversion_timestamp": "2026-12-14T18:32:07.340296+00:00",
+  "passed": true
 }

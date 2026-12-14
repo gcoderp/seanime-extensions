@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Serienstream
-// Original Class: SerienstreamPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: ConvertedCloudstreamProvider
+// Strategy Used: STRATEGY_2_JADX_JAVA_AST
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://aniworld.to";
-    private mirrorDomains: string[] = ["https://aniworld.to", "https://aniworld.to"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://aniworld.to/"};
+    private mainUrl: string = "https://serienstream.to";
+    private mirrorDomains: string[] = ["https://serienstream.to", "https://serienstream.to"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://serienstream.to/"};
 
     getSettings(): Settings {
         return {
@@ -428,8 +428,8 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "#season-nav ul > li a";
-        const titleSelector = "h3 a, .film-name a, .title, a";
+        const itemSelector = ".popular-page > div, .popular-page > section";
+        const titleSelector = "a.show-card";
         const results: SearchResult[] = [];
 
         $(itemSelector).each((_: number, el: GojaDocElement) => {
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = ".episode-section .episode-row";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epSelector = ".popular-page > div, .popular-page > section";
+        const epNumSelector = "div > h2, div > h3";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
@@ -529,7 +529,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const serverSelector = "iframe[src], div.server-item[data-embed], a[data-video], source[src]";
+        const serverSelector = ".popular-page > div, .popular-page > section";
         const candidateEmbeds: string[] = [];
 
         $(serverSelector).each((_: number, el: GojaDocElement) => {

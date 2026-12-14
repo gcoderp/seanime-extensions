@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: SuperStream
-// Original Class: SuperStreamPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: ConvertedCloudstreamProvider
+// Strategy Used: STRATEGY_2_JADX_JAVA_AST
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,13 +407,13 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://www.febbox.com";
-    private mirrorDomains: string[] = ["https://www.febbox.com", "https://www.febbox.com", "https://www.febbox.com/console/file_download?fids=[\"", "https://www.febbox.com/console/file_list"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://www.febbox.com/"};
+    private mainUrl: string = "https://validate.multiup2.workers.dev";
+    private mirrorDomains: string[] = ["https://validate.multiup2.workers.dev", "https://supportbot.phisher2.workers.dev", "https://validate.multiup2.workers.dev"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://validate.multiup2.workers.dev/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["filemoon", "streamwish", "vidhide"],
+            episodeServers: ["streamwish", "vidhide", "filemoon"],
             supportsDub: true,
         };
     }
@@ -428,8 +428,8 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = ".btn.btn-primary.btn-user.btn-success1.m-1";
-        const titleSelector = "h3 a, .film-name a, .title, a";
+        const itemSelector = "div.list_scroll > div > div,tbody tr";
+        const titleSelector = "p.file_name_show";
         const results: SearchResult[] = [];
 
         $(itemSelector).each((_: number, el: GojaDocElement) => {
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = ".cloudflare.com";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epSelector = "div.list_scroll > div > div,tbody tr";
+        const epNumSelector = "div.file_icon img";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
@@ -529,7 +529,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const serverSelector = "iframe[src], div.server-item[data-embed], a[data-video], source[src]";
+        const serverSelector = "div.list_scroll > div > div,tbody tr";
         const candidateEmbeds: string[] = [];
 
         $(serverSelector).each((_: number, el: GojaDocElement) => {
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "filemoon";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "streamwish";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Wiflix
-// Original Class: WiflixPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: ConvertedCloudstreamProvider
+// Strategy Used: STRATEGY_2_JADX_JAVA_AST
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,13 +407,13 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://ww1.wiflix-adresses.fun";
-    private mirrorDomains: string[] = ["https://ww1.wiflix-adresses.fun", "https://ww1.wiflix-adresses.fun", "https://ww1.wiflix-adresses.fun"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://ww1.wiflix-adresses.fun/"};
+    private mainUrl: string = "https://lplaygo.com";
+    private mirrorDomains: string[] = ["https://lplaygo.com", "https://lplaygo.com"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://lplaygo.com/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["dood", "filemoon", "streamtape", "streamwish", "vidhide", "voe"],
+            episodeServers: ["voe", "dood", "vidhide", "streamwish", "filemoon", "streamtape"],
             supportsDub: true,
         };
     }
@@ -428,8 +428,8 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = ".content.insideblock";
-        const titleSelector = "h3 a, .film-name a, .title, a";
+        const itemSelector = "script[type=text/javascript]";
+        const titleSelector = "a.mov-t[href]";
         const results: SearchResult[] = [];
 
         $(itemSelector).each((_: number, el: GojaDocElement) => {
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = ".flemmix.bio";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epSelector = "script[type=text/javascript]";
+        const epNumSelector = ".newcarusel .owl-carousel, .owl-carousel.caroustyle";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
@@ -529,7 +529,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const serverSelector = "iframe[src], div.server-item[data-embed], a[data-video], source[src]";
+        const serverSelector = "script[type=text/javascript]";
         const candidateEmbeds: string[] = [];
 
         $(serverSelector).each((_: number, el: GojaDocElement) => {
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "dood";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "voe";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

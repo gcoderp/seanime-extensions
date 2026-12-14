@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Xcine
-// Original Class: XCinePlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: ConvertedCloudstreamProvider
+// Strategy Used: STRATEGY_2_JADX_JAVA_AST
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,20 +407,20 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://xcine.ru";
-    private mirrorDomains: string[] = ["https://xcine.ru", "https://xcine.ru"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://xcine.ru/"};
+    private mainUrl: string = "https://dood.re";
+    private mirrorDomains: string[] = ["https://dood.re", "https://dood.re"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://dood.re/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["dood", "filemoon", "streamtape", "streamwish", "vidhide", "voe"],
+            episodeServers: ["dood", "streamwish", "voe", "filemoon", "streamtape", "vidhide"],
             supportsDub: false,
         };
     }
 
     private async searchSite(query: string): Promise<SearchResult[]> {
         const queryEncoded = encodeURIComponent((query || "").trim());
-        const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
+        const searchPath = "/data/browse/?lang=2&keyword={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(
             searchPath,
             this.mirrorDomains,
