@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `french-stream`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.29.0` (Upstream CS3 v29)
+- **Version:** `1.30.0` (Upstream CS3 v30)
 - **Language:** `fr`
 - **Original Author(s):** streamflix-reborn2
-- **Conversion Strategy:** `STRATEGY_2_JADX_JAVA_AST`
-- **CS3 SHA-256:** `c27040f2c6b5d068be512303e1a1ff2a9ede7e31e9c56afcfeb4730e090b5404`
+- **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
+- **CS3 SHA-256:** `d565912a1c2b5278da08f45ca4f45c7f2115280c07eab34da8229ed49bfea5d0`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

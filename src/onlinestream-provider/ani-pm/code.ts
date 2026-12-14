@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: AniPm
-// Original Class: ConvertedCloudstreamProvider
-// Strategy Used: STRATEGY_2_JADX_JAVA_AST
+// Original Class: AniPmPlugin
+// Strategy Used: STRATEGY_3_DEX_STRING_IR
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,13 +407,13 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://validate.multiup2.workers.dev";
-    private mirrorDomains: string[] = ["https://validate.multiup2.workers.dev", "https://supportbot.phisher2.workers.dev", "https://validate.multiup2.workers.dev"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://validate.multiup2.workers.dev/"};
+    private mainUrl: string = "https://ani.pm";
+    private mirrorDomains: string[] = ["https://ani.pm", "https://ani.pm", "https://ani.pm", "https://ani.pm/api/anime/airing-week"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://ani.pm/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["streamwish", "vidhide", "filemoon"],
+            episodeServers: ["filemoon", "streamwish", "vidhide"],
             supportsDub: true,
         };
     }
@@ -428,8 +428,8 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "script:containsData(function(p,a,c,k,e,d))";
-        const titleSelector = "a[href]";
+        const itemSelector = "#EXT-X-MEDIA:TYPE=SUBTITLES";
+        const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
         $(itemSelector).each((_: number, el: GojaDocElement) => {
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "script:containsData(function(p,a,c,k,e,d))";
-        const epNumSelector = "script:containsData(var reurl)";
+        const epSelector = ".btn.btn-primary.btn-user.btn-success1.m-1";
+        const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
@@ -529,7 +529,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const serverSelector = "a[href]";
+        const serverSelector = "iframe[src], div.server-item[data-embed], a[data-video], source[src]";
         const candidateEmbeds: string[] = [];
 
         $(serverSelector).each((_: number, el: GojaDocElement) => {
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "streamwish";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "filemoon";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

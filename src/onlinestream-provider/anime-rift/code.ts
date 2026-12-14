@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: AnimeRift
-// Original Class: AnimeRift
-// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
+// Original Class: AnimeRiftPlugin
+// Strategy Used: STRATEGY_3_DEX_STRING_IR
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://gateway.kindlewick.xyz/api/v5";
-    private mirrorDomains: string[] = ["https://gateway.kindlewick.xyz/api/v5", "https://gateway.kindlewick.xyz/api/v5", "https://gateway.kindlewick.xyz/api/v5/auth/register/device?restore_session=1", "https://gateway.kindlewick.xyz/api/v5/library/details"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://gateway.kindlewick.xyz/api/v5/", "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36"};
+    private mainUrl: string = "https://gateway.kindlewick.xyz";
+    private mirrorDomains: string[] = ["https://gateway.kindlewick.xyz", "https://gateway.kindlewick.xyz/api/v5", "https://gateway.kindlewick.xyz/api/v5/auth/register/device?restore_session=1", "https://gateway.kindlewick.xyz/api/v5/library/details"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://gateway.kindlewick.xyz/"};
 
     getSettings(): Settings {
         return {
