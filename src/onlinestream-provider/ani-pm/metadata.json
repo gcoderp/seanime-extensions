@@ -2,14 +2,14 @@
   "extensionId": "ani-pm",
   "originalPluginName": "AniPm",
   "originalInternalName": "AniPm",
-  "originalVersion": 4,
+  "originalVersion": 6,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "c868b13a24d98ff46c3f321f56f1feda8682192aac2ebd4dc145fe967da140cd",
+  "cs3Sha256": "3c0d516267e7c52be14f3659f214c25d78fd99a0fe436c2a9dc1e4af64daa44b",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-14T23:46:12.272203+00:00"
+  "convertedAt": "2026-12-16T01:42:00.379639+00:00"
 }

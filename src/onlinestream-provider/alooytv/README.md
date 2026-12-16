@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `alooytv`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.3.0` (Upstream CS3 v3)
+- **Version:** `1.4.0` (Upstream CS3 v4)
 - **Language:** `ar`
 - **Original Author(s):** Abodabodd
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `9b39d99a0ac442bab6b43ebd9e53d8267a73781466352199b06620848dd5ac0b`
+- **CS3 SHA-256:** `25391a3382ff5c9e3b19612795ee15d825991b027ff175e3b45362409e4d8497`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:
