@@ -11,9 +11,11 @@
   "license": "GPL-3.0",
   "cs3Sha256": "89bfd1b6aff3589d7ebf1187543975d71e02ff796db15c9f0ef74b81605341fd",
   "converterVersion": "2.6.0",
-  "conversionStrategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
-  "validationStatus": "SUCCESS",
+  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
+  "validationStatus": "NEEDS_REVIEW",
   "liveTestStatus": "NOT_RUN",
-  "reviewReasons": [],
-  "convertedAt": "2026-12-16T01:44:50.650117+00:00"
+  "reviewReasons": [
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+  ],
+  "convertedAt": "2026-12-16T16:29:17.460557+00:00"
 }

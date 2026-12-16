@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: DocumentaryArea
-// Original Class: DocumentaryAreaPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: DocumentaryArea
+// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -409,7 +409,7 @@ class ExtractorDispatcher {
 class Provider {
     private mainUrl: string = "https://www.documentaryarea.com";
     private mirrorDomains: string[] = ["https://www.documentaryarea.com", "https://www.documentaryarea.com", "https://www.documentaryarea.com/videoHD.php"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://www.documentaryarea.com/"};
+    private defaultHeaders: Record<string, string> = {"Referer": "https://www.documentaryarea.com/", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"};
 
     getSettings(): Settings {
         return {
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "div#imagen img";
+        const itemSelector = "div.col-md-8 article";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "div.col-md-8 article";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epSelector = "div#imagen img";
+        const epNumSelector = "div.news-right-bottom-bg div.item";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";

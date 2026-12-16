@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://www.viu.com";
-        this.mirrorDomains = ["https://www.viu.com", "https://api-gateway-global.viu.com/api/auth/token", "https://api-gateway-global.viu.com/api/mobile", "https://api-gateway-global.viu.com/api/playback/distribute"];
-        this.defaultHeaders = { "Referer": "https://www.viu.com/" };
+        this.mainUrl = "https://api-gateway-global.viu.com";
+        this.mirrorDomains = ["https://api-gateway-global.viu.com", "https://api-gateway-global.viu.com/api/auth/token", "https://api-gateway-global.viu.com/api/mobile", "https://api-gateway-global.viu.com/api/playback/distribute"];
+        this.defaultHeaders = { "Referer": "https://api-gateway-global.viu.com/" };
     }
     getSettings() {
         return {
