@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-16T16:26:46.988518+00:00"
+  "convertedAt": "2026-12-17T12:01:07.763387+00:00"
 }

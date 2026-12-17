@@ -1,0 +1,21 @@
+{
+  "extensionId": "oscar-tv",
+  "originalPluginName": "OscarTv",
+  "originalInternalName": "OscarTv",
+  "originalVersion": 3,
+  "originalDownloadUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/OscarTv.cs3",
+  "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+  "originalAuthors": [
+    "mo7AmMeD64"
+  ],
+  "license": "UNKNOWN",
+  "cs3Sha256": "96d38a8600841574b27ea9d2330a43db3ecc64f54b28743a7346d2892c264d93",
+  "converterVersion": "2.6.0",
+  "conversionStrategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
+  "validationStatus": "NEEDS_REVIEW",
+  "liveTestStatus": "NOT_RUN",
+  "reviewReasons": [
+    "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
+  ],
+  "convertedAt": "2026-12-17T12:02:27.790155+00:00"
+}
