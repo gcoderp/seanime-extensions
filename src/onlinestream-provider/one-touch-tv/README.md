@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `one-touch-tv`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.8.0` (Upstream CS3 v8)
+- **Version:** `1.9.0` (Upstream CS3 v9)
 - **Language:** `en`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `c9f2d44b6f0b17843e8d5ee87b1478729cf4a3d13f66c573bf8eac785da43ab0`
+- **CS3 SHA-256:** `6ae6526cd6ccfb41f5113252146a640e08c51cf227b8ed5cb8cdb587661056f3`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

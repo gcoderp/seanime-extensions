@@ -2,7 +2,7 @@
   "extensionId": "stream-play",
   "originalPluginName": "StreamPlay",
   "originalInternalName": "StreamPlay",
-  "originalVersion": 754,
+  "originalVersion": 762,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
@@ -10,7 +10,7 @@
     "Hexated"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "e1750877284430c0eaa085a24a249d8c5413fd785b26e77c007d2b903a53da90",
+  "cs3Sha256": "7f08110414ad65c4ed33a937b1e64e5ad39876167e3a309d84f5c52b58687edc",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-17T12:01:51.024437+00:00"
+  "convertedAt": "2026-12-18T11:44:11.677461+00:00"
 }

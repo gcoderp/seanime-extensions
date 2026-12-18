@@ -1,0 +1,15 @@
+{
+  "id": "anime-subs",
+  "name": "AnimeSubs",
+  "description": "Auto-loads styled soft ASS anime subtitles across CloudStream extensions.",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/anime-subs/manifest.json",
+  "version": "1.3.0",
+  "author": "Phisher98",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "en",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/anime-subs/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/anime-subs/code.js",
+  "icon": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/animesubs.png"
+}

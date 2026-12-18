@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://zotrof.com";
-    private mirrorDomains: string[] = ["https://zotrof.com", "https://zotrof.com"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://zotrof.com/"};
+    private mainUrl: string = "https://zagziv.com";
+    private mirrorDomains: string[] = ["https://zagziv.com", "https://zagziv.com"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://zagziv.com/"};
 
     getSettings(): Settings {
         return {
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "a.film-detail-cat";
+        const itemSelector = "a.c__titre";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,7 +495,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "a.showcase-card";
+        const epSelector = "a.genre";
         const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {

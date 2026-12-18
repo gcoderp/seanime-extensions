@@ -1,121 +1,12 @@
 [
   {
-    "plugin_name": "LodyNet",
-    "original_plugin_id": "Lodynet",
-    "original_author": "Abodabodd",
-    "original_repository": "https://github.com/Abodabodd/re-3arabi",
-    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Lodynet.cs3",
-    "original_version": 3,
-    "sha256_checksum": "79a853a9b5a84ead13bc7ee474d2acf58c734758c4ab0741d98300b6539fdf2e",
-    "license_spdx": "UNKNOWN",
-    "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
-    "source_recovery_status": "RECOVERED",
-    "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "SUCCESS",
-    "translation_status": "SUCCESS",
-    "typescript_compilation_status": "SUCCESS",
-    "seanime_compatibility_status": "FAIL",
-    "js_parse_status": "PASS",
-    "live_test_status": "NOT_RUN",
-    "search_test_status": "FAIL",
-    "episode_test_status": "FAIL",
-    "extractor_test_status": "FAIL",
-    "overall_status": "FAILED",
-    "review_reasons": [],
-    "license_notice": true,
-    "known_unsupported_methods": [],
-    "warnings": [
-      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
-      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
-    ],
-    "error_messages": [
-      "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
-    ],
-    "conversion_timestamp": "2026-12-17T12:02:24.566749+00:00",
-    "passed": false
-  },
-  {
-    "plugin_name": "Shahid4u",
-    "original_plugin_id": "Shahid4u",
-    "original_author": "Abodabodd",
-    "original_repository": "https://github.com/Abodabodd/re-3arabi",
-    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Shahid4u.cs3",
-    "original_version": 5,
-    "sha256_checksum": "0afb04c4aa15a73d77578397fefb1d6af842b8afbe99f962a63f305a2c2778a9",
-    "license_spdx": "UNKNOWN",
-    "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
-    "source_recovery_status": "RECOVERED",
-    "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "SUCCESS",
-    "translation_status": "SUCCESS",
-    "typescript_compilation_status": "SUCCESS",
-    "seanime_compatibility_status": "FAIL",
-    "js_parse_status": "PASS",
-    "live_test_status": "NOT_RUN",
-    "search_test_status": "FAIL",
-    "episode_test_status": "FAIL",
-    "extractor_test_status": "FAIL",
-    "overall_status": "FAILED",
-    "review_reasons": [],
-    "license_notice": true,
-    "known_unsupported_methods": [],
-    "warnings": [
-      "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
-      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
-      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
-    ],
-    "error_messages": [
-      "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
-    ],
-    "conversion_timestamp": "2026-12-17T12:02:28.747166+00:00",
-    "passed": false
-  },
-  {
-    "plugin_name": "Shahidwbas",
-    "original_plugin_id": "Shahidwbas",
-    "original_author": "Abodabodd",
-    "original_repository": "https://github.com/Abodabodd/re-3arabi",
-    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Shahidwbas.cs3",
-    "original_version": 2,
-    "sha256_checksum": "07da67cd795d17b5b8189cfdfb544b429563260c6182397ccdb2244f193a622d",
-    "license_spdx": "UNKNOWN",
-    "detected_provider_type": "onlinestream-provider",
-    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
-    "source_recovery_status": "RECOVERED",
-    "decompilation_status": "BINARY_DEX_IR_OK",
-    "kotlin_reconstruction_status": "SUCCESS",
-    "translation_status": "SUCCESS",
-    "typescript_compilation_status": "SUCCESS",
-    "seanime_compatibility_status": "FAIL",
-    "js_parse_status": "PASS",
-    "live_test_status": "NOT_RUN",
-    "search_test_status": "FAIL",
-    "episode_test_status": "FAIL",
-    "extractor_test_status": "FAIL",
-    "overall_status": "FAILED",
-    "review_reasons": [],
-    "license_notice": true,
-    "known_unsupported_methods": [],
-    "warnings": [
-      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
-      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
-    ],
-    "error_messages": [
-      "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
-    ],
-    "conversion_timestamp": "2026-12-17T12:02:29.798960+00:00",
-    "passed": false
-  },
-  {
     "plugin_name": "MuiflixGF",
     "original_plugin_id": "muiflixgf",
     "overall_status": "FAILED",
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-17T12:05:28.751479+00:00"
+    "conversion_timestamp": "2026-12-18T11:47:33.051539+00:00"
   },
   {
     "plugin_name": "FanStreamGF",
@@ -124,7 +15,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-17T12:05:37.201632+00:00"
+    "conversion_timestamp": "2026-12-18T11:47:40.431873+00:00"
   },
   {
     "plugin_name": "GogoFlixGF",
@@ -133,7 +24,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-17T12:05:37.297696+00:00"
+    "conversion_timestamp": "2026-12-18T11:47:40.514858+00:00"
   },
   {
     "plugin_name": "FrembedGF",
@@ -142,7 +33,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-17T12:05:37.404761+00:00"
+    "conversion_timestamp": "2026-12-18T11:47:40.625237+00:00"
   },
   {
     "plugin_name": "FilmoFlixGF",
@@ -151,7 +42,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-17T12:05:37.534579+00:00"
+    "conversion_timestamp": "2026-12-18T11:47:40.714705+00:00"
   },
   {
     "plugin_name": "MovixGF",
@@ -160,7 +51,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-17T12:05:37.655451+00:00"
+    "conversion_timestamp": "2026-12-18T11:47:40.829884+00:00"
   },
   {
     "plugin_name": "AfterDarkGF",
@@ -169,7 +60,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-17T12:05:37.777404+00:00"
+    "conversion_timestamp": "2026-12-18T11:47:40.921355+00:00"
   },
   {
     "plugin_name": "SadisflixGF",
@@ -178,7 +69,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-17T12:05:38.422968+00:00"
+    "conversion_timestamp": "2026-12-18T11:47:41.726018+00:00"
   },
   {
     "plugin_name": "WookafrGF",
@@ -187,6 +78,6 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-17T12:05:38.540268+00:00"
+    "conversion_timestamp": "2026-12-18T11:47:41.815327+00:00"
   }
 ]

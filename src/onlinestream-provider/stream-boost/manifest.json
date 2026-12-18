@@ -1,0 +1,15 @@
+{
+  "id": "stream-boost",
+  "name": "StreamBoost",
+  "description": "Multi-threaded direct stream accelerator for CloudStream's player to speed up 4K and HLS playback.",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/stream-boost/manifest.json",
+  "version": "1.3.0",
+  "author": "Phisher98",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "en",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/stream-boost/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/stream-boost/code.js",
+  "icon": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/streamboost.png"
+}

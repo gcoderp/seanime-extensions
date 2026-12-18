@@ -4,8 +4,8 @@
   "original_author": "ByAyzen",
   "original_repository": "https://github.com/Kraptor123/Cs-Karma",
   "original_download_url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Movix.cs3",
-  "original_version": 34,
-  "sha256_checksum": "317982039e3373d3ea3521efeee88ff61a452ed6e0b012e29a7d6b3686d16bf5",
+  "original_version": 35,
+  "sha256_checksum": "ab5fa7ec74f997a736d4b54712ff33f10b65ae60db171a583110dbff75ef47ad",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-17T12:04:09.499866+00:00",
+  "conversion_timestamp": "2026-12-18T11:46:21.347370+00:00",
   "passed": false
 }

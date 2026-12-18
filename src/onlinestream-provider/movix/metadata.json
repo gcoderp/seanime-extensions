@@ -2,14 +2,14 @@
   "extensionId": "movix",
   "originalPluginName": "Movix",
   "originalInternalName": "Movix",
-  "originalVersion": 34,
+  "originalVersion": 35,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Movix.cs3",
   "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
   "originalAuthors": [
     "ByAyzen"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "317982039e3373d3ea3521efeee88ff61a452ed6e0b012e29a7d6b3686d16bf5",
+  "cs3Sha256": "ab5fa7ec74f997a736d4b54712ff33f10b65ae60db171a583110dbff75ef47ad",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-17T12:04:10.146675+00:00"
+  "convertedAt": "2026-12-18T11:46:22.023306+00:00"
 }

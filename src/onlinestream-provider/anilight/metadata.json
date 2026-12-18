@@ -2,14 +2,14 @@
   "extensionId": "anilight",
   "originalPluginName": "Anilight",
   "originalInternalName": "Anilight",
-  "originalVersion": 5,
+  "originalVersion": 6,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anilight.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "5a34e908cfcab82cd2f786595c4b5c1816e8280f2e8c045e93d849176762462b",
+  "cs3Sha256": "6b88703c462197c5523467f486c39392fdc5649148e02eba9d963b9a65ef8bde",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-17T12:01:05.862076+00:00"
+  "convertedAt": "2026-12-18T11:43:24.976481+00:00"
 }

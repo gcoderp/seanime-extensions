@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
-  "original_version": 28,
-  "sha256_checksum": "f678e512228b1ad350b88b55d16f686c2622193475d313f75229bc53ed2df26e",
+  "original_version": 29,
+  "sha256_checksum": "c82810ec81a8adfaf7aa437bf524c9808dee08f422777a3f756d891f4231b140",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-17T12:01:02.440306+00:00",
+  "conversion_timestamp": "2026-12-18T11:43:21.870819+00:00",
   "passed": false
 }
