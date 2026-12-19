@@ -4,8 +4,8 @@
   "original_author": "CakesTwix, deleteBlack666",
   "original_repository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "original_download_url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/AnimeONProvider.cs3",
-  "original_version": 49,
-  "sha256_checksum": "c96c014f101f4361cb792f4adbc74a5095ebd39fdb0e04983acf09d2a99f1b2f",
+  "original_version": 50,
+  "sha256_checksum": "fa46689cc0988a0d3e591171a4dea79737fba68858bcdcc477f0fe12936ee780",
   "license_spdx": "GPL-3.0",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-18T11:46:29.283784+00:00",
+  "conversion_timestamp": "2026-12-19T11:14:23.722910+00:00",
   "passed": false
 }
