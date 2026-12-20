@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
   "original_version": 29,
-  "sha256_checksum": "c82810ec81a8adfaf7aa437bf524c9808dee08f422777a3f756d891f4231b140",
+  "sha256_checksum": "ab983c557a20aeda047e1e9321e35ecdbdc0aa9b6af2ed778d526830d8fa1e6e",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,12 +27,11 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
-    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-19T11:11:29.132262+00:00",
+  "conversion_timestamp": "2026-12-20T11:20:11.007433+00:00",
   "passed": false
 }

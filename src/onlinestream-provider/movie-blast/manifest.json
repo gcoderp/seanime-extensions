@@ -1,0 +1,15 @@
+{
+  "id": "movie-blast",
+  "name": "MovieBlast",
+  "description": "MovieBlast App",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/movie-blast/manifest.json",
+  "version": "1.1.0",
+  "author": "Phisher98",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "te",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/movie-blast/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/movie-blast/code.js",
+  "icon": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movieblast.png"
+}

@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animeav1.cs3",
   "original_version": 13,
-  "sha256_checksum": "e57cb66b4a31e803e7e07b3def20d1b8168ef3c7aa486f6be433dcdd2b7e4cc8",
+  "sha256_checksum": "e3067668e2d39801444be8655a5536f60c1bc050eda66e29e5627104d3780b49",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,12 +27,11 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
-    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-19T11:11:32.083136+00:00",
+  "conversion_timestamp": "2026-12-20T11:20:14.130578+00:00",
   "passed": false
 }

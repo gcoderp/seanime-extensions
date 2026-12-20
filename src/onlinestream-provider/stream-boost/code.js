@@ -397,7 +397,7 @@ class Provider {
     getSettings() {
         return {
             episodeServers: ["filemoon", "streamwish", "vidhide"],
-            supportsDub: true,
+            supportsDub: false,
         };
     }
     async searchSite(query) {
@@ -458,7 +458,7 @@ class Provider {
         const { text: html } = await CsCompat.fetchWithMirrorFallback(targetUrl, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
         const episodes = [];
-        const epSelector = ".btn.btn-primary.btn-user.btn-success1.m-1";
+        const epSelector = ".cloudflare.com";
         const epNumSelector = ".epl-num, .ep-num";
         $(epSelector).each((idx, el) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";

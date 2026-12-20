@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Chikianimation.cs3",
   "original_version": 7,
-  "sha256_checksum": "dc69218ea69a79d1b192d1f6d734c9c989ee024050a2bb69aa9a872fcc28fb09",
+  "sha256_checksum": "27c6cdabda62caa8d4ca1dde9bfa10fa999d0a85c257d712981fd62340814735",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,12 +27,11 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
-    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-19T11:11:42.325699+00:00",
+  "conversion_timestamp": "2026-12-20T11:20:25.608748+00:00",
   "passed": false
 }

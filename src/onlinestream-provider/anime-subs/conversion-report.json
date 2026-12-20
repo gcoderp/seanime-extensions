@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
-  "original_version": 3,
-  "sha256_checksum": "b3a19f1a4440276ece8763fb9e207348a5be71f0c532306a0f69b904fcb9df5e",
+  "original_version": 4,
+  "sha256_checksum": "c74c03b3fac306e08c4a37d591aabf9ef16b86d04b885a764a3097fd310f157f",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,12 +27,11 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
-    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-19T11:11:36.752491+00:00",
+  "conversion_timestamp": "2026-12-20T11:20:19.310839+00:00",
   "passed": false
 }

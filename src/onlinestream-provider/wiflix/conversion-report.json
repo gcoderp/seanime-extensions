@@ -4,8 +4,8 @@
   "original_author": "streamflix-reborn2",
   "original_repository": "https://github.com/zzikozz/test",
   "original_download_url": "https://github.com/zzikozz/test/raw/refs/heads/main/WiflixProvider.cs3",
-  "original_version": 20,
-  "sha256_checksum": "80be9d51705b117dddf9265b66de3d29e0647b556175385c93e751fcb1c814b3",
+  "original_version": 21,
+  "sha256_checksum": "5c7e7be7197127c70f96f0325cf88ebb1350444a57fad9a1a49a77aef5626b25",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-19T11:15:15.052450+00:00",
+  "conversion_timestamp": "2026-12-20T11:24:23.684087+00:00",
   "passed": false
 }

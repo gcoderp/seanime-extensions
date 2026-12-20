@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `cinefreak`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.42.0` (Upstream CS3 v42)
+- **Version:** `1.43.0` (Upstream CS3 v43)
 - **Language:** `bn`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `d867a0125cc4716afe22b7449f4a6484a91f5bd7a99681b6b762bd59c36e19f4`
+- **CS3 SHA-256:** `ebc19788317e4d8a2b103f6727fb2235b9bff0d098485c8541d59f23eeafc132`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

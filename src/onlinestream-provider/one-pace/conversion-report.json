@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OnePace.cs3",
   "original_version": 26,
-  "sha256_checksum": "002837fb998d200c2d1e6ba4e0c16a0a0fd9de27f2d820b588ffc5c5b0d36141",
+  "sha256_checksum": "7d791d3a3d8cfa8f3f836c254e2a8cbaa4e770b7147a7a9beb5a99f945c67ad6",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -27,12 +27,11 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
-    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "No provider-specific CSS selectors were recovered; generic fallbacks are in use.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-19T11:12:07.071747+00:00",
+  "conversion_timestamp": "2026-12-20T11:20:53.408665+00:00",
   "passed": false
 }

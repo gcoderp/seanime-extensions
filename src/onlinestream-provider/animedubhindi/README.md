@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `animedubhindi`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.12.0` (Upstream CS3 v12)
+- **Version:** `1.13.0` (Upstream CS3 v13)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `0086815c5de0239687afb96861f25876d0a57136b096d9987fd65de72b3da710`
+- **CS3 SHA-256:** `6fa1c199f9de1d280b5dc975af51460dff6e9c6c37e54eac329963c0f9b4afc1`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

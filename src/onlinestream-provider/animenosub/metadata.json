@@ -2,14 +2,14 @@
   "extensionId": "animenosub",
   "originalPluginName": "Animenosub",
   "originalInternalName": "Animenosub",
-  "originalVersion": 15,
+  "originalVersion": 16,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "40aec7a000db6153bd203406c1c538e6899f1a32b6aba2265dcd0e48f0df4e3b",
+  "cs3Sha256": "d37d241b9ab0589ab3fe3924499abee0c37dfa507f0c1ae12a2ab24ce1f86e41",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-19T11:11:35.550549+00:00"
+  "convertedAt": "2026-12-20T11:20:18.026860+00:00"
 }

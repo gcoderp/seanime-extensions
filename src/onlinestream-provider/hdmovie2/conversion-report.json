@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hdmovie2.cs3",
-  "original_version": 12,
-  "sha256_checksum": "0df38cb3b32cf010c5d22c4d0a877d0ee728b0d2733b2c7738d02c5028f92b53",
+  "original_version": 13,
+  "sha256_checksum": "4b6672ae156e8c8b30e6fcf44acf1b8ee4cdfdb2263725de73e731b5c13c7248",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-19T11:11:52.159840+00:00",
+  "conversion_timestamp": "2026-12-20T11:20:36.088992+00:00",
   "passed": false
 }

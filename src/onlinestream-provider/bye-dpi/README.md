@@ -9,7 +9,7 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 - **Language:** `en`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `8c901929888dc26edaaea88670b879b162884e95e89afa0b763b956243e4f47a`
+- **CS3 SHA-256:** `808025163941403924662fe8b65b1e9b6c3ca1802e51193a1451e4ce9c202dfb`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

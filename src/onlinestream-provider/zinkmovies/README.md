@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `zinkmovies`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.25.0` (Upstream CS3 v25)
+- **Version:** `1.26.0` (Upstream CS3 v26)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `9a560fad70c6218b52abae459c688ddc36d68f99a3cf48f294bbcbf9e9ab0f48`
+- **CS3 SHA-256:** `b02fb6141dab4c8b45501cae85e53fe0fe04f3683589d202b126118416fedaec`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

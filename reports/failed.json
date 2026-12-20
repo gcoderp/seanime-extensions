@@ -1,12 +1,49 @@
 [
   {
+    "plugin_name": "TopCinema",
+    "original_plugin_id": "Topcinema",
+    "original_author": "Abodabodd",
+    "original_repository": "https://github.com/Abodabodd/re-3arabi",
+    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Topcinema.cs3",
+    "original_version": 2,
+    "sha256_checksum": "df67b3c8f47a04bcf892d54bc794507ee0998a46d710d0c4046a2c2bf7e456a2",
+    "license_spdx": "UNKNOWN",
+    "detected_provider_type": "onlinestream-provider",
+    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
+    "source_recovery_status": "RECOVERED",
+    "decompilation_status": "BINARY_DEX_IR_OK",
+    "kotlin_reconstruction_status": "SUCCESS",
+    "translation_status": "SUCCESS",
+    "typescript_compilation_status": "SUCCESS",
+    "seanime_compatibility_status": "FAIL",
+    "js_parse_status": "PASS",
+    "live_test_status": "NOT_RUN",
+    "search_test_status": "FAIL",
+    "episode_test_status": "FAIL",
+    "extractor_test_status": "FAIL",
+    "overall_status": "FAILED",
+    "review_reasons": [],
+    "license_notice": true,
+    "known_unsupported_methods": [],
+    "warnings": [
+      "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
+      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
+      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
+    ],
+    "error_messages": [
+      "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
+    ],
+    "conversion_timestamp": "2026-12-20T11:21:38.626722+00:00",
+    "passed": false
+  },
+  {
     "plugin_name": "MuiflixGF",
     "original_plugin_id": "muiflixgf",
     "overall_status": "FAILED",
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-19T11:15:19.287430+00:00"
+    "conversion_timestamp": "2026-12-20T11:24:28.792829+00:00"
   },
   {
     "plugin_name": "FanStreamGF",
@@ -15,7 +52,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-19T11:15:25.353559+00:00"
+    "conversion_timestamp": "2026-12-20T11:24:36.191358+00:00"
   },
   {
     "plugin_name": "GogoFlixGF",
@@ -24,7 +61,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-19T11:15:25.411586+00:00"
+    "conversion_timestamp": "2026-12-20T11:24:36.289633+00:00"
   },
   {
     "plugin_name": "FrembedGF",
@@ -33,7 +70,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-19T11:15:25.461004+00:00"
+    "conversion_timestamp": "2026-12-20T11:24:36.376461+00:00"
   },
   {
     "plugin_name": "FilmoFlixGF",
@@ -42,7 +79,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-19T11:15:25.501535+00:00"
+    "conversion_timestamp": "2026-12-20T11:24:36.490276+00:00"
   },
   {
     "plugin_name": "MovixGF",
@@ -51,7 +88,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-19T11:15:25.555170+00:00"
+    "conversion_timestamp": "2026-12-20T11:24:36.574989+00:00"
   },
   {
     "plugin_name": "AfterDarkGF",
@@ -60,7 +97,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-19T11:15:25.607154+00:00"
+    "conversion_timestamp": "2026-12-20T11:24:36.661028+00:00"
   },
   {
     "plugin_name": "SadisflixGF",
@@ -69,7 +106,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-19T11:15:26.156053+00:00"
+    "conversion_timestamp": "2026-12-20T11:24:37.499685+00:00"
   },
   {
     "plugin_name": "WookafrGF",
@@ -78,6 +115,6 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-19T11:15:26.306423+00:00"
+    "conversion_timestamp": "2026-12-20T11:24:37.595381+00:00"
   }
 ]

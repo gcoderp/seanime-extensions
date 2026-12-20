@@ -9,7 +9,7 @@
     "Phisher"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "62c0c83f3216cbfde466b6f84168057f27585147928f5c8ec250daff7a398bd9",
+  "cs3Sha256": "7e348623db82e48096b3c1b71024fedfaf6f4ad52523e7f842d490cf0a0d4226",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-19T11:12:20.586961+00:00"
+  "convertedAt": "2026-12-20T11:21:07.876163+00:00"
 }

@@ -2,14 +2,14 @@
   "extensionId": "stream-boost",
   "originalPluginName": "StreamBoost",
   "originalInternalName": "StreamBoost",
-  "originalVersion": 3,
+  "originalVersion": 5,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamBoost.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "c1a88a829e4aafa5d10f4a02da3d3bd70d4944df148043c1620790b362a840d6",
+  "cs3Sha256": "d182eeed210ef7cb5d101a53f4ed1ff1b60077b5225b78fc5f48d34c701326f7",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-19T11:12:14.200843+00:00"
+  "convertedAt": "2026-12-20T11:21:00.984442+00:00"
 }

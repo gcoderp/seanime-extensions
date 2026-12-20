@@ -2,14 +2,14 @@
   "extensionId": "anime-subs",
   "originalPluginName": "AnimeSubs",
   "originalInternalName": "AnimeSubs",
-  "originalVersion": 3,
+  "originalVersion": 4,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "b3a19f1a4440276ece8763fb9e207348a5be71f0c532306a0f69b904fcb9df5e",
+  "cs3Sha256": "c74c03b3fac306e08c4a37d591aabf9ef16b86d04b885a764a3097fd310f157f",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-19T11:11:37.376970+00:00"
+  "convertedAt": "2026-12-20T11:20:19.974663+00:00"
 }

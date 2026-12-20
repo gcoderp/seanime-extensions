@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `anime-dekho-provider`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.77.0` (Upstream CS3 v77)
+- **Version:** `1.78.0` (Upstream CS3 v78)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `1f0cd4a4f7ba14d3185008cc5a1d23f4de7c4eb1ea2a1b6f07461ea12db6ea97`
+- **CS3 SHA-256:** `14a857771f92012c45d25c555a5f69b52d9520e8f180ff44fec8c805214148a1`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:
