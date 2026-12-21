@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioX.cs3",
   "original_version": 33,
-  "sha256_checksum": "e09fa5e5595285437928a1b45318734b27bd4d2660e1285c3e3dfa9e485752bf",
+  "sha256_checksum": "a7f7b7f13fae1b77abb89743ef6abdda9a732e65acbfb07d6ea2feb4c39b8d9f",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "anime-torrent-provider",
   "strategy": "STRATEGY_2_JADX_JAVA_AST",
@@ -25,12 +25,11 @@
   "license_notice": true,
   "known_unsupported_methods": [],
   "warnings": [
-    "Upstream plugin references WebViewResolver/CloudflareKiller; only mirror fallback is available in Goja.",
     "Torrent row selectors are heuristic; live verification against the tracker is required.",
     "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-14T18:24:56.987038+00:00",
+  "conversion_timestamp": "2026-12-21T10:03:56.712638+00:00",
   "passed": true
 }

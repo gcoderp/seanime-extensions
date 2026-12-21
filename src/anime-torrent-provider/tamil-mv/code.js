@@ -300,8 +300,8 @@ class AniListResolver {
 }
 class Provider {
     constructor() {
-        this.mainUrl = "https://validate.multiup2.workers.dev";
-        this.defaultHeaders = { "Referer": "https://validate.multiup2.workers.dev/" };
+        this.mainUrl = "https://gofile.io";
+        this.defaultHeaders = { "Referer": "https://gofile.io/" };
     }
     getSettings() {
         return {

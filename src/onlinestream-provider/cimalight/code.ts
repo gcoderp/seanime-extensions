@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Cimalight
-// Original Class: CimaLightProvider
-// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
+// Original Class: ConvertedCloudstreamProvider
+// Strategy Used: STRATEGY_2_JADX_JAVA_AST
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,13 +407,13 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://r.cimalight.co";
-    private mirrorDomains: string[] = ["https://r.cimalight.co", "https://r.cimalight.co"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://r.cimalight.co/"};
+    private mainUrl: string = "https://streamtape.com";
+    private mirrorDomains: string[] = ["https://streamtape.com", "https://streamtape.com"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://streamtape.com/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["streamwish"],
+            episodeServers: ["streamtape", "dood", "streamwish", "mp4upload", "okru", "voe", "vidhide"],
             supportsDub: false,
         };
     }
@@ -428,8 +428,8 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "ul#pm-grid li";
-        const titleSelector = "h3 a, .film-name a, .title, a";
+        const itemSelector = "script[data-page=app]";
+        const titleSelector = "h2 a";
         const results: SearchResult[] = [];
 
         $(itemSelector).each((_: number, el: GojaDocElement) => {
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "h1[itemprop=name]";
-        const epNumSelector = "div.video-bibplayer-poster";
+        const epSelector = "script[data-page=app]";
+        const epNumSelector = "#app[data-page]";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
@@ -529,7 +529,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const serverSelector = "a.xtgo";
+        const serverSelector = "script[data-page=app]";
         const candidateEmbeds: string[] = [];
 
         $(serverSelector).each((_: number, el: GojaDocElement) => {
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "streamwish";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "streamtape";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

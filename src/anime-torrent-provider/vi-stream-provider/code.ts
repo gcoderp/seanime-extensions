@@ -301,8 +301,8 @@ class AniListResolver {
 }
 
 class Provider {
-    private mainUrl: string = "https://megaup.live";
-    private defaultHeaders: Record<string, string> = {"Referer": "https://megaup.live/"};
+    private mainUrl: string = "https://gofile.io";
+    private defaultHeaders: Record<string, string> = {"Referer": "https://gofile.io/"};
 
     getSettings(): TorrentProviderSettings {
         return {

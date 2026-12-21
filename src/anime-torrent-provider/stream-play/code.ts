@@ -301,8 +301,8 @@ class AniListResolver {
 }
 
 class Provider {
-    private mainUrl: string = "https://hblinks.dad";
-    private defaultHeaders: Record<string, string> = {"Referer": "https://hblinks.dad/"};
+    private mainUrl: string = "https://play9str.playm4u.xyz";
+    private defaultHeaders: Record<string, string> = {"Referer": "https://play9str.playm4u.xyz/"};
 
     getSettings(): TorrentProviderSettings {
         return {
@@ -320,7 +320,7 @@ class Provider {
         const fallbackQuery = (opts.query || "").trim();
         const candidates = AniListResolver.queries(media, fallbackQuery, 2);
         const q = encodeURIComponent(candidates[0] || fallbackQuery);
-        const searchUrl = CsCompat.fixUrl("/api/anime/search?q={query}".replace("{query}", q), this.mainUrl);
+        const searchUrl = CsCompat.fixUrl("/filter?keyword={query}".replace("{query}", q), this.mainUrl);
         const res = await fetch(searchUrl, { headers: this.defaultHeaders });
         if (!res || res.status >= 400) {
             return [];

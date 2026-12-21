@@ -4,8 +4,8 @@
   "original_author": "Phisher98, Hexated",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-  "original_version": 750,
-  "sha256_checksum": "49031ad90b9ffe8dcf90a50b1d004541428f8012c6868bd50ff391dd656e9a77",
+  "original_version": 766,
+  "sha256_checksum": "a4f96b6cdcc88e47885477ddf6a2020f8af97ba96fc7c0120c1f5b4f2b2dc7ad",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "anime-torrent-provider",
   "strategy": "STRATEGY_2_JADX_JAVA_AST",
@@ -31,6 +31,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-14T18:24:15.429354+00:00",
+  "conversion_timestamp": "2026-12-21T10:03:22.693805+00:00",
   "passed": true
 }

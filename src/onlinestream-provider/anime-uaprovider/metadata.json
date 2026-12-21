@@ -11,11 +11,9 @@
   "license": "GPL-3.0",
   "cs3Sha256": "c3c9a6b971af115cfb0241aa81e9ca8bf62e011423815807d2312fc49bfdce46",
   "converterVersion": "2.6.0",
-  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
-  "validationStatus": "NEEDS_REVIEW",
+  "conversionStrategy": "STRATEGY_2_JADX_JAVA_AST",
+  "validationStatus": "SUCCESS",
   "liveTestStatus": "NOT_RUN",
-  "reviewReasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
-  ],
-  "convertedAt": "2026-12-20T11:23:25.659194+00:00"
+  "reviewReasons": [],
+  "convertedAt": "2026-12-21T10:16:09.101288+00:00"
 }

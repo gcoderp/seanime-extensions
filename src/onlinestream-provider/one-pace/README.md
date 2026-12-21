@@ -8,7 +8,7 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 - **Version:** `1.26.0` (Upstream CS3 v26)
 - **Language:** `en`
 - **Original Author(s):** Phisher98
-- **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
+- **Conversion Strategy:** `STRATEGY_2_JADX_JAVA_AST`
 - **CS3 SHA-256:** `7d791d3a3d8cfa8f3f836c254e2a8cbaa4e770b7147a7a9beb5a99f945c67ad6`
 
 ## Installation in Seanime

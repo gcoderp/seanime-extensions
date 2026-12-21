@@ -2,8 +2,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Viu
-// Original Class: VIUPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: ConvertedCloudstreamProvider
+// Strategy Used: STRATEGY_2_JADX_JAVA_AST
 // ============================================================================
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
 // Injected into converted TypeScript extensions to bridge Cloudstream Kotlin idioms cleanly inside Goja.
@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://api-gateway-global.viu.com";
-        this.mirrorDomains = ["https://api-gateway-global.viu.com", "https://api-gateway-global.viu.com/api/auth/token", "https://api-gateway-global.viu.com/api/mobile", "https://api-gateway-global.viu.com/api/playback/distribute"];
-        this.defaultHeaders = { "Referer": "https://api-gateway-global.viu.com/" };
+        this.mainUrl = "https://www.viu.com";
+        this.mirrorDomains = ["https://www.viu.com", "https://api-gateway-global.viu.com/api/auth/token", "https://api-gateway-global.viu.com/api/mobile", "https://api-gateway-global.viu.com/api/playback/distribute"];
+        this.defaultHeaders = { "Referer": "https://www.viu.com/" };
     }
     getSettings() {
         return {

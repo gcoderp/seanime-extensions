@@ -301,8 +301,8 @@ class AniListResolver {
 }
 
 class Provider {
-    private mainUrl: string = "https://validate.multiup2.workers.dev";
-    private defaultHeaders: Record<string, string> = {"Referer": "https://validate.multiup2.workers.dev/"};
+    private mainUrl: string = "https://gofile.io";
+    private defaultHeaders: Record<string, string> = {"Referer": "https://gofile.io/"};
 
     getSettings(): TorrentProviderSettings {
         return {

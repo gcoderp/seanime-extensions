@@ -1,17 +1,53 @@
 [
   {
-    "plugin_name": "TopCinema",
-    "original_plugin_id": "Topcinema",
+    "plugin_name": "Shahidwbas",
+    "original_plugin_id": "Shahidwbas",
     "original_author": "Abodabodd",
     "original_repository": "https://github.com/Abodabodd/re-3arabi",
-    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Topcinema.cs3",
+    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Shahidwbas.cs3",
     "original_version": 2,
-    "sha256_checksum": "df67b3c8f47a04bcf892d54bc794507ee0998a46d710d0c4046a2c2bf7e456a2",
+    "sha256_checksum": "07da67cd795d17b5b8189cfdfb544b429563260c6182397ccdb2244f193a622d",
     "license_spdx": "UNKNOWN",
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
     "source_recovery_status": "RECOVERED",
-    "decompilation_status": "BINARY_DEX_IR_OK",
+    "decompilation_status": "JADX_OK",
+    "kotlin_reconstruction_status": "SUCCESS",
+    "translation_status": "SUCCESS",
+    "typescript_compilation_status": "SUCCESS",
+    "seanime_compatibility_status": "FAIL",
+    "js_parse_status": "PASS",
+    "live_test_status": "NOT_RUN",
+    "search_test_status": "FAIL",
+    "episode_test_status": "FAIL",
+    "extractor_test_status": "FAIL",
+    "overall_status": "FAILED",
+    "review_reasons": [],
+    "license_notice": true,
+    "known_unsupported_methods": [],
+    "warnings": [
+      "Upstream licence is 'UNKNOWN'. Published under the 'publish_with_notice' policy: attribution only, verify redistribution rights before relying on it.",
+      "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
+    ],
+    "error_messages": [
+      "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
+    ],
+    "conversion_timestamp": "2026-12-21T10:07:42.347629+00:00",
+    "passed": false
+  },
+  {
+    "plugin_name": "WeCima",
+    "original_plugin_id": "Wecima",
+    "original_author": "Abodabodd",
+    "original_repository": "https://github.com/Abodabodd/re-3arabi",
+    "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Wecima.cs3",
+    "original_version": 4,
+    "sha256_checksum": "89a52544b366ba42e53cd85ce5e8ecff604e9775dcb6531c160558b1c6178ad7",
+    "license_spdx": "UNKNOWN",
+    "detected_provider_type": "onlinestream-provider",
+    "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
+    "source_recovery_status": "RECOVERED",
+    "decompilation_status": "JADX_OK",
     "kotlin_reconstruction_status": "SUCCESS",
     "translation_status": "SUCCESS",
     "typescript_compilation_status": "SUCCESS",
@@ -33,7 +69,7 @@
     "error_messages": [
       "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
     ],
-    "conversion_timestamp": "2026-12-20T11:21:38.626722+00:00",
+    "conversion_timestamp": "2026-12-21T10:08:05.479291+00:00",
     "passed": false
   },
   {
@@ -43,7 +79,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-20T11:24:28.792829+00:00"
+    "conversion_timestamp": "2026-12-21T10:20:37.746063+00:00"
   },
   {
     "plugin_name": "FanStreamGF",
@@ -52,7 +88,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-20T11:24:36.191358+00:00"
+    "conversion_timestamp": "2026-12-21T10:21:36.806778+00:00"
   },
   {
     "plugin_name": "GogoFlixGF",
@@ -61,7 +97,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-20T11:24:36.289633+00:00"
+    "conversion_timestamp": "2026-12-21T10:21:36.898539+00:00"
   },
   {
     "plugin_name": "FrembedGF",
@@ -70,7 +106,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-20T11:24:36.376461+00:00"
+    "conversion_timestamp": "2026-12-21T10:21:36.994417+00:00"
   },
   {
     "plugin_name": "FilmoFlixGF",
@@ -79,7 +115,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-20T11:24:36.490276+00:00"
+    "conversion_timestamp": "2026-12-21T10:21:37.102226+00:00"
   },
   {
     "plugin_name": "MovixGF",
@@ -88,7 +124,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-20T11:24:36.574989+00:00"
+    "conversion_timestamp": "2026-12-21T10:21:37.190026+00:00"
   },
   {
     "plugin_name": "AfterDarkGF",
@@ -97,7 +133,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-20T11:24:36.661028+00:00"
+    "conversion_timestamp": "2026-12-21T10:21:37.276288+00:00"
   },
   {
     "plugin_name": "SadisflixGF",
@@ -106,7 +142,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-20T11:24:37.499685+00:00"
+    "conversion_timestamp": "2026-12-21T10:21:42.505472+00:00"
   },
   {
     "plugin_name": "WookafrGF",
@@ -115,6 +151,6 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-20T11:24:37.595381+00:00"
+    "conversion_timestamp": "2026-12-21T10:21:42.591861+00:00"
   }
 ]

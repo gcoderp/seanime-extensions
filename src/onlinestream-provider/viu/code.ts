@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Viu
-// Original Class: VIUPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: ConvertedCloudstreamProvider
+// Strategy Used: STRATEGY_2_JADX_JAVA_AST
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://api-gateway-global.viu.com";
-    private mirrorDomains: string[] = ["https://api-gateway-global.viu.com", "https://api-gateway-global.viu.com/api/auth/token", "https://api-gateway-global.viu.com/api/mobile", "https://api-gateway-global.viu.com/api/playback/distribute"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://api-gateway-global.viu.com/"};
+    private mainUrl: string = "https://www.viu.com";
+    private mirrorDomains: string[] = ["https://www.viu.com", "https://api-gateway-global.viu.com/api/auth/token", "https://api-gateway-global.viu.com/api/mobile", "https://api-gateway-global.viu.com/api/playback/distribute"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://www.viu.com/"};
 
     getSettings(): Settings {
         return {

@@ -2,7 +2,7 @@
   "extensionId": "anime-onprovider",
   "originalPluginName": "AnimeONProvider",
   "originalInternalName": "AnimeONProvider",
-  "originalVersion": 50,
+  "originalVersion": 51,
   "originalDownloadUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/AnimeONProvider.cs3",
   "originalRepositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
   "originalAuthors": [
@@ -10,14 +10,13 @@
     "deleteBlack666"
   ],
   "license": "GPL-3.0",
-  "cs3Sha256": "fa46689cc0988a0d3e591171a4dea79737fba68858bcdcc477f0fe12936ee780",
+  "cs3Sha256": "5c3e8a3db53f974002bfea773d0e7ba1fd99927706926908664547b8ac6a08ad",
   "converterVersion": "2.6.0",
-  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
+  "conversionStrategy": "STRATEGY_2_JADX_JAVA_AST",
   "validationStatus": "NEEDS_REVIEW",
   "liveTestStatus": "NOT_RUN",
   "reviewReasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-20T11:23:25.049099+00:00"
+  "convertedAt": "2026-12-21T10:16:06.445547+00:00"
 }
