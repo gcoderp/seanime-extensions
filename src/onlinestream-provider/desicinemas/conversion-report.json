@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
   "original_version": 21,
-  "sha256_checksum": "5dabd3d3c0f8a4898d03c2df8bee84a2a16ff4376ace9f202c49e03ecba6881a",
+  "sha256_checksum": "0c436d91dc93e080b39e04ef548906a4ba4269991d43c79e869313adee5b5024",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:44:17.516142+00:00",
+  "conversion_timestamp": "2026-12-22T13:07:05.606507+00:00",
   "passed": false
 }

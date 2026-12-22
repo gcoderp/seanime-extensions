@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
   "original_version": 37,
-  "sha256_checksum": "5fff8ad2357d3cb187bbdbd5af083db23b644f685034077f84653d8f96dbb1b8",
+  "sha256_checksum": "ed4d41b232d8567a7a5855509c3a1a72872bbe9f0070696a4e18ff3a47af24e9",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:43:53.694734+00:00",
+  "conversion_timestamp": "2026-12-22T13:06:46.346046+00:00",
   "passed": false
 }

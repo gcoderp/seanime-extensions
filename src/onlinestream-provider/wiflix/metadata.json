@@ -2,14 +2,14 @@
   "extensionId": "wiflix",
   "originalPluginName": "Wiflix",
   "originalInternalName": "Wiflix",
-  "originalVersion": 21,
+  "originalVersion": 23,
   "originalDownloadUrl": "https://github.com/zzikozz/test/raw/refs/heads/main/WiflixProvider.cs3",
   "originalRepositoryUrl": "https://github.com/zzikozz/test",
   "originalAuthors": [
     "streamflix-reborn2"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "5c7e7be7197127c70f96f0325cf88ebb1350444a57fad9a1a49a77aef5626b25",
+  "cs3Sha256": "e388b038c7d09df4558b5518bff4afd523a3446d65fc2b80658a1b8ac399a2c3",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-21T13:50:21.478299+00:00"
+  "convertedAt": "2026-12-22T13:11:06.456529+00:00"
 }

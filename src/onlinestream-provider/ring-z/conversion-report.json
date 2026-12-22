@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RingZ.cs3",
   "original_version": 13,
-  "sha256_checksum": "9e4e31be10ae35bc65245382653460f89cc2766a9fa6d2b13e867eb4d33772be",
+  "sha256_checksum": "a5a1bbd88facb0d17330d8a21c3d14d7ca2fa0513d9ffc5dfe1b04f39da50215",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:45:08.520877+00:00",
+  "conversion_timestamp": "2026-12-22T13:07:36.650728+00:00",
   "passed": false
 }

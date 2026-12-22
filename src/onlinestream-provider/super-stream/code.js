@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://www.febbox.com";
-        this.mirrorDomains = ["https://www.febbox.com", "https://www.febbox.com", "https://www.febbox.com/console/file_download?fids=[\"", "https://www.febbox.com/console/file_list"];
-        this.defaultHeaders = { "Referer": "https://www.febbox.com/" };
+        this.mainUrl = "https://www.febcloud.com";
+        this.mirrorDomains = ["https://www.febcloud.com", "https://www.febcloud.com", "https://www.febcloud.com/console/file_download?fids=[\"", "https://www.febcloud.com/console/file_list"];
+        this.defaultHeaders = { "Referer": "https://www.febcloud.com/" };
     }
     getSettings() {
         return {

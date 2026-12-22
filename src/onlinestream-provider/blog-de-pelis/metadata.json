@@ -1,0 +1,21 @@
+{
+  "extensionId": "blog-de-pelis",
+  "originalPluginName": "BlogDePelis",
+  "originalInternalName": "BlogDePelis",
+  "originalVersion": 1,
+  "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BlogDePelis.cs3",
+  "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+  "originalAuthors": [
+    "Phisher98"
+  ],
+  "license": "UNKNOWN",
+  "cs3Sha256": "af1a4f7124ebd4ae2a5523bace3ae1ed5baccb2d513b945593c52f1889620169",
+  "converterVersion": "2.6.0",
+  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
+  "validationStatus": "NEEDS_REVIEW",
+  "liveTestStatus": "NOT_RUN",
+  "reviewReasons": [
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+  ],
+  "convertedAt": "2026-12-22T13:07:02.143375+00:00"
+}

@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animesalt.cs3",
   "original_version": 19,
-  "sha256_checksum": "ced65a7e1a30ea1ec14208e2688da8d4b41ef1cc4a6f229abab49c669f3506f9",
+  "sha256_checksum": "476e5fa32d12a10b8d621844188b9cabc03c3513a6ca4dbb967ff4d17a3258ad",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:44:04.053459+00:00",
+  "conversion_timestamp": "2026-12-22T13:06:54.379310+00:00",
   "passed": false
 }

@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Movies4u.cs3",
   "original_version": 27,
-  "sha256_checksum": "2cf66c160a3a60b626761470133b6cc2b23a0e6288151e00dd51da397affe87e",
+  "sha256_checksum": "0dc6d2d592910ec4430ac7476e36622c33b65590b7e93013377f5b12788322cd",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:44:50.502629+00:00",
+  "conversion_timestamp": "2026-12-22T13:07:26.742218+00:00",
   "passed": false
 }

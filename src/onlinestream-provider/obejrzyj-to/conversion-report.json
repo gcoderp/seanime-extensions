@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ObejrzyjTo.cs3",
   "original_version": 4,
-  "sha256_checksum": "793f68dc9edb1573a7586c3fc85d70d5bc1d69cbcdb63b900683edc7569151f5",
+  "sha256_checksum": "04808827e52e83f13f1e5c79cff39e2308f7ceaf69a1ae608394594e5be9baa8",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:44:56.297971+00:00",
+  "conversion_timestamp": "2026-12-22T13:07:30.002529+00:00",
   "passed": false
 }

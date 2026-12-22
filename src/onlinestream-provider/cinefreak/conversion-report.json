@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
   "original_version": 43,
-  "sha256_checksum": "ebc19788317e4d8a2b103f6727fb2235b9bff0d098485c8541d59f23eeafc132",
+  "sha256_checksum": "43087c4c3e5d1d65e0fa3f19a081ea63397a6fc873de96e3561f7e3366893f21",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:44:14.435320+00:00",
+  "conversion_timestamp": "2026-12-22T13:07:03.599252+00:00",
   "passed": false
 }

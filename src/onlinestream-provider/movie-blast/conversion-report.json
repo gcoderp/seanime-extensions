@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
   "original_version": 2,
-  "sha256_checksum": "22a69b89ff3a87773594e1debd3554e78933a3383ff48b2757364dbab24a9ad3",
+  "sha256_checksum": "56df788b7ceb899ccbedf62d2f7f36311fbcd581d2078129d5c064d547f9780a",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:44:47.718362+00:00",
+  "conversion_timestamp": "2026-12-22T13:07:24.904871+00:00",
   "passed": false
 }

@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://www.febbox.com";
-    private mirrorDomains: string[] = ["https://www.febbox.com", "https://www.febbox.com", "https://www.febbox.com/console/file_download?fids=[\"", "https://www.febbox.com/console/file_list"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://www.febbox.com/"};
+    private mainUrl: string = "https://www.febcloud.com";
+    private mirrorDomains: string[] = ["https://www.febcloud.com", "https://www.febcloud.com", "https://www.febcloud.com/console/file_download?fids=[\"", "https://www.febcloud.com/console/file_list"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://www.febcloud.com/"};
 
     getSettings(): Settings {
         return {

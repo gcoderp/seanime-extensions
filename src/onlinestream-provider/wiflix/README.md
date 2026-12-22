@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `wiflix`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.21.0` (Upstream CS3 v21)
+- **Version:** `1.23.0` (Upstream CS3 v23)
 - **Language:** `fr`
 - **Original Author(s):** streamflix-reborn2
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `5c7e7be7197127c70f96f0325cf88ebb1350444a57fad9a1a49a77aef5626b25`
+- **CS3 SHA-256:** `e388b038c7d09df4558b5518bff4afd523a3446d65fc2b80658a1b8ac399a2c3`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

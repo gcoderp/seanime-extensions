@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Vistaar.cs3",
   "original_version": 1,
-  "sha256_checksum": "fe7f2da65567bbdfc5d8efb63f86a2f2f644d0639ad1f320d21efb063c038662",
+  "sha256_checksum": "5bf4b2e18f4dfa60534aee848338f933be997836f8e38e0390d7e48afcea6e50",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:45:27.552249+00:00",
+  "conversion_timestamp": "2026-12-22T13:07:49.768212+00:00",
   "passed": false
 }

@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3",
   "original_version": 14,
-  "sha256_checksum": "0114bd5549346e3252beafc4dfcdfd2eb2986fa886860e9b8e6b156163ce584f",
+  "sha256_checksum": "dbe5f838023bc9ae766baea87e18238b079ded94e068ccc61f16608d2fc2aeef",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:44:33.883632+00:00",
+  "conversion_timestamp": "2026-12-22T13:07:17.253208+00:00",
   "passed": false
 }

@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topcartoons.cs3",
   "original_version": 6,
-  "sha256_checksum": "9f999004b843871f162c5baa82e120979594d05fba9dcf63002dafe1ee944466",
+  "sha256_checksum": "7bd6aefbeeee973e8e347926ae9c732683e20dc3e0714972edd585470ed718f8",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:45:21.041930+00:00",
+  "conversion_timestamp": "2026-12-22T13:07:45.455156+00:00",
   "passed": false
 }

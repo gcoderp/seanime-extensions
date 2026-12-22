@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
   "original_version": 4,
-  "sha256_checksum": "c74c03b3fac306e08c4a37d591aabf9ef16b86d04b885a764a3097fd310f157f",
+  "sha256_checksum": "3c3c87a76716171fc6cc2279713f737360b056d72494b50e0050200276e463e6",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:44:04.926193+00:00",
+  "conversion_timestamp": "2026-12-22T13:06:54.998477+00:00",
   "passed": false
 }

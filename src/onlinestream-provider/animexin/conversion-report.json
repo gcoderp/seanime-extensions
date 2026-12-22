@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3",
   "original_version": 31,
-  "sha256_checksum": "bc34cdbe2ef1bbfd6e369581a785279e5abd1e719e2c48eb563a565c337b830d",
+  "sha256_checksum": "268dbb015188c529ccaf7cdf47ba5a0fb8716974130bd074fc06f141e65626a2",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:44:05.856315+00:00",
+  "conversion_timestamp": "2026-12-22T13:06:55.655539+00:00",
   "passed": false
 }
