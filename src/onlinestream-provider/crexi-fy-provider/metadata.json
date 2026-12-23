@@ -2,14 +2,14 @@
   "extensionId": "crexi-fy-provider",
   "originalPluginName": "CrexiFyProvider",
   "originalInternalName": "CrexiFyProvider",
-  "originalVersion": 2,
+  "originalVersion": 3,
   "originalDownloadUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CrexiFyProvider.cs3",
   "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "originalAuthors": [
     "NivinCNC"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "d15f1bfaf1dbaa52430199f8964d94abdc090d92e1981948e9fd3b7c6b50abd0",
+  "cs3Sha256": "020946bdddfde1da54eb329a5f81cca35bfc128305c6c4ab3abb2a8a58f22c67",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-22T13:09:05.903259+00:00"
+  "convertedAt": "2026-12-23T12:53:24.288287+00:00"
 }

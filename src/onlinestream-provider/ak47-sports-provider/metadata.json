@@ -2,14 +2,14 @@
   "extensionId": "ak47-sports-provider",
   "originalPluginName": "AK47SportsProvider",
   "originalInternalName": "AK47SportsProvider",
-  "originalVersion": 3,
+  "originalVersion": 4,
   "originalDownloadUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/AK47SportsProvider.cs3",
   "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "originalAuthors": [
     "NivinCNC"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "0289e1489ed34f9f7b0d76956ab65eec36bcc95b4d5af6d57ff7cbfa3edadae5",
+  "cs3Sha256": "357009e4ae6d7d06cd43c7842ea9c10a9fc9e8ffd7cedb044babf7c2d6ccf42e",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-22T13:08:58.447341+00:00"
+  "convertedAt": "2026-12-23T12:53:16.068754+00:00"
 }

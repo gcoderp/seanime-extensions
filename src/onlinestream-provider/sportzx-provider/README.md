@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `sportzx-provider`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.35.0` (Upstream CS3 v35)
+- **Version:** `1.36.0` (Upstream CS3 v36)
 - **Language:** `ta`
 - **Original Author(s):** NivinCNC
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `0491ac9ab8d8e0e2dd2af458ce24ab648734d1b2fe1e95c4270e9c7fa14151f9`
+- **CS3 SHA-256:** `4bcd39cd4f6fd47b94020262cec06cb51b83420e2322df6e91ff49a98ce91215`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

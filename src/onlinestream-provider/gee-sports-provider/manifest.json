@@ -3,7 +3,7 @@
   "name": "GeeSportsProvider",
   "description": "Watch Live TV channels & sports via GeeSports",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/gee-sports-provider/manifest.json",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": "NivinCNC",
   "type": "onlinestream-provider",
   "language": "typescript",

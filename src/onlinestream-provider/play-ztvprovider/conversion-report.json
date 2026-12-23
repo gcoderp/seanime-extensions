@@ -4,8 +4,8 @@
   "original_author": "NivinCNC",
   "original_repository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "original_download_url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
-  "original_version": 52,
-  "sha256_checksum": "c0c54adcfc1b90671377acec89a155a01b4c314316479e00f60cf721f96a934f",
+  "original_version": 53,
+  "sha256_checksum": "4a7ec94e922bbaee32f159d2cb6a514050fee550e6f4e50f521078d556e11429",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-22T13:09:20.875656+00:00",
+  "conversion_timestamp": "2026-12-23T12:53:40.487754+00:00",
   "passed": false
 }

@@ -2,14 +2,14 @@
   "extensionId": "play-ztvprovider",
   "originalPluginName": "PlayZTVProvider",
   "originalInternalName": "PlayZTVProvider",
-  "originalVersion": 52,
+  "originalVersion": 53,
   "originalDownloadUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
   "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "originalAuthors": [
     "NivinCNC"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "c0c54adcfc1b90671377acec89a155a01b4c314316479e00f60cf721f96a934f",
+  "cs3Sha256": "4a7ec94e922bbaee32f159d2cb6a514050fee550e6f4e50f521078d556e11429",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-22T13:09:21.529118+00:00"
+  "convertedAt": "2026-12-23T12:53:41.195539+00:00"
 }

@@ -2,14 +2,14 @@
   "extensionId": "gee-sports-provider",
   "originalPluginName": "GeeSportsProvider",
   "originalInternalName": "GeeSportsProvider",
-  "originalVersion": 2,
+  "originalVersion": 3,
   "originalDownloadUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/GeeSportsProvider.cs3",
   "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "originalAuthors": [
     "NivinCNC"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "3476964d95936d4998748afd41edc6a8b7bec144bf47833dbb220b9d94773351",
+  "cs3Sha256": "9fc55d4cc0ba7e20585c0b9e070619e19dbbda626ebcf0c01f8122ef9cfdb1d0",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-22T13:09:10.582627+00:00"
+  "convertedAt": "2026-12-23T12:53:29.463843+00:00"
 }
