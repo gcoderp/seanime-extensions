@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://movie-box.co";
-        this.mirrorDomains = ["https://movie-box.co", "https://movie-box.co", "https://movie-box.co", "https://movie-box.co/wefeed-h5api-bff/detail?detailPath="];
-        this.defaultHeaders = { "Referer": "https://movie-box.co/" };
+        this.mainUrl = "https://api.themoviedb.org";
+        this.mirrorDomains = ["https://api.themoviedb.org", "https://api.themoviedb.org/3", "https://api.themoviedb.org/3"];
+        this.defaultHeaders = { "Referer": "https://api.themoviedb.org/" };
     }
     getSettings() {
         return {

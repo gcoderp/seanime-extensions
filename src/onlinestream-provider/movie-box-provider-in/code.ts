@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://movie-box.co";
-    private mirrorDomains: string[] = ["https://movie-box.co", "https://movie-box.co", "https://movie-box.co", "https://movie-box.co/wefeed-h5api-bff/detail?detailPath="];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://movie-box.co/"};
+    private mainUrl: string = "https://api.themoviedb.org";
+    private mirrorDomains: string[] = ["https://api.themoviedb.org", "https://api.themoviedb.org/3", "https://api.themoviedb.org/3"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://api.themoviedb.org/"};
 
     getSettings(): Settings {
         return {
