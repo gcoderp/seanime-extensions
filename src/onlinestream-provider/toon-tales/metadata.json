@@ -9,7 +9,7 @@
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "741acaed4690cb5006175bceae5a40af46c2b95d147ed18e7d662a86ac9b1f3e",
+  "cs3Sha256": "7358cf517b283f4246399decf79afcf815d37bc3b48063cbd276ff80abbc359e",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-24T12:56:09.745853+00:00"
+  "convertedAt": "2026-12-25T12:47:43.274825+00:00"
 }

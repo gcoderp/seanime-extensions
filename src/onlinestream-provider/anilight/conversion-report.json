@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anilight.cs3",
   "original_version": 6,
-  "sha256_checksum": "156d8e1bd47746904861e8cc86166a317ce4aa1b8d52baa8fc0e852f57a1540e",
+  "sha256_checksum": "c608c2cbfd727a0121ef17eaf64140da8a616fd42133e3574a244e1da155d93e",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-24T12:55:19.685895+00:00",
+  "conversion_timestamp": "2026-12-25T12:46:50.957202+00:00",
   "passed": false
 }

@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `idlix-provider`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.30.0` (Upstream CS3 v30)
+- **Version:** `1.31.0` (Upstream CS3 v31)
 - **Language:** `id`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `a4609bb9512a210e974c50ef18758377bb6975c5ea36e48308c353413dbadf0d`
+- **CS3 SHA-256:** `6494a17055f09b7c540eba890e1c3cb2651ed1e28c17e1f42ae1193a027b3327`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

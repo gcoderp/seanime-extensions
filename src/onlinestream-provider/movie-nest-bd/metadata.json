@@ -2,14 +2,14 @@
   "extensionId": "movie-nest-bd",
   "originalPluginName": "MovieNestBD",
   "originalInternalName": "MovieNestBD",
-  "originalVersion": 6,
+  "originalVersion": 8,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieNestBD.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "c98e355761d046a1f58d0e41dd9018deb71ab256d3624d724f3c7f36a8de67b9",
+  "cs3Sha256": "9329a5d224129b2fd3c77f9da34d89f10def79d135af6c5fc429e81fef71d171",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-24T12:55:53.310417+00:00"
+  "convertedAt": "2026-12-25T12:47:26.526518+00:00"
 }

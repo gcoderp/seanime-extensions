@@ -1,7 +1,7 @@
 {
   "id": "footballia",
   "name": "Footballia",
-  "description": "1950\u2019lerden g\u00fcn\u00fcm\u00fcze\u2026 40.000\u2019den fazla ma\u00e7 ve 100.000\u2019den fazla oyuncu.",
+  "description": "From the 1950s to today\u2026 over 40,000 matches and 100,000 players.",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/footballia/manifest.json",
   "version": "1.9.0",
   "author": "kraptor, ByAyzen",

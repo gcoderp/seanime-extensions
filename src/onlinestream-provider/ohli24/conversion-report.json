@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OHLI24.cs3",
   "original_version": 8,
-  "sha256_checksum": "856714ac994ecbe64ea4288dea684dd52a601f7af025fdaa91202cc58fe33fa0",
+  "sha256_checksum": "f81a9087ad6aa722f02369a5c0e1f3bf0fd53739923e98502380417fbd7b6d7e",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-24T12:55:56.746561+00:00",
+  "conversion_timestamp": "2026-12-25T12:47:30.300778+00:00",
   "passed": false
 }

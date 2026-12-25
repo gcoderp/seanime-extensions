@@ -4,8 +4,8 @@
   "original_author": "Abodabodd",
   "original_repository": "https://github.com/Abodabodd/re-3arabi",
   "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Alooytv.cs3",
-  "original_version": 4,
-  "sha256_checksum": "25391a3382ff5c9e3b19612795ee15d825991b027ff175e3b45362409e4d8497",
+  "original_version": 5,
+  "sha256_checksum": "a790b057a3dbf9672ff3ec2cbb504adbeb65600bb82eb9c46732af97653c5c20",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-24T12:56:26.081260+00:00",
+  "conversion_timestamp": "2026-12-25T12:47:56.513510+00:00",
   "passed": false
 }

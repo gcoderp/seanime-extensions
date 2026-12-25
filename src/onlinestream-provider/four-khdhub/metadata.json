@@ -2,14 +2,14 @@
   "extensionId": "four-khdhub",
   "originalPluginName": "FourKHDHub",
   "originalInternalName": "FourKHDHub",
-  "originalVersion": 50,
+  "originalVersion": 52,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "78904224853eabbf03fdbc9264f9ea2530399d59f27bb5882433457c485b2347",
+  "cs3Sha256": "293573dc466624fbd77cc6d2f85b834859621b3184d4062cd8871ee361ec3559",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-24T12:55:39.876954+00:00"
+  "convertedAt": "2026-12-25T12:47:10.980564+00:00"
 }

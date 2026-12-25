@@ -2,14 +2,14 @@
   "extensionId": "cinemacity",
   "originalPluginName": "Cinemacity",
   "originalInternalName": "Cinemacity",
-  "originalVersion": 38,
+  "originalVersion": 40,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "58eb191a84e26ce92a026715e3990b96eaa29c23164dbe2654a98c374663feba",
+  "cs3Sha256": "4aaa5e4e26d2fc9ef33bbe2bb5d57338bdeeb4aa430d65efd9bf35b1e210c821",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-24T12:55:34.751613+00:00"
+  "convertedAt": "2026-12-25T12:47:05.617645+00:00"
 }

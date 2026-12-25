@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Goojara.cs3",
   "original_version": 9,
-  "sha256_checksum": "2f788ed4101c917934ab089fbe44843fc019ee0ac41c8a4bdef79b0962a1dfe4",
+  "sha256_checksum": "edefb617d3de8515ef80c1396183796c45556838669be6bcd234df1fa322d9a4",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-24T12:55:40.400958+00:00",
+  "conversion_timestamp": "2026-12-25T12:47:11.568130+00:00",
   "passed": false
 }

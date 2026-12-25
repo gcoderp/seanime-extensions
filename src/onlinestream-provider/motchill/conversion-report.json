@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Motchill.cs3",
-  "original_version": 1,
-  "sha256_checksum": "e633ee8fac4a3eec16c53cf9787a6f811f01f21bd3c9ed32552e85fc5a944001",
+  "original_version": 3,
+  "sha256_checksum": "93c43f6ddd5a4f3ee5637d3a659220213be6017b8f038b0d41d3f7f126fede91",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-24T12:55:51.082360+00:00",
+  "conversion_timestamp": "2026-12-25T12:47:23.518012+00:00",
   "passed": false
 }

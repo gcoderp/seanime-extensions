@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `xcine`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.15.0` (Upstream CS3 v15)
+- **Version:** `1.16.0` (Upstream CS3 v16)
 - **Language:** `de`
 - **Original Author(s):** Bnyro
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `ecedacb5cded9a07fcae90419ef195f8e86b1d39e94b5d411f2ad5cd19b7ec76`
+- **CS3 SHA-256:** `80dc7b13a5ecfb66131fc1751c2e007d4149640089892b80cfee5ad974a40f8f`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

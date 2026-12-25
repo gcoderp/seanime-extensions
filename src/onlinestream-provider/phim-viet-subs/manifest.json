@@ -1,0 +1,15 @@
+{
+  "id": "phim-viet-subs",
+  "name": "PhimVietSubs",
+  "description": "PhimVietSubs - Vietnamese movies, series & anime (Vietsub, Thuy\u1ebft Minh)",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/phim-viet-subs/manifest.json",
+  "version": "1.2.0",
+  "author": "Phisher98",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "vi",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/phim-viet-subs/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/phim-viet-subs/code.js",
+  "icon": "https://phimvietsubs.lol/favicon.ico"
+}

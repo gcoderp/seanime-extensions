@@ -1,0 +1,21 @@
+{
+  "extensionId": "phim-viet-subs",
+  "originalPluginName": "PhimVietSubs",
+  "originalInternalName": "PhimVietSubs",
+  "originalVersion": 2,
+  "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/PhimVietSubs.cs3",
+  "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+  "originalAuthors": [
+    "Phisher98"
+  ],
+  "license": "UNKNOWN",
+  "cs3Sha256": "bf321ae0b9cac1343bf0661fab8a3c15b497b54dc7d3465cc7807ecf865782b8",
+  "converterVersion": "2.6.0",
+  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
+  "validationStatus": "NEEDS_REVIEW",
+  "liveTestStatus": "NOT_RUN",
+  "reviewReasons": [
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+  ],
+  "convertedAt": "2026-12-25T12:47:33.096269+00:00"
+}

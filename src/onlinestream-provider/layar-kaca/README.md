@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `layar-kaca`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.17.0` (Upstream CS3 v17)
+- **Version:** `1.18.0` (Upstream CS3 v18)
 - **Language:** `id`
 - **Original Author(s):** kraptor, Phisher98, Hexated
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `cf87d075af9e675fd98a3f66c654e16f143d551d698025414adbfdfe041e62d4`
+- **CS3 SHA-256:** `e3ed64f6c533c8f47fe6c8252c322656f1f40b90b501cd19dd639403ff0abad2`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

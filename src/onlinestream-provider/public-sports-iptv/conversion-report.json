@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/PublicSportsIPTV.cs3",
   "original_version": 6,
-  "sha256_checksum": "fe6666cd3a4f4d04a9f870f3b43d029fa963e559cbec82ec92506c6c07444b73",
+  "sha256_checksum": "6633816b0cb6b25af4e01c571112013a1db10df759321e95ac459a1a6b1d9cfc",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-24T12:56:00.656681+00:00",
+  "conversion_timestamp": "2026-12-25T12:47:34.680665+00:00",
   "passed": false
 }

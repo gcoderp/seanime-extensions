@@ -4,8 +4,8 @@
   "original_author": "Italiani",
   "original_repository": "https://github.com/doGior/doGiorsHadEnough",
   "original_download_url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/StreamCenter.cs3",
-  "original_version": 15,
-  "sha256_checksum": "de0a52aab63e43446b96dc3c364711c2253136def629988c689dc7409a93b0d8",
+  "original_version": 16,
+  "sha256_checksum": "e1a6cb4c84305d6bbe88f1ea32bcdb1bfb29292fe291fc87c69bee0494a378ae",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
@@ -30,6 +30,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-21T13:47:10.600960+00:00",
+  "conversion_timestamp": "2026-12-25T12:48:49.124596+00:00",
   "passed": true
 }

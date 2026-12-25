@@ -2,14 +2,14 @@
   "extensionId": "gnulahd",
   "originalPluginName": "Gnulahd",
   "originalInternalName": "Gnulahd",
-  "originalVersion": 13,
+  "originalVersion": 14,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Gnulahd.cs3",
   "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
   "originalAuthors": [
     "ByAyzen"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "4c57118add1d28744e25177de7b18e4ae5fd2f93be1ee74821d0fae709161d0c",
+  "cs3Sha256": "8515e008608eddc3351cf9eac2b3bbc0823ed8fcfded5f7148fa3d9edff182e7",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-24T12:58:10.405024+00:00"
+  "convertedAt": "2026-12-25T12:49:40.010434+00:00"
 }

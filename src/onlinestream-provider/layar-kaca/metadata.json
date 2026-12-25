@@ -2,7 +2,7 @@
   "extensionId": "layar-kaca",
   "originalPluginName": "LayarKaca",
   "originalInternalName": "LayarKaca",
-  "originalVersion": 17,
+  "originalVersion": 18,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/LayarKaca.cs3",
   "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
   "originalAuthors": [
@@ -11,7 +11,7 @@
     "Hexated"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "cf87d075af9e675fd98a3f66c654e16f143d551d698025414adbfdfe041e62d4",
+  "cs3Sha256": "e3ed64f6c533c8f47fe6c8252c322656f1f40b90b501cd19dd639403ff0abad2",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -19,5 +19,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-24T12:58:14.573684+00:00"
+  "convertedAt": "2026-12-25T12:49:43.934337+00:00"
 }

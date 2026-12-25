@@ -3,7 +3,7 @@
   "name": "Xcine",
   "description": "Enth\u00e4lt: Xcine, Movie4k, Streamcloud, Kinokiste",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/xcine/manifest.json",
-  "version": "1.15.0",
+  "version": "1.16.0",
   "author": "Bnyro",
   "type": "onlinestream-provider",
   "language": "typescript",

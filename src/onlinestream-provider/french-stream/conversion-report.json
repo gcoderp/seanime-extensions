@@ -4,8 +4,8 @@
   "original_author": "streamflix-reborn2",
   "original_repository": "https://github.com/zzikozz/test",
   "original_download_url": "https://github.com/zzikozz/test/raw/refs/heads/main/FrenchStreamProvider.cs3",
-  "original_version": 31,
-  "sha256_checksum": "28ba28b1a7100f74ff816da41a912d5edff3e4656a7f4290accba1dd24cb99a2",
+  "original_version": 36,
+  "sha256_checksum": "6f8fec81eaf294800d2f5d18706d38ec3bdedfa9ba0cd8a61ee98d30dd2251bb",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-24T12:59:19.250500+00:00",
+  "conversion_timestamp": "2026-12-25T12:50:43.176550+00:00",
   "passed": false
 }

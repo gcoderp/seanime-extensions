@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `tamil-mv`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.7.0` (Upstream CS3 v7)
+- **Version:** `1.9.0` (Upstream CS3 v9)
 - **Language:** `ta`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `b6eae1efedb9a5dc279be6d0f3785ba41e8ebc7ce88b415c109eeb5601955f6a`
+- **CS3 SHA-256:** `5355752fa9643b8c2f2e06203a7e5aa1b7f4da82083f260b65150ab6096ba8a7`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

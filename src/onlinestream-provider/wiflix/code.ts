@@ -407,13 +407,13 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://ww1.wiflix-adresses.fun";
-    private mirrorDomains: string[] = ["https://ww1.wiflix-adresses.fun", "https://ww1.wiflix-adresses.fun", "https://ww1.wiflix-adresses.fun"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://ww1.wiflix-adresses.fun/"};
+    private mainUrl: string = "https://flemmix.mobi";
+    private mirrorDomains: string[] = ["https://flemmix.mobi", "https://flemmix.mobi", "https://flemmix.mobi"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://flemmix.mobi/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["dood", "filemoon", "streamtape", "streamwish", "vidhide", "voe"],
+            episodeServers: ["vidhide", "dood", "filemoon", "streamtape", "voe", "streamwish"],
             supportsDub: true,
         };
     }
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "dood";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "vidhide";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

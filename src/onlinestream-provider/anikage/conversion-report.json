@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anikage.cs3",
   "original_version": 9,
-  "sha256_checksum": "1b1b161db653b1fb72cef902a97ea6ec175cf515b589ea287943abee3c1fd582",
+  "sha256_checksum": "ec197bdb27098680f6c8185747e3337df8c7dbf4459cd9a8b17f76722daddbdf",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-24T12:55:18.266539+00:00",
+  "conversion_timestamp": "2026-12-25T12:46:49.797183+00:00",
   "passed": false
 }

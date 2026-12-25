@@ -391,7 +391,7 @@ ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
         this.mainUrl = "https://fitnur.com";
-        this.mirrorDomains = ["https://fitnur.com", "https://fitnur.com/alooytv"];
+        this.mirrorDomains = ["https://fitnur.com", "https://fitnur.com", "https://fitnur.com/alooytv"];
         this.defaultHeaders = { "Referer": "https://fitnur.com/" };
     }
     getSettings() {

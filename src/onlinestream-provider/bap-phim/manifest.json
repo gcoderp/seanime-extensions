@@ -3,7 +3,7 @@
   "name": "BapPhim",
   "description": "B\u1eafp Phim - Vietnamese movies, series & anime (4K, Vietsub, Thuy\u1ebft Minh)",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bap-phim/manifest.json",
-  "version": "1.1.0",
+  "version": "1.3.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

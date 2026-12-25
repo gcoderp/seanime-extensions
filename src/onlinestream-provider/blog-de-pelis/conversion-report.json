@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BlogDePelis.cs3",
   "original_version": 1,
-  "sha256_checksum": "af1a4f7124ebd4ae2a5523bace3ae1ed5baccb2d513b945593c52f1889620169",
+  "sha256_checksum": "11ec187d7eb49d17d8d803d6e7f1f485034a8a2c8c06c01c373e9d2414359e37",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-24T12:55:31.746788+00:00",
+  "conversion_timestamp": "2026-12-25T12:47:02.032167+00:00",
   "passed": false
 }

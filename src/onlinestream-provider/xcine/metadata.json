@@ -2,14 +2,14 @@
   "extensionId": "xcine",
   "originalPluginName": "Xcine",
   "originalInternalName": "Xcine",
-  "originalVersion": 15,
+  "originalVersion": 16,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/Xcine.cs3",
   "originalRepositoryUrl": "https://github.com/Bnyro/GermanProviders",
   "originalAuthors": [
     "Bnyro"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "ecedacb5cded9a07fcae90419ef195f8e86b1d39e94b5d411f2ad5cd19b7ec76",
+  "cs3Sha256": "80dc7b13a5ecfb66131fc1751c2e007d4149640089892b80cfee5ad974a40f8f",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-24T12:59:17.278726+00:00"
+  "convertedAt": "2026-12-25T12:50:41.984016+00:00"
 }

@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `gnulahd`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.13.0` (Upstream CS3 v13)
+- **Version:** `1.14.0` (Upstream CS3 v14)
 - **Language:** `mx`
 - **Original Author(s):** ByAyzen
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `4c57118add1d28744e25177de7b18e4ae5fd2f93be1ee74821d0fae709161d0c`
+- **CS3 SHA-256:** `8515e008608eddc3351cf9eac2b3bbc0823ed8fcfded5f7148fa3d9edff182e7`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:
