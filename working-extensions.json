@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T16:12:15.837Z",
+  "generatedAt": "2026-12-26T15:29:22.220Z",
   "marketplace": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/marketplace.json",
   "runtime": "seanime-goja-compat/1",
   "options": {
@@ -97,15 +97,15 @@
     }
   ],
   "summary": {
-    "checked": 5,
+    "checked": 11,
     "working": 0,
-    "failed": 5,
-    "durationMs": 20177,
+    "failed": 11,
+    "durationMs": 43315,
     "byStatus": {
       "working": 0,
-      "no_search_results": 4,
-      "search_timeout": 0,
-      "no_episodes": 0,
+      "no_search_results": 6,
+      "search_timeout": 3,
+      "no_episodes": 1,
       "no_stream": 0,
       "stream_unreachable": 0,
       "no_magnet": 0,
@@ -123,36 +123,84 @@
   "working": [],
   "failed": [
     {
+      "id": "9k-movies",
+      "name": "9kMovies",
+      "type": "onlinestream-provider",
+      "status": "no_episodes",
+      "error": null,
+      "durationMs": 23000
+    },
+    {
+      "id": "bangla-plex",
+      "name": "BanglaPlex",
+      "type": "onlinestream-provider",
+      "status": "no_search_results",
+      "error": null,
+      "durationMs": 1231
+    },
+    {
+      "id": "bdix-bdip-tv",
+      "name": "BdixBdipTV",
+      "type": "onlinestream-provider",
+      "status": "search_timeout",
+      "error": "search() timed out after 20000ms",
+      "durationMs": 20084
+    },
+    {
+      "id": "cine-doze",
+      "name": "CineDoze",
+      "type": "onlinestream-provider",
+      "status": "no_search_results",
+      "error": null,
+      "durationMs": 30268
+    },
+    {
       "id": "cine-stream",
       "name": "CineStream",
       "type": "onlinestream-provider",
       "status": "no_search_results",
       "error": null,
-      "durationMs": 4159
+      "durationMs": 3602
+    },
+    {
+      "id": "emw-bd",
+      "name": "EmwBD",
+      "type": "onlinestream-provider",
+      "status": "no_search_results",
+      "error": null,
+      "durationMs": 1058
     },
     {
       "id": "gogo-anime-provider",
       "name": "GogoAnime",
       "type": "onlinestream-provider",
-      "status": "no_search_results",
-      "error": null,
-      "durationMs": 19546
+      "status": "search_timeout",
+      "error": "search() timed out after 20000ms",
+      "durationMs": 32670
     },
     {
-      "id": "megakino",
-      "name": "Megakino",
+      "id": "mendigo-flix",
+      "name": "MendigoFlix",
+      "type": "onlinestream-provider",
+      "status": "search_timeout",
+      "error": "fetch failed",
+      "durationMs": 186
+    },
+    {
+      "id": "mlsbd",
+      "name": "Mlsbd",
       "type": "onlinestream-provider",
       "status": "no_search_results",
       "error": null,
-      "durationMs": 9118
+      "durationMs": 1133
     },
     {
-      "id": "simkl-provider",
-      "name": "SimklProvider",
+      "id": "movi-pk",
+      "name": "MoviPK",
       "type": "onlinestream-provider",
       "status": "no_search_results",
       "error": null,
-      "durationMs": 1150
+      "durationMs": 21281
     },
     {
       "id": "stream-center",
@@ -160,10 +208,138 @@
       "type": "onlinestream-provider",
       "status": "search_error",
       "error": "Unsupported selector: pseudo \":\" in \"#EXT-X-I-FRAME-STREAM-INF:\"",
-      "durationMs": 2681
+      "durationMs": 2710
     }
   ],
   "results": [
+    {
+      "id": "9k-movies",
+      "name": "9kMovies",
+      "type": "onlinestream-provider",
+      "version": "1.15.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/9k-movies/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/9k-movies/code.js",
+      "status": "no_episodes",
+      "error": null,
+      "target": 2471,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon (1979)",
+            "results": 30,
+            "requests": 1,
+            "httpStatus": 200,
+            "networkFailures": 0
+          }
+        ],
+        "count": 30,
+        "top": "Bhaiyya Ji 2024 Hindi (ORG 5.1) 4K 1080p 720p 480p WEB-DL x264 ESubs",
+        "score": 0
+      },
+      "episodes": {
+        "count": 0
+      },
+      "stream": null,
+      "torrent": null,
+      "durationMs": 23000
+    },
+    {
+      "id": "bangla-plex",
+      "name": "BanglaPlex",
+      "type": "onlinestream-provider",
+      "version": "1.5.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bangla-plex/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bangla-plex/code.js",
+      "status": "no_search_results",
+      "error": null,
+      "target": 2471,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon (1979)",
+            "results": 0,
+            "requests": 2,
+            "httpStatus": 403,
+            "networkFailures": 0
+          },
+          {
+            "query": "Doraemon",
+            "results": 0,
+            "requests": 2,
+            "httpStatus": 403,
+            "networkFailures": 0
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 1231
+    },
+    {
+      "id": "bdix-bdip-tv",
+      "name": "BdixBdipTV",
+      "type": "onlinestream-provider",
+      "version": "1.10.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bdix-bdip-tv/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bdix-bdip-tv/code.js",
+      "status": "search_timeout",
+      "error": "search() timed out after 20000ms",
+      "target": 21,
+      "search": {
+        "attempts": [
+          {
+            "query": "ONE PIECE",
+            "results": 0,
+            "requests": 1,
+            "httpStatus": 0,
+            "networkFailures": 1,
+            "lastError": "fetch failed",
+            "error": "search() timed out after 20000ms"
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 20084
+    },
+    {
+      "id": "cine-doze",
+      "name": "CineDoze",
+      "type": "onlinestream-provider",
+      "version": "1.1.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cine-doze/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cine-doze/code.js",
+      "status": "no_search_results",
+      "error": null,
+      "target": 2471,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon (1979)",
+            "results": 0,
+            "requests": 2,
+            "httpStatus": 200,
+            "networkFailures": 0
+          },
+          {
+            "query": "Doraemon",
+            "results": 0,
+            "requests": 2,
+            "httpStatus": 200,
+            "networkFailures": 0
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 30268
+    },
     {
       "id": "cine-stream",
       "name": "CineStream",
@@ -196,7 +372,41 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 4159
+      "durationMs": 3602
+    },
+    {
+      "id": "emw-bd",
+      "name": "EmwBD",
+      "type": "onlinestream-provider",
+      "version": "1.21.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/emw-bd/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/emw-bd/code.js",
+      "status": "no_search_results",
+      "error": null,
+      "target": 2471,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon (1979)",
+            "results": 0,
+            "requests": 2,
+            "httpStatus": 403,
+            "networkFailures": 0
+          },
+          {
+            "query": "Doraemon",
+            "results": 0,
+            "requests": 2,
+            "httpStatus": 403,
+            "networkFailures": 0
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 1058
     },
     {
       "id": "gogo-anime-provider",
@@ -205,24 +415,19 @@
       "version": "1.12.0",
       "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/gogo-anime-provider/manifest.json",
       "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/gogo-anime-provider/code.js",
-      "status": "no_search_results",
-      "error": null,
-      "target": 2471,
+      "status": "search_timeout",
+      "error": "search() timed out after 20000ms",
+      "target": 136,
       "search": {
         "attempts": [
           {
-            "query": "Doraemon (1979)",
+            "query": "HUNTER×HUNTER",
             "results": 0,
-            "requests": 2,
-            "httpStatus": 200,
-            "networkFailures": 0
-          },
-          {
-            "query": "Doraemon",
-            "results": 0,
-            "requests": 2,
-            "httpStatus": 200,
-            "networkFailures": 0
+            "requests": 1,
+            "httpStatus": 0,
+            "networkFailures": 1,
+            "lastError": "fetch failed",
+            "error": "search() timed out after 20000ms"
           }
         ],
         "count": 0
@@ -230,33 +435,28 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 19546
+      "durationMs": 32670
     },
     {
-      "id": "megakino",
-      "name": "Megakino",
+      "id": "mendigo-flix",
+      "name": "MendigoFlix",
       "type": "onlinestream-provider",
-      "version": "1.6.0",
-      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/megakino/manifest.json",
-      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/megakino/code.js",
-      "status": "no_search_results",
-      "error": null,
-      "target": 2471,
+      "version": "1.3.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/mendigo-flix/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/mendigo-flix/code.js",
+      "status": "search_timeout",
+      "error": "fetch failed",
+      "target": 21,
       "search": {
         "attempts": [
           {
-            "query": "Doraemon (1979)",
+            "query": "ONE PIECE",
             "results": 0,
             "requests": 2,
-            "httpStatus": 200,
-            "networkFailures": 0
-          },
-          {
-            "query": "Doraemon",
-            "results": 0,
-            "requests": 2,
-            "httpStatus": 200,
-            "networkFailures": 0
+            "httpStatus": 0,
+            "networkFailures": 2,
+            "lastError": "fetch failed",
+            "error": "fetch failed"
           }
         ],
         "count": 0
@@ -264,15 +464,15 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 9118
+      "durationMs": 186
     },
     {
-      "id": "simkl-provider",
-      "name": "SimklProvider",
+      "id": "mlsbd",
+      "name": "Mlsbd",
       "type": "onlinestream-provider",
-      "version": "1.2.0",
-      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/simkl-provider/manifest.json",
-      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/simkl-provider/code.js",
+      "version": "1.18.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/mlsbd/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/mlsbd/code.js",
       "status": "no_search_results",
       "error": null,
       "target": 2471,
@@ -298,7 +498,41 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 1150
+      "durationMs": 1133
+    },
+    {
+      "id": "movi-pk",
+      "name": "MoviPK",
+      "type": "onlinestream-provider",
+      "version": "1.5.0",
+      "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/movi-pk/manifest.json",
+      "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/movi-pk/code.js",
+      "status": "no_search_results",
+      "error": null,
+      "target": 2471,
+      "search": {
+        "attempts": [
+          {
+            "query": "Doraemon (1979)",
+            "results": 0,
+            "requests": 2,
+            "httpStatus": 200,
+            "networkFailures": 0
+          },
+          {
+            "query": "Doraemon",
+            "results": 0,
+            "requests": 2,
+            "httpStatus": 200,
+            "networkFailures": 0
+          }
+        ],
+        "count": 0
+      },
+      "episodes": null,
+      "stream": null,
+      "torrent": null,
+      "durationMs": 21281
     },
     {
       "id": "stream-center",
@@ -326,7 +560,7 @@
       "episodes": null,
       "stream": null,
       "torrent": null,
-      "durationMs": 2681
+      "durationMs": 2710
     }
   ]
 }
