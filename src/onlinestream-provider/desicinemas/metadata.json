@@ -2,14 +2,14 @@
   "extensionId": "desicinemas",
   "originalPluginName": "Desicinemas",
   "originalInternalName": "Desicinemas",
-  "originalVersion": 21,
+  "originalVersion": 22,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "70d527f836579e06f274a02238c89ba94f917d47b02cca34f22ec9c08f627460",
+  "cs3Sha256": "161e481a9b9f159bb0251df12d8368da2d5dda20c5ac86605d8f93aac2e99c24",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-25T12:47:06.745461+00:00"
+  "convertedAt": "2026-12-26T12:04:03.020843+00:00"
 }

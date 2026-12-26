@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ByeDPI.cs3",
   "original_version": 6,
-  "sha256_checksum": "e3d46c09e8075588195f01a266e89b0df204472b4fb68072dd6ca459a641569d",
+  "sha256_checksum": "18ae3229860924dfd345ebac707320f74220e1dc837a8470b70df3a6ccdbf83b",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-25T12:47:03.212045+00:00",
+  "conversion_timestamp": "2026-12-26T12:03:59.285986+00:00",
   "passed": false
 }

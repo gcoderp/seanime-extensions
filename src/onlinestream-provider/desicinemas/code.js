@@ -397,7 +397,7 @@ class Provider {
     getSettings() {
         return {
             episodeServers: ["filemoon", "streamwish", "vidhide"],
-            supportsDub: true,
+            supportsDub: false,
         };
     }
     async searchSite(query) {

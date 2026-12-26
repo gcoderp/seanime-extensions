@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
   "original_version": 32,
-  "sha256_checksum": "4eb9bcff053bc330e8341fa88f0979e12a938e7f84136d642c65943c36d59540",
+  "sha256_checksum": "8e76cb76aefac857343abc5daa925488e69a346fa1bcf54b410388fdbc655bca",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-25T12:47:37.405159+00:00",
+  "conversion_timestamp": "2026-12-26T12:04:33.900608+00:00",
   "passed": false
 }

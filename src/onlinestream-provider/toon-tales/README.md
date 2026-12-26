@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `toon-tales`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.6.0` (Upstream CS3 v6)
-- **Language:** `hi`
+- **Version:** `1.7.0` (Upstream CS3 v7)
+- **Language:** `en`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `7358cf517b283f4246399decf79afcf815d37bc3b48063cbd276ff80abbc359e`
+- **CS3 SHA-256:** `3b3bf48306bc2dd52dac8e097799539cddf55666b73e050db6ccfedf368dbc86`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

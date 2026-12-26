@@ -4,8 +4,8 @@
   "original_author": "megix, NivinCNC",
   "original_repository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "original_download_url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/VegaMoviesProvider.cs3",
-  "original_version": 3,
-  "sha256_checksum": "9c948bed9c142bdcd2f14bf5586c17159e92179738590bbaa2490bd13dcfa43b",
+  "original_version": 4,
+  "sha256_checksum": "424363ea78254144ddf48b0c2cc93f0bbc582fd06bd491c82d8772c2ffd6f5db",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-25T12:49:18.125461+00:00",
+  "conversion_timestamp": "2026-12-26T12:06:14.649866+00:00",
   "passed": false
 }

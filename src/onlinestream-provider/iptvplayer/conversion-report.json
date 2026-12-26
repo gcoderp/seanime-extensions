@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IPTVPlayer.cs3",
   "original_version": 11,
-  "sha256_checksum": "489bd989b7b31debeffbadcf102578d1e3af7b4825c3f1d18b2c7f87a610be97",
+  "sha256_checksum": "832bd0133b7041567c7246b391a3f9b76684e5fdd44e54625e37792d59cbe864",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-25T12:47:15.793092+00:00",
+  "conversion_timestamp": "2026-12-26T12:04:12.338796+00:00",
   "passed": false
 }

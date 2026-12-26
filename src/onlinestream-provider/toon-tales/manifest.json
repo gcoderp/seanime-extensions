@@ -3,13 +3,13 @@
   "name": "ToonTales",
   "description": "ToonTales",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/toon-tales/manifest.json",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",
-  "lang": "hi",
+  "lang": "en",
   "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/toon-tales/README.md",
   "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
   "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/toon-tales/code.js",
-  "icon": "https://www.toontales.net/wp-content/themes/toontales/images/logo.png"
+  "icon": "https://www.toontales.net/icon-512.png"
 }

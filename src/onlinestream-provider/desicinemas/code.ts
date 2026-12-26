@@ -414,7 +414,7 @@ class Provider {
     getSettings(): Settings {
         return {
             episodeServers: ["filemoon", "streamwish", "vidhide"],
-            supportsDub: true,
+            supportsDub: false,
         };
     }
 

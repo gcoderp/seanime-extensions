@@ -4,8 +4,8 @@
   "original_author": "Italiani",
   "original_repository": "https://github.com/doGior/doGiorsHadEnough",
   "original_download_url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/StreamCenter.cs3",
-  "original_version": 15,
-  "sha256_checksum": "de0a52aab63e43446b96dc3c364711c2253136def629988c689dc7409a93b0d8",
+  "original_version": 16,
+  "sha256_checksum": "e1a6cb4c84305d6bbe88f1ea32bcdb1bfb29292fe291fc87c69bee0494a378ae",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "anime-torrent-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -34,6 +34,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-24T12:57:15.882186+00:00",
+  "conversion_timestamp": "2026-12-26T12:05:44.453517+00:00",
   "passed": false
 }

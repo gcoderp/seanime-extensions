@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `vega-movies-provider`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.3.0` (Upstream CS3 v3)
+- **Version:** `1.4.0` (Upstream CS3 v4)
 - **Language:** `hi`
 - **Original Author(s):** megix, NivinCNC
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `9c948bed9c142bdcd2f14bf5586c17159e92179738590bbaa2490bd13dcfa43b`
+- **CS3 SHA-256:** `424363ea78254144ddf48b0c2cc93f0bbc582fd06bd491c82d8772c2ffd6f5db`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

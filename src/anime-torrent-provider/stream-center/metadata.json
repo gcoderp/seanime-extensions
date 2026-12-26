@@ -2,14 +2,14 @@
   "extensionId": "stream-center",
   "originalPluginName": "StreamCenter",
   "originalInternalName": "StreamCenter",
-  "originalVersion": 15,
+  "originalVersion": 16,
   "originalDownloadUrl": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/StreamCenter.cs3",
   "originalRepositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
   "originalAuthors": [
     "Italiani"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "de0a52aab63e43446b96dc3c364711c2253136def629988c689dc7409a93b0d8",
+  "cs3Sha256": "e1a6cb4c84305d6bbe88f1ea32bcdb1bfb29292fe291fc87c69bee0494a378ae",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-24T12:57:17.058820+00:00"
+  "convertedAt": "2026-12-26T12:05:45.899127+00:00"
 }

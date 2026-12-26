@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
   "original_version": 31,
-  "sha256_checksum": "9f93020e47d287a8b586aade40f7a7844b4b4b60f95d0b303cf562b822a0b008",
+  "sha256_checksum": "0d67d9332e851268caa8eee70c3539bad2949e91d43e460f39fcd5ddf5422a0e",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-25T12:47:19.396591+00:00",
+  "conversion_timestamp": "2026-12-26T12:04:16.050203+00:00",
   "passed": false
 }

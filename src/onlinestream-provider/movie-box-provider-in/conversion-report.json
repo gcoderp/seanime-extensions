@@ -4,8 +4,8 @@
   "original_author": "NivinCNC",
   "original_repository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "original_download_url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3",
-  "original_version": 59,
-  "sha256_checksum": "3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217",
+  "original_version": 60,
+  "sha256_checksum": "fa3d0c934fe4b982079a505752178d4800b6a8da533e9ea717bf9890752cc7a1",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-25T12:49:07.495586+00:00",
+  "conversion_timestamp": "2026-12-26T12:06:04.303915+00:00",
   "passed": false
 }

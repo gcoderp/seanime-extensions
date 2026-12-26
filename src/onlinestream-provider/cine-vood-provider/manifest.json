@@ -3,7 +3,7 @@
   "name": "CineVoodProvider",
   "description": "Bollywood, Hollywood, Hindi dubbed and South movies & series from CineVood",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/cine-vood-provider/manifest.json",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "author": "NivinCNC",
   "type": "onlinestream-provider",
   "language": "typescript",

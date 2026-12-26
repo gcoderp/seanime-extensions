@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `movie-box-provider-in`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.59.0` (Upstream CS3 v59)
+- **Version:** `1.60.0` (Upstream CS3 v60)
 - **Language:** `ta`
 - **Original Author(s):** NivinCNC
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217`
+- **CS3 SHA-256:** `fa3d0c934fe4b982079a505752178d4800b6a8da533e9ea717bf9890752cc7a1`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

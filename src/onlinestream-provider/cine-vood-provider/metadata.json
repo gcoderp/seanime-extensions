@@ -2,14 +2,14 @@
   "extensionId": "cine-vood-provider",
   "originalPluginName": "CineVoodProvider",
   "originalInternalName": "CineVoodProvider",
-  "originalVersion": 9,
+  "originalVersion": 10,
   "originalDownloadUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CineVoodProvider.cs3",
   "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "originalAuthors": [
     "NivinCNC"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "55c38e454ddd436726245f731ba78b0846778002813f2d6a97bdbd40d5bd8462",
+  "cs3Sha256": "4b1dd55c29968b1df58fea0c90134b64a8fb921234996c65540befb8245253e7",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-25T12:48:57.035068+00:00"
+  "convertedAt": "2026-12-26T12:05:53.577684+00:00"
 }

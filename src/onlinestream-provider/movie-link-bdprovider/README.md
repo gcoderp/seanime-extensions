@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `movie-link-bdprovider`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.29.0` (Upstream CS3 v29)
+- **Version:** `1.30.0` (Upstream CS3 v30)
 - **Language:** `bn`
 - **Original Author(s):** NivinCNC
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `0aed7f8078304190bf60d0b41870188230131e1bcce9b4ecb8dfe3983d4fcb64`
+- **CS3 SHA-256:** `a160fa55c9e12848527a7f96ce1e39de8bd1c6acf82d80b94d88c5f4340c9c5d`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

@@ -2,14 +2,14 @@
   "extensionId": "movie-box-provider-in",
   "originalPluginName": "MovieBoxProviderIN",
   "originalInternalName": "MovieBoxProviderIN",
-  "originalVersion": 59,
+  "originalVersion": 60,
   "originalDownloadUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3",
   "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
   "originalAuthors": [
     "NivinCNC"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217",
+  "cs3Sha256": "fa3d0c934fe4b982079a505752178d4800b6a8da533e9ea717bf9890752cc7a1",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -18,5 +18,5 @@
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
     "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
   ],
-  "convertedAt": "2026-12-25T12:49:08.071621+00:00"
+  "convertedAt": "2026-12-26T12:06:04.780787+00:00"
 }

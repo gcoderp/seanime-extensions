@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://cinevood.net";
-        this.mirrorDomains = ["https://cinevood.net", "https://cinevood.net", "https://cinevood.net"];
-        this.defaultHeaders = { "Referer": "https://cinevood.net/" };
+        this.mainUrl = "https://cncverse.pages.dev";
+        this.mirrorDomains = ["https://cncverse.pages.dev", "https://cncverse.pages.dev", "https://cncverse.pages.dev/api/stats"];
+        this.defaultHeaders = { "Referer": "https://cncverse.pages.dev/" };
     }
     getSettings() {
         return {

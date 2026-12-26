@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kickassanime.cs3",
   "original_version": 31,
-  "sha256_checksum": "e1619be74e73fa371dfab22069a0e7222ccaeea7a7f0ac27f02b58ddf7298159",
+  "sha256_checksum": "1d84f9787fdb16a737f41062330492344b0a86fb4f9bc39c5b340c981d03430a",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-25T12:47:18.225605+00:00",
+  "conversion_timestamp": "2026-12-26T12:04:14.827811+00:00",
   "passed": false
 }
