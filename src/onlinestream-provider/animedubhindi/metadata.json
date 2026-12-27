@@ -2,14 +2,14 @@
   "extensionId": "animedubhindi",
   "originalPluginName": "Animedubhindi",
   "originalInternalName": "Animedubhindi",
-  "originalVersion": 13,
+  "originalVersion": 14,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "84a580c817503856e35b195bdf6a9c86cccada4dc9297b123291429ed8f0cbd9",
+  "cs3Sha256": "3ecea6db27326842ef4c3e59e8dac8aa7c223cfefe91de3340101b9f354f2a74",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-26T12:03:49.875185+00:00"
+  "convertedAt": "2026-12-27T12:17:21.444186+00:00"
 }

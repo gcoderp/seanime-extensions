@@ -2,14 +2,14 @@
   "extensionId": "xdmovies",
   "originalPluginName": "XDMovies",
   "originalInternalName": "XDMovies",
-  "originalVersion": 43,
+  "originalVersion": 44,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "96161f864fe46667490b9d68801119d860cba5be20dc2f397fe871e58eb29c20",
+  "cs3Sha256": "8f2415981f44a79f11817f849c77a4a9d68470efe6a0c17ba518e2dc78c44492",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-26T12:04:47.466315+00:00"
+  "convertedAt": "2026-12-27T12:18:19.474707+00:00"
 }

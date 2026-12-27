@@ -407,14 +407,14 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://www.dailymotion.com";
-    private mirrorDomains: string[] = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://www.dailymotion.com/"};
+    private mainUrl: string = "https://api.tmdb.org";
+    private mirrorDomains: string[] = ["https://api.tmdb.org", "https://api.tmdb.org/3", "https://api.tmdb.org/3", "https://api.tmdb.org/3/search"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://api.tmdb.org/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["filemoon", "streamwish", "vidhide"],
-            supportsDub: false,
+            episodeServers: ["filemoon", "dood", "streamtape", "streamwish", "vidhide"],
+            supportsDub: true,
         };
     }
 
@@ -495,7 +495,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = ".entry-content.entry.clearfix";
+        const epSelector = ".entry-content a[href]";
         const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {

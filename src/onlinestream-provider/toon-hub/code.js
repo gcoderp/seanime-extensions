@@ -390,14 +390,14 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://www.dailymotion.com";
-        this.mirrorDomains = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
-        this.defaultHeaders = { "Referer": "https://www.dailymotion.com/" };
+        this.mainUrl = "https://api.tmdb.org";
+        this.mirrorDomains = ["https://api.tmdb.org", "https://api.tmdb.org/3", "https://api.tmdb.org/3", "https://api.tmdb.org/3/search"];
+        this.defaultHeaders = { "Referer": "https://api.tmdb.org/" };
     }
     getSettings() {
         return {
-            episodeServers: ["filemoon", "streamwish", "vidhide"],
-            supportsDub: false,
+            episodeServers: ["filemoon", "dood", "streamtape", "streamwish", "vidhide"],
+            supportsDub: true,
         };
     }
     async searchSite(query) {
@@ -458,7 +458,7 @@ class Provider {
         const { text: html } = await CsCompat.fetchWithMirrorFallback(targetUrl, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
         const episodes = [];
-        const epSelector = ".entry-content.entry.clearfix";
+        const epSelector = ".entry-content a[href]";
         const epNumSelector = ".epl-num, .ep-num";
         $(epSelector).each((idx, el) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";

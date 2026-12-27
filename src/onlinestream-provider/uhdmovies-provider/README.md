@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `uhdmovies-provider`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.56.0` (Upstream CS3 v56)
+- **Version:** `1.57.0` (Upstream CS3 v57)
 - **Language:** `en`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `50c52e1296676bc1187cbc7f63ddd6cdadec85eae3ae02157997cfc04235a8a6`
+- **CS3 SHA-256:** `bfea40b51a36f5001c07fd3a58250e7454a053e01e702c69d83d859b26783a3c`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

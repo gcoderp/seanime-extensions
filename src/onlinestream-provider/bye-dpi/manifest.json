@@ -10,5 +10,6 @@
   "lang": "en",
   "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/bye-dpi/README.md",
   "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
-  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bye-dpi/code.js"
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/bye-dpi/code.js",
+  "icon": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/ByeDPI.png"
 }

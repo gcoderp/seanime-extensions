@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamBoost.cs3",
-  "original_version": 5,
-  "sha256_checksum": "9b1d77fe6ce34fc7416731f86ee66f676b5c12640a284d34f9c619658d77d70f",
+  "original_version": 7,
+  "sha256_checksum": "d3efeb3d02a49170f9691347655b324edbfcebbd43b524b678af549786bf0b5b",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-26T12:04:34.553634+00:00",
+  "conversion_timestamp": "2026-12-27T12:18:07.642338+00:00",
   "passed": false
 }

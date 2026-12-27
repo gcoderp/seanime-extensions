@@ -11,5 +11,5 @@
   "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/anime-torrent-provider/stremio-addon/README.md",
   "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
   "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/anime-torrent-provider/stremio-addon/code.js",
-  "icon": "https://files.catbox.moe/ol63rm.png"
+  "icon": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/StremioAddon.png"
 }

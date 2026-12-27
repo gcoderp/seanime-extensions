@@ -2,14 +2,14 @@
   "extensionId": "hdhub4u",
   "originalPluginName": "HDhub4u",
   "originalInternalName": "HDhub4u",
-  "originalVersion": 68,
+  "originalVersion": 69,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "45bd15b09ca6b948cd6570b813b097f6ec853f809dcbab373cf97c723a4ecf1a",
+  "cs3Sha256": "565574e89980c10a6bc854c03c4cc5f66e97814980e9d2ada97464d8a8f5e5be",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-26T12:04:09.800101+00:00"
+  "convertedAt": "2026-12-27T12:17:42.137202+00:00"
 }

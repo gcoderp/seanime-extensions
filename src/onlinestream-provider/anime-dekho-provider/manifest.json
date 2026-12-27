@@ -3,7 +3,7 @@
   "name": "AnimeDekhoProvider",
   "description": "Includes AnimeDekho,OnePace(DUB,SUB) and HindiSubAnime",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/anime-dekho-provider/manifest.json",
-  "version": "1.78.0",
+  "version": "1.79.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",
@@ -11,5 +11,5 @@
   "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/anime-dekho-provider/README.md",
   "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
   "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/anime-dekho-provider/code.js",
-  "icon": "https://animedekho.tv/wp-content/uploads/2026/10/AnimeDekho-Logo.png"
+  "icon": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/AnimeDekhoProvider.png"
 }

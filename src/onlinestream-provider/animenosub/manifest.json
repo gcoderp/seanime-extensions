@@ -3,7 +3,7 @@
   "name": "Animenosub",
   "description": "Anime and Movies",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/animenosub/manifest.json",
-  "version": "1.16.0",
+  "version": "1.17.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",
@@ -11,5 +11,5 @@
   "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/animenosub/README.md",
   "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
   "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/animenosub/code.js",
-  "icon": "https://www.google.com/s2/favicons?domain=animenosub.to&sz=%size%"
+  "icon": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Animenosub.png"
 }
