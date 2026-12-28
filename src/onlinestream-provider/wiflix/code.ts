@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Wiflix
-// Original Class: ConvertedCloudstreamProvider
-// Strategy Used: STRATEGY_2_JADX_JAVA_AST
+// Original Class: WiflixPlugin
+// Strategy Used: STRATEGY_3_DEX_STRING_IR
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,13 +407,13 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://savefiles.com";
-    private mirrorDomains: string[] = ["https://savefiles.com", "https://savefiles.com"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://savefiles.com/"};
+    private mainUrl: string = "https://flemmix.mobi";
+    private mirrorDomains: string[] = ["https://flemmix.mobi", "https://flemmix.mobi", "https://flemmix.mobi"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://flemmix.mobi/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["vidhide", "voe", "dood", "streamwish", "filemoon", "streamtape"],
+            episodeServers: ["vidhide", "dood", "filemoon", "streamtape", "voe", "streamwish"],
             supportsDub: true,
         };
     }
@@ -428,8 +428,8 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = ".newcarusel .owl-carousel, .owl-carousel.caroustyle";
-        const titleSelector = "a.mov-t[href]";
+        const itemSelector = ".content.insideblock";
+        const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
         $(itemSelector).each((_: number, el: GojaDocElement) => {
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = ".newcarusel .owl-carousel, .owl-carousel.caroustyle";
-        const epNumSelector = ".item a[href]";
+        const epSelector = ".flemmix.bio";
+        const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
@@ -529,7 +529,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const serverSelector = ".newcarusel .owl-carousel, .owl-carousel.caroustyle";
+        const serverSelector = "iframe[src], div.server-item[data-embed], a[data-video], source[src]";
         const candidateEmbeds: string[] = [];
 
         $(serverSelector).each((_: number, el: GojaDocElement) => {

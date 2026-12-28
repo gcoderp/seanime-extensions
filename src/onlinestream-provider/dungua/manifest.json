@@ -1,0 +1,15 @@
+{
+  "id": "dungua",
+  "name": "dungua",
+  "description": "Automatically converted Cloudstream dungua extension",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/dungua/manifest.json",
+  "version": "1.3.0",
+  "author": "Abodabodd",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "ar",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/dungua/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/dungua/code.js",
+  "icon": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/dungua/icon.png"
+}

@@ -2,8 +2,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: CrexiFyProvider
-// Original Class: ConvertedCloudstreamProvider
-// Strategy Used: STRATEGY_2_JADX_JAVA_AST
+// Original Class: CrexiFyPlugin
+// Strategy Used: STRATEGY_3_DEX_STRING_IR
 // ============================================================================
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
 // Injected into converted TypeScript extensions to bridge Cloudstream Kotlin idioms cleanly inside Goja.
@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://newbdssm.site";
-        this.mirrorDomains = ["https://newbdssm.site", "https://newbdssm.site"];
-        this.defaultHeaders = { "Referer": "https://newbdssm.site/" };
+        this.mainUrl = "https://cncverse.pages.dev";
+        this.mirrorDomains = ["https://cncverse.pages.dev", "https://cncverse.pages.dev", "https://cncverse.pages.dev/api/stats", "https://hellonop.pages.dev"];
+        this.defaultHeaders = { "Referer": "https://cncverse.pages.dev/" };
     }
     getSettings() {
         return {

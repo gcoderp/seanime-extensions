@@ -1,0 +1,15 @@
+{
+  "id": "sub-master",
+  "name": "SubMaster",
+  "description": "SubMaster adds native OpenSubtitles v3, SubSource, and AI-translated subtitle tracks side by side across all extensions \u2014 auto-detects app language with zero API key needed.",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/sub-master/manifest.json",
+  "version": "1.6.0",
+  "author": "Phisher98",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "en",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/sub-master/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/sub-master/code.js",
+  "icon": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/SubMaster.png"
+}

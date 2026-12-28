@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: BdixBdipTV
-// Original Class: LiveChannelData
-// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
+// Original Class: BdixBdipTVPlugin
+// Strategy Used: STRATEGY_3_DEX_STRING_IR
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "http://tv.bdiptv.net";
-    private mirrorDomains: string[] = ["http://tv.bdiptv.net", "http://tv.bdiptv.net"];
-    private defaultHeaders: Record<string, string> = {"Referer": "http://tv.bdiptv.net/"};
+    private mainUrl: string = "http://iptvidn.com";
+    private mirrorDomains: string[] = ["http://iptvidn.com", "http://iptvidn.com"];
+    private defaultHeaders: Record<string, string> = {"Referer": "http://iptvidn.com/"};
 
     getSettings(): Settings {
         return {

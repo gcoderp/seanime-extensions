@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `cnc-verse`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.117.0` (Upstream CS3 v117)
+- **Version:** `1.118.0` (Upstream CS3 v118)
 - **Language:** `ta`
 - **Original Author(s):** NivinCNC
-- **Conversion Strategy:** `STRATEGY_2_JADX_JAVA_AST`
-- **CS3 SHA-256:** `7163e5cf6c0653b796af364045e86fcb075ec2d532dca502aeba1d9040aae7e6`
+- **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
+- **CS3 SHA-256:** `954863ccc22af37b8210fd29720170426d6d07099cbd814e8d2362b76cad8590`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:
