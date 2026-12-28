@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: KisskhProvider
-// Original Class: KisskhProviderPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: ConvertedCloudstreamProvider
+// Strategy Used: STRATEGY_2_JADX_JAVA_AST
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://api.tmdb.org";
-    private mirrorDomains: string[] = ["https://api.tmdb.org", "https://api.tmdb.org/3", "https://api.tmdb.org/3", "https://api.tmdb.org/3/search/multi?api_key=1865f43a0549ca50d341dd9ab8b29f49&query="];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://api.tmdb.org/"};
+    private mainUrl: string = "https://kisskh.is";
+    private mirrorDomains: string[] = ["https://kisskh.is", "https://kisskh.is"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://kisskh.is/"};
 
     getSettings(): Settings {
         return {
@@ -420,7 +420,7 @@ class Provider {
 
     private async searchSite(query: string): Promise<SearchResult[]> {
         const queryEncoded = encodeURIComponent((query || "").trim());
-        const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
+        const searchPath = "/api/DramaList/Search?q={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(
             searchPath,
             this.mirrorDomains,
@@ -428,8 +428,8 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = ".cloudflare.com";
-        const titleSelector = "h3 a, .film-name a, .title, a";
+        const itemSelector = "form";
+        const titleSelector = "meta[http-equiv=refresh]";
         const results: SearchResult[] = [];
 
         $(itemSelector).each((_: number, el: GojaDocElement) => {
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "a[href]";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epSelector = "form";
+        const epNumSelector = "input";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
@@ -529,7 +529,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const serverSelector = "iframe[src], div.server-item[data-embed], a[data-video], source[src]";
+        const serverSelector = "meta[http-equiv=refresh]";
         const candidateEmbeds: string[] = [];
 
         $(serverSelector).each((_: number, el: GojaDocElement) => {

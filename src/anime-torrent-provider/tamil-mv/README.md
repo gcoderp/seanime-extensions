@@ -5,11 +5,11 @@ Automatically converted Seanime `anime-torrent-provider` extension from Cloudstr
 ## Overview
 - **Extension ID:** `tamil-mv`
 - **Provider Type:** `anime-torrent-provider`
-- **Version:** `1.7.0` (Upstream CS3 v7)
+- **Version:** `1.9.0` (Upstream CS3 v9)
 - **Language:** `ta`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_2_JADX_JAVA_AST`
-- **CS3 SHA-256:** `8c4b9a53cc31d1f93f6e4d77ee3a84b2d59f3d4bc0a0b0c261a0279c217e4e0c`
+- **CS3 SHA-256:** `8978aeaa0e6bd4acef4d95aec4f43f59902ecdfe48ac18852400244f009f4fff`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

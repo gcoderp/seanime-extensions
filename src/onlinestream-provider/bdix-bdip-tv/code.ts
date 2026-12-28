@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: BdixBdipTV
-// Original Class: BdixBdipTVPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: LiveChannelData
+// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "http://iptvidn.com";
-    private mirrorDomains: string[] = ["http://iptvidn.com", "http://iptvidn.com"];
-    private defaultHeaders: Record<string, string> = {"Referer": "http://iptvidn.com/"};
+    private mainUrl: string = "http://tv.bdiptv.net";
+    private mirrorDomains: string[] = ["http://tv.bdiptv.net", "http://tv.bdiptv.net"];
+    private defaultHeaders: Record<string, string> = {"Referer": "http://tv.bdiptv.net/"};
 
     getSettings(): Settings {
         return {
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "div.item.";
+        const itemSelector = "a[onclick]";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,7 +495,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "div.item_content > a";
+        const epSelector = "div.item.";
         const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {

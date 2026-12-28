@@ -2,20 +2,18 @@
   "extensionId": "bdix-bdip-tv",
   "originalPluginName": "BdixBdipTV",
   "originalInternalName": "BdixBdipTV",
-  "originalVersion": 10,
+  "originalVersion": 14,
   "originalDownloadUrl": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BdixBdipTV.cs3",
   "originalRepositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
   "originalAuthors": [
     "Redowan"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "8f7264480478dd08fcd9ed584b2484c8588f7fdc0927abbd92d57fdfa9164d76",
+  "cs3Sha256": "128a077be617d2946176d2e290b5f7efdbebf327ed5b2c30d6020a1a286b5130",
   "converterVersion": "2.6.0",
-  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
-  "validationStatus": "NEEDS_REVIEW",
+  "conversionStrategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
+  "validationStatus": "SUCCESS",
   "liveTestStatus": "NOT_RUN",
-  "reviewReasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
-  ],
-  "convertedAt": "2026-12-27T12:20:58.653190+00:00"
+  "reviewReasons": [],
+  "convertedAt": "2026-12-28T10:59:51.138982+00:00"
 }

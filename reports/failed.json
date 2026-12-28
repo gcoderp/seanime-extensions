@@ -11,7 +11,7 @@
     "detected_provider_type": "onlinestream-provider",
     "strategy": "STRATEGY_1_GITHUB_SOURCE_RECOVERY",
     "source_recovery_status": "RECOVERED",
-    "decompilation_status": "BINARY_DEX_IR_OK",
+    "decompilation_status": "JADX_OK",
     "kotlin_reconstruction_status": "SUCCESS",
     "translation_status": "SUCCESS",
     "typescript_compilation_status": "SUCCESS",
@@ -32,7 +32,7 @@
     "error_messages": [
       "Forbidden non-Goja API pattern detected: \\bXMLHttpRequest\\b"
     ],
-    "conversion_timestamp": "2026-12-27T12:19:26.557525+00:00",
+    "conversion_timestamp": "2026-12-28T10:53:45.200463+00:00",
     "passed": false
   },
   {
@@ -42,7 +42,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-27T12:21:33.950547+00:00"
+    "conversion_timestamp": "2026-12-28T11:02:11.468929+00:00"
   },
   {
     "plugin_name": "FanStreamGF",
@@ -51,7 +51,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-27T12:21:41.344799+00:00"
+    "conversion_timestamp": "2026-12-28T11:03:03.639562+00:00"
   },
   {
     "plugin_name": "GogoFlixGF",
@@ -60,7 +60,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-27T12:21:41.453084+00:00"
+    "conversion_timestamp": "2026-12-28T11:03:03.686655+00:00"
   },
   {
     "plugin_name": "FrembedGF",
@@ -69,7 +69,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-27T12:21:41.554617+00:00"
+    "conversion_timestamp": "2026-12-28T11:03:03.782439+00:00"
   },
   {
     "plugin_name": "FilmoFlixGF",
@@ -78,7 +78,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-27T12:21:41.684192+00:00"
+    "conversion_timestamp": "2026-12-28T11:03:03.829153+00:00"
   },
   {
     "plugin_name": "MovixGF",
@@ -87,7 +87,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-27T12:21:41.815201+00:00"
+    "conversion_timestamp": "2026-12-28T11:03:03.876066+00:00"
   },
   {
     "plugin_name": "AfterDarkGF",
@@ -96,7 +96,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-27T12:21:41.912468+00:00"
+    "conversion_timestamp": "2026-12-28T11:03:03.918787+00:00"
   },
   {
     "plugin_name": "SadisflixGF",
@@ -105,7 +105,7 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-27T12:21:42.633916+00:00"
+    "conversion_timestamp": "2026-12-28T11:03:08.436882+00:00"
   },
   {
     "plugin_name": "WookafrGF",
@@ -114,6 +114,6 @@
     "error_messages": [
       "HTTP Error 404: Not Found"
     ],
-    "conversion_timestamp": "2026-12-27T12:21:42.760915+00:00"
+    "conversion_timestamp": "2026-12-28T11:03:08.481895+00:00"
   }
 ]

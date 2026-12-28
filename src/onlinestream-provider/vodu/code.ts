@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Vodu
-// Original Class: VoduPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: VoduProvider
+// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -409,7 +409,7 @@ class ExtractorDispatcher {
 class Provider {
     private mainUrl: string = "https://movie.vodu.me";
     private mirrorDomains: string[] = ["https://movie.vodu.me", "https://movie.vodu.me", "https://movie.vodu.me"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://movie.vodu.me/"};
+    private defaultHeaders: Record<string, string> = {"Referer": "https://movie.vodu.me/", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"};
 
     getSettings(): Settings {
         return {
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "a[href*='/play/']";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epSelector = "div.aspect-\\\\[2\\\\/3\\\\] img, div.w-32 img";
+        const epNumSelector = "div.relative.h-\\\\[45vh\\\\] img, div.tv-hero img";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";

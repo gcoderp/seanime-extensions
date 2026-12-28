@@ -2,8 +2,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: KinostrainProvider
-// Original Class: KinostrainProviderPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: KinostrainProvider
+// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
 // ============================================================================
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
 // Injected into converted TypeScript extensions to bridge Cloudstream Kotlin idioms cleanly inside Goja.
@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://api.datavex.ws";
-        this.mirrorDomains = ["https://api.datavex.ws", "https://api.datavex.ws"];
-        this.defaultHeaders = { "Referer": "https://api.datavex.ws/" };
+        this.mainUrl = "https://kinostrain.com";
+        this.mirrorDomains = ["https://kinostrain.com", "https://api.kinostrain.com/api/search?q=", "https://kinostrain.com"];
+        this.defaultHeaders = { "Referer": "https://kinostrain.com/" };
     }
     getSettings() {
         return {

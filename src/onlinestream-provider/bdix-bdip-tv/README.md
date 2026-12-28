@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `bdix-bdip-tv`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.10.0` (Upstream CS3 v10)
+- **Version:** `1.14.0` (Upstream CS3 v14)
 - **Language:** `bn`
 - **Original Author(s):** Redowan
-- **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `8f7264480478dd08fcd9ed584b2484c8588f7fdc0927abbd92d57fdfa9164d76`
+- **Conversion Strategy:** `STRATEGY_1_GITHUB_SOURCE_RECOVERY`
+- **CS3 SHA-256:** `128a077be617d2946176d2e290b5f7efdbebf327ed5b2c30d6020a1a286b5130`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

@@ -2,20 +2,18 @@
   "extensionId": "otakudesu",
   "originalPluginName": "Otakudesu",
   "originalInternalName": "Otakudesu",
-  "originalVersion": 21,
+  "originalVersion": 22,
   "originalDownloadUrl": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Otakudesu.cs3",
   "originalRepositoryUrl": "https://github.com/TeKuma25/IndoStream",
   "originalAuthors": [
     "TeKuma25"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "3b3bd6feb99500a3000937f526ea7bee108129213eb934a30e0266c7bdbb38b1",
+  "cs3Sha256": "4e67fcefaeffd04fb7a2c14c2dc5468f971551b618d007233f4d1283f8be3137",
   "converterVersion": "2.6.0",
-  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
-  "validationStatus": "NEEDS_REVIEW",
+  "conversionStrategy": "STRATEGY_2_JADX_JAVA_AST",
+  "validationStatus": "SUCCESS",
   "liveTestStatus": "NOT_RUN",
-  "reviewReasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
-  ],
-  "convertedAt": "2026-12-27T12:19:08.089071+00:00"
+  "reviewReasons": [],
+  "convertedAt": "2026-12-28T10:52:26.817935+00:00"
 }

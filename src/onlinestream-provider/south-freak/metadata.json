@@ -1,0 +1,19 @@
+{
+  "extensionId": "south-freak",
+  "originalPluginName": "SouthFreak",
+  "originalInternalName": "SouthFreak",
+  "originalVersion": 1,
+  "originalDownloadUrl": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/SouthFreak.cs3",
+  "originalRepositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+  "originalAuthors": [
+    "Redowan"
+  ],
+  "license": "UNKNOWN",
+  "cs3Sha256": "2732e450d1b9d3a16e54d3fbf6b82e6415c458cf7ba01c0d3a6db36a795b52d1",
+  "converterVersion": "2.6.0",
+  "conversionStrategy": "STRATEGY_2_JADX_JAVA_AST",
+  "validationStatus": "SUCCESS",
+  "liveTestStatus": "NOT_RUN",
+  "reviewReasons": [],
+  "convertedAt": "2026-12-28T11:00:08.718098+00:00"
+}

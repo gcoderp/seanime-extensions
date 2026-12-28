@@ -2,8 +2,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: AK47SportsProvider
-// Original Class: AK47SportsPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: ConvertedCloudstreamProvider
+// Strategy Used: STRATEGY_2_JADX_JAVA_AST
 // ============================================================================
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
 // Injected into converted TypeScript extensions to bridge Cloudstream Kotlin idioms cleanly inside Goja.
@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://cncverse.pages.dev";
-        this.mirrorDomains = ["https://cncverse.pages.dev", "https://cncverse.pages.dev", "https://cncverse.pages.dev/api/stats"];
-        this.defaultHeaders = { "Referer": "https://cncverse.pages.dev/" };
+        this.mainUrl = "https://hellobansnsnbu1.xyz";
+        this.mirrorDomains = ["https://hellobansnsnbu1.xyz", "https://hellobansnsnbu1.xyz"];
+        this.defaultHeaders = { "Referer": "https://hellobansnsnbu1.xyz/" };
     }
     getSettings() {
         return {
