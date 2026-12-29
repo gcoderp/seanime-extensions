@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `oscar-tv`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.3.0` (Upstream CS3 v3)
+- **Version:** `1.4.0` (Upstream CS3 v4)
 - **Language:** `ar`
 - **Original Author(s):** mo7AmMeD64
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `96d38a8600841574b27ea9d2330a43db3ecc64f54b28743a7346d2892c264d93`
+- **CS3 SHA-256:** `2a602132ea5446913d0fdf0423c54ac11a3915bf62d389b1452a87f0d411dc95`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

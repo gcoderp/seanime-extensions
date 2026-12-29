@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://www.dailymotion.com";
-    private mirrorDomains: string[] = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://www.dailymotion.com/"};
+    private mainUrl: string = "https://api.gestdown.info";
+    private mirrorDomains: string[] = ["https://api.gestdown.info", "https://api.gestdown.info", "https://api.gestdown.info/shows/external/tvdb", "https://api.gestdown.info/shows/search"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://api.gestdown.info/"};
 
     getSettings(): Settings {
         return {
@@ -495,7 +495,7 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "a[href]";
+        const epSelector = "a#btn-download-subtitle, a.download-subtitle, a[data-link]";
         const epNumSelector = ".epl-num, .ep-num";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
