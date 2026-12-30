@@ -3,7 +3,7 @@
   "name": "SubMaster",
   "description": "All-in-one subtitle loader for CloudStream extensions. Auto-loads styled ASS/SSA anime subtitles (TsukiHime, AnimeTosho, Full Dialogue & Signs/Songs modes) and movie/TV subtitles (OpenSubtitles v3, Gestdown, YTS-Subs, Subf2m, built-in slots, optional Wyzie/SubDL keys). Stream instantly with per-type (Anime/Movies/TV), per-source, multi-language, format (SRT/VTT/ASS/SSA), and SDH controls \u2014 no API key required.",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/sub-master/manifest.json",
-  "version": "1.18.0",
+  "version": "1.19.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

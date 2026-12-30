@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://vidoba.cc";
-        this.mirrorDomains = ["https://vidoba.cc", "https://vidoba.cc"];
-        this.defaultHeaders = { "Referer": "https://vidoba.cc/" };
+        this.mainUrl = "https://esheaq.my";
+        this.mirrorDomains = ["https://esheaq.my", "https://esheaq.my"];
+        this.defaultHeaders = { "Referer": "https://esheaq.my/" };
     }
     getSettings() {
         return {

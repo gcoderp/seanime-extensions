@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://embed.st";
-    private mirrorDomains: string[] = ["https://embed.st", "https://embed.st", "https://embed.st/embed"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://embed.st/"};
+    private mainUrl: string = "https://matchli.st";
+    private mirrorDomains: string[] = ["https://matchli.st", "https://matchli.st", "https://matchli.st"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://matchli.st/"};
 
     getSettings(): Settings {
         return {
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "div.film_list-wrap div.flw-item, article.bs, ul.items li, .result-item";
+        const itemSelector = "a[href$=/";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 

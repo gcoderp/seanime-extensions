@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `toon-hub`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.14.0` (Upstream CS3 v14)
+- **Version:** `1.15.0` (Upstream CS3 v15)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `7cafcfca191c7abba7fb1b2035d9e3f07121ae9d09d0d6aff6ce4b51f45da458`
+- **CS3 SHA-256:** `559aba6d96033211ef0d0deac6a31dbc1fe5fb0d291607727e5a8acf1b9608d9`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

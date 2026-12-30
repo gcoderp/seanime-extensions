@@ -2,14 +2,14 @@
   "extensionId": "ani-vortex",
   "originalPluginName": "AniVortex",
   "originalInternalName": "AniVortex",
-  "originalVersion": 22,
+  "originalVersion": 23,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniVortex.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "70d185357da37694833e8265846c39e14526278507fbb388ce13852ba95a6269",
+  "cs3Sha256": "7e4678a48f7219c2a73722700ad1e630f2f7580aea97e1304de785c43cb2a4ed",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-29T14:09:38.372802+00:00"
+  "convertedAt": "2026-12-30T13:19:40.665011+00:00"
 }

@@ -4,8 +4,8 @@
   "original_author": "kraptor",
   "original_repository": "https://github.com/Kraptor123/Cs-Karma",
   "original_download_url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Esheaq.cs3",
-  "original_version": 27,
-  "sha256_checksum": "0ddf05a22da91a821ca43d9723a2ef081237ec4f2aac274952d66ea69c5c9bed",
+  "original_version": 28,
+  "sha256_checksum": "387001daf7577d52a76ee648d70a6a4b6798cedd8f63bd5ddda3631c3dbc0890",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-29T14:13:47.224629+00:00",
+  "conversion_timestamp": "2026-12-30T13:23:26.319117+00:00",
   "passed": false
 }

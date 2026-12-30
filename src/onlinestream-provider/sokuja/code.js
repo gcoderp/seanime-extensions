@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://x6.sokuja.uk";
-        this.mirrorDomains = ["https://x6.sokuja.uk", "https://x6.sokuja.uk"];
-        this.defaultHeaders = { "Referer": "https://x6.sokuja.uk/" };
+        this.mainUrl = "https://x7.sokuja.uk";
+        this.mirrorDomains = ["https://x7.sokuja.uk", "https://x7.sokuja.uk"];
+        this.defaultHeaders = { "Referer": "https://x7.sokuja.uk/" };
     }
     getSettings() {
         return {

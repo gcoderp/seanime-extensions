@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
-  "original_version": 80,
-  "sha256_checksum": "62ab28388fa5c695899329f10444846920d8f0661ebfdf14f01a03092d6dab4d",
+  "original_version": 81,
+  "sha256_checksum": "5a6b8ea36770b6171ad4ae0fb2ac0059e1d31561aa06887a9c320d547daa867b",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-29T14:09:28.875032+00:00",
+  "conversion_timestamp": "2026-12-30T13:19:30.780298+00:00",
   "passed": false
 }

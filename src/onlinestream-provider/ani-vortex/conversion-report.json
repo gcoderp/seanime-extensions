@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniVortex.cs3",
-  "original_version": 22,
-  "sha256_checksum": "70d185357da37694833e8265846c39e14526278507fbb388ce13852ba95a6269",
+  "original_version": 23,
+  "sha256_checksum": "7e4678a48f7219c2a73722700ad1e630f2f7580aea97e1304de785c43cb2a4ed",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-29T14:09:37.518428+00:00",
+  "conversion_timestamp": "2026-12-30T13:19:39.683063+00:00",
   "passed": false
 }

@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://embed.st";
-        this.mirrorDomains = ["https://embed.st", "https://embed.st", "https://embed.st/embed"];
-        this.defaultHeaders = { "Referer": "https://embed.st/" };
+        this.mainUrl = "https://matchli.st";
+        this.mirrorDomains = ["https://matchli.st", "https://matchli.st", "https://matchli.st"];
+        this.defaultHeaders = { "Referer": "https://matchli.st/" };
     }
     getSettings() {
         return {
@@ -405,7 +405,7 @@ class Provider {
         const searchPath = "/search?keyword={query}".replace("{query}", queryEncoded);
         const { text: html } = await CsCompat.fetchWithMirrorFallback(searchPath, this.mirrorDomains, { headers: this.defaultHeaders });
         const $ = LoadDoc(html);
-        const itemSelector = "div.film_list-wrap div.flw-item, article.bs, ul.items li, .result-item";
+        const itemSelector = "a[href$=/";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results = [];
         $(itemSelector).each((_, el) => {

@@ -4,8 +4,8 @@
   "original_author": "kraptor",
   "original_repository": "https://github.com/Kraptor123/Cs-Karma",
   "original_download_url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Streamed.cs3",
-  "original_version": 31,
-  "sha256_checksum": "95e760b2bc6fb879495782aeb31b50bcbd1497a0ec433c143e7465fad9d32973",
+  "original_version": 33,
+  "sha256_checksum": "da044b57fac35eb72ab7a1aa6133ee6640a39a43d1949b432f86ba498d2ab03b",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -22,8 +22,7 @@
   "extractor_test_status": "MOCK_PASS",
   "overall_status": "NEEDS_REVIEW",
   "review_reasons": [
-    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses.",
-    "All CSS selectors are generic fallbacks; no provider-specific selectors were recovered."
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
   "license_notice": true,
   "known_unsupported_methods": [],
@@ -34,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2026-12-29T14:14:00.978119+00:00",
+  "conversion_timestamp": "2026-12-30T13:23:41.096746+00:00",
   "passed": false
 }
