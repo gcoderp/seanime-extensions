@@ -2,14 +2,14 @@
   "extensionId": "sub-master",
   "originalPluginName": "SubMaster",
   "originalInternalName": "SubMaster",
-  "originalVersion": 19,
+  "originalVersion": 22,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SubMaster.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "dcc35488432a54f079e72329c8c7011e4fce6aa58577f01e09a1de99d3f36604",
+  "cs3Sha256": "19227b4835480e28e0abe7de164cbb5ae76c51691b2d74ec961a9aca656366d5",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-30T13:20:40.768296+00:00"
+  "convertedAt": "2026-12-31T13:38:13.404026+00:00"
 }

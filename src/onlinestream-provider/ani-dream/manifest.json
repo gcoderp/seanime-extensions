@@ -1,0 +1,15 @@
+{
+  "id": "ani-dream",
+  "name": "AniDream",
+  "description": "AniDream - Watch Anime Online (Sub/Dub/Dual Audio)",
+  "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/ani-dream/manifest.json",
+  "version": "1.1.0",
+  "author": "Phisher98",
+  "type": "onlinestream-provider",
+  "language": "typescript",
+  "lang": "en",
+  "readme": "https://github.com/gcoderp/seanime-extensions/blob/main/src/onlinestream-provider/ani-dream/README.md",
+  "notes": "Automatically converted via strategy STRATEGY_3_DEX_STRING_IR; validation status NEEDS_REVIEW.",
+  "payloadURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/ani-dream/code.js",
+  "icon": "https://anidream.to/logo/icon-192x192.png"
+}

@@ -2,14 +2,14 @@
   "extensionId": "kino-king",
   "originalPluginName": "KinoKing",
   "originalInternalName": "KinoKing",
-  "originalVersion": 1,
+  "originalVersion": 2,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/KinoKing.cs3",
   "originalRepositoryUrl": "https://github.com/Bnyro/GermanProviders",
   "originalAuthors": [
     "Bnyro"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "37f4045132f72901abfe75008a0c99f66c0006722e6e075c23a7cdba33639b2f",
+  "cs3Sha256": "9496323396a98b00c4035cb615eff0f938abad374f96215eaa245cecd29267f2",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-30T13:24:54.775214+00:00"
+  "convertedAt": "2026-12-31T13:40:41.014074+00:00"
 }

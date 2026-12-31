@@ -3,8 +3,8 @@
 // ============================================================================
 // AUTO-GENERATED SEANIME EXTENSION FROM CLOUDSTREAM (.cs3)
 // Plugin ID: Dubbindo
-// Original Class: DubbindoPlugin
-// Strategy Used: STRATEGY_3_DEX_STRING_IR
+// Original Class: Dubbindo
+// Strategy Used: STRATEGY_1_GITHUB_SOURCE_RECOVERY
 // ============================================================================
 
 // Cloudstream-to-Seanime Goja Runtime Compatibility Layer
@@ -409,7 +409,7 @@ class ExtractorDispatcher {
 class Provider {
     private mainUrl: string = "https://www.dubbindo.site";
     private mirrorDomains: string[] = ["https://www.dubbindo.site", "https://www.dubbindo.site"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://www.dubbindo.site/"};
+    private defaultHeaders: Record<string, string> = {"Referer": "$mainUrl/"};
 
     getSettings(): Settings {
         return {
@@ -428,7 +428,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const itemSelector = "a h4";
+        const itemSelector = "div.col-md-12";
         const titleSelector = "h3 a, .film-name a, .title, a";
         const results: SearchResult[] = [];
 
@@ -495,8 +495,8 @@ class Provider {
 
         const $ = LoadDoc(html);
         const episodes: EpisodeDetails[] = [];
-        const epSelector = "a img";
-        const epNumSelector = ".epl-num, .ep-num";
+        const epSelector = "div.watch-video-description p";
+        const epNumSelector = "div.video-published a";
 
         $(epSelector).each((idx: number, el: GojaDocElement) => {
             const rawHref = el.attr("href") || el.find("a").first().attr("href") || "";
@@ -529,7 +529,7 @@ class Provider {
         );
 
         const $ = LoadDoc(html);
-        const serverSelector = "iframe[src], div.server-item[data-embed], a[data-video], source[src]";
+        const serverSelector = "script";
         const candidateEmbeds: string[] = [];
 
         $(serverSelector).each((_: number, el: GojaDocElement) => {

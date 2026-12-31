@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `kino-king`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.1.0` (Upstream CS3 v1)
+- **Version:** `1.2.0` (Upstream CS3 v2)
 - **Language:** `de`
 - **Original Author(s):** Bnyro
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `37f4045132f72901abfe75008a0c99f66c0006722e6e075c23a7cdba33639b2f`
+- **CS3 SHA-256:** `9496323396a98b00c4035cb615eff0f938abad374f96215eaa245cecd29267f2`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

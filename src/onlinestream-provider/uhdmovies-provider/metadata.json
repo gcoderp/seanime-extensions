@@ -2,14 +2,14 @@
   "extensionId": "uhdmovies-provider",
   "originalPluginName": "UHDmoviesProvider",
   "originalInternalName": "UHDmoviesProvider",
-  "originalVersion": 57,
+  "originalVersion": 58,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "bfea40b51a36f5001c07fd3a58250e7454a053e01e702c69d83d859b26783a3c",
+  "cs3Sha256": "774d3614cdaaecc280328b56b3bfb2dd08a63d65b910d039c95c027ac7439a54",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-30T13:20:47.550988+00:00"
+  "convertedAt": "2026-12-31T13:38:17.880870+00:00"
 }

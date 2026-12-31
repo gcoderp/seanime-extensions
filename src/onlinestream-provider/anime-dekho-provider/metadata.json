@@ -2,14 +2,14 @@
   "extensionId": "anime-dekho-provider",
   "originalPluginName": "AnimeDekhoProvider",
   "originalInternalName": "AnimeDekhoProvider",
-  "originalVersion": 81,
+  "originalVersion": 82,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "5a6b8ea36770b6171ad4ae0fb2ac0059e1d31561aa06887a9c320d547daa867b",
+  "cs3Sha256": "0699ec32d3f94d3d27a06503577d12f33081e78a1386eb77aebfb2bd68ab3310",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2026-12-30T13:19:31.757337+00:00"
+  "convertedAt": "2026-12-31T13:37:32.849853+00:00"
 }
