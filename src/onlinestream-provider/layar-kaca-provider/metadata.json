@@ -2,14 +2,14 @@
   "extensionId": "layar-kaca-provider",
   "originalPluginName": "LayarKacaProvider",
   "originalInternalName": "LayarKacaProvider",
-  "originalVersion": 11,
+  "originalVersion": 12,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/LayarKacaProvider.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Hexated,Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "0f5e26c416da72f93fc73b2425333ee5d638b96fcc981190e17a97bc586bb508",
+  "cs3Sha256": "fce220b671ecce64e1843090e2dde9b3e948569cc311cf903269cf70bfe3088a",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2027-01-01T14:06:46.122326+00:00"
+  "convertedAt": "2027-01-02T12:45:50.770137+00:00"
 }

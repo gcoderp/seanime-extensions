@@ -4,8 +4,8 @@
   "original_author": "Abodabodd",
   "original_repository": "https://github.com/Abodabodd/re-3arabi",
   "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Vodu.cs3",
-  "original_version": 1,
-  "sha256_checksum": "fd2875dd35ab465d3c48e05b950d7b85a0051b869a67755242ac058634d12b3b",
+  "original_version": 2,
+  "sha256_checksum": "741fcc70beced2287fb2e82ec4e7f5a35817773367621e61a566760759f7184a",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:07:44.432432+00:00",
+  "conversion_timestamp": "2027-01-02T12:46:56.041403+00:00",
   "passed": false
 }

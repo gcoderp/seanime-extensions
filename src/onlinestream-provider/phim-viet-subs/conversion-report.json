@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/PhimVietSubs.cs3",
   "original_version": 2,
-  "sha256_checksum": "77878f3aacd6e5804b5ac6ae192736b253378163fbed5807916b465c1eb8a807",
+  "sha256_checksum": "b10b4d2c5c5766113f93956a745f02f96fdf700b28ba1ca04ea4947428782e71",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:56.820073+00:00",
+  "conversion_timestamp": "2027-01-02T12:46:03.592586+00:00",
   "passed": false
 }

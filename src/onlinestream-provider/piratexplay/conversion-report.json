@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Piratexplay.cs3",
-  "original_version": 7,
-  "sha256_checksum": "a7e31b4b041f7d44ee5366d84460d4cf3b5fda363e10cfd25b22e8c1477121f3",
+  "original_version": 8,
+  "sha256_checksum": "c5969d553cac4b574d288d8623b820b2901f352dd4fa99730a51a3738e1a72b1",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:58.078398+00:00",
+  "conversion_timestamp": "2027-01-02T12:46:04.954849+00:00",
   "passed": false
 }

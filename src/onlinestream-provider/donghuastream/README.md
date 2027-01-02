@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `donghuastream`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.25.0` (Upstream CS3 v25)
+- **Version:** `1.26.0` (Upstream CS3 v26)
 - **Language:** `zh`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `7f3cd047ae11831556c4e8569d2f3bfc5b6eacca219a004446f133048c5543c6`
+- **CS3 SHA-256:** `3c56fe403884f4d279a2c51d4acdb84d8b70432dc0d202ac06e7a63a27ecae76`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

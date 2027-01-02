@@ -1,0 +1,21 @@
+{
+  "extensionId": "toon-world-for-all",
+  "originalPluginName": "ToonWorldForAll",
+  "originalInternalName": "ToonWorldForAll",
+  "originalVersion": 3,
+  "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonWorldForAll.cs3",
+  "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+  "originalAuthors": [
+    "Phisher98"
+  ],
+  "license": "UNKNOWN",
+  "cs3Sha256": "be743cea60488eeaf3b710525449e410fcf32ec3a1f4ca6ae586c994f65ec6b0",
+  "converterVersion": "2.6.0",
+  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
+  "validationStatus": "NEEDS_REVIEW",
+  "liveTestStatus": "NOT_RUN",
+  "reviewReasons": [
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+  ],
+  "convertedAt": "2027-01-02T12:46:19.776836+00:00"
+}

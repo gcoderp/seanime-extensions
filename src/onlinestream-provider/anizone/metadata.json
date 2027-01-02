@@ -9,7 +9,7 @@
     "ycngmn"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "4cada3af609d9624d4d156b7356f76512ee8d2a75737d852517e44f8da38620b",
+  "cs3Sha256": "afcefabcc27ad36be73117a4074ea3dfa641d85501840faeb2b85f1d6c950853",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2027-01-01T14:06:24.927614+00:00"
+  "convertedAt": "2027-01-02T12:45:26.177919+00:00"
 }

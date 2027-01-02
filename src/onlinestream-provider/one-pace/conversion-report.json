@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OnePace.cs3",
-  "original_version": 26,
-  "sha256_checksum": "cb58bfed8c1ed561673bf81f85a7f414c297ef2e28e261af2262d6654acd793d",
+  "original_version": 27,
+  "sha256_checksum": "1ea755a975d8e21e7cae67b2042d7bca75550fc166d7c9220c177c3fcedcf027",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:54.911764+00:00",
+  "conversion_timestamp": "2027-01-02T12:46:00.749102+00:00",
   "passed": false
 }

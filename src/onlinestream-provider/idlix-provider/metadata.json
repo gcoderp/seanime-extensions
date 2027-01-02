@@ -2,14 +2,14 @@
   "extensionId": "idlix-provider",
   "originalPluginName": "IdlixProvider",
   "originalInternalName": "IdlixProvider",
-  "originalVersion": 31,
+  "originalVersion": 32,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IdlixProvider.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "b93a75d2a416a0aa6a957463f6288a22ec5518f29fe39fbff4e2cbd64fd2a6b2",
+  "cs3Sha256": "e68d159b5cf0349581394ebc87ded62896d3983b54b8020379587b2711807e1c",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2027-01-01T14:06:40.337210+00:00"
+  "convertedAt": "2027-01-02T12:45:43.625095+00:00"
 }

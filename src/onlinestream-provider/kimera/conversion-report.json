@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kimera.cs3",
-  "original_version": 6,
-  "sha256_checksum": "9b63d8e8f157ba1ded194d3c4280991d8ae68570963cb891b8e58e1a3d86d5fb",
+  "original_version": 7,
+  "sha256_checksum": "1479fe85bb65b7bd765d16e87b278651e5e9878745ef52b7d565701eb5a2f8ab",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:43.562817+00:00",
+  "conversion_timestamp": "2027-01-02T12:45:47.602354+00:00",
   "passed": false
 }

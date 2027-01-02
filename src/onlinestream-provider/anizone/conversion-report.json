@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anizone.cs3",
   "original_version": 18,
-  "sha256_checksum": "4cada3af609d9624d4d156b7356f76512ee8d2a75737d852517e44f8da38620b",
+  "sha256_checksum": "afcefabcc27ad36be73117a4074ea3dfa641d85501840faeb2b85f1d6c950853",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:24.317512+00:00",
+  "conversion_timestamp": "2027-01-02T12:45:25.472322+00:00",
   "passed": false
 }

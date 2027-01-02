@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DoraBash.cs3",
-  "original_version": 25,
-  "sha256_checksum": "a167068a550a64f2871d926eba393d417b2adb6a9f7c2d123c779131ee9e33da",
+  "original_version": 26,
+  "sha256_checksum": "beff4330fabd8cc8810c4a52cec522040c29f48bb495c01aecf40c27491c424f",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:31.721775+00:00",
+  "conversion_timestamp": "2027-01-02T12:45:33.816627+00:00",
   "passed": false
 }

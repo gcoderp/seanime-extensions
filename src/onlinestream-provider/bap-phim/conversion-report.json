@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BapPhim.cs3",
-  "original_version": 4,
-  "sha256_checksum": "79095449cd9674f29755733bac15d0eed290084b51dfb76c5147a4ab92b8ff46",
+  "original_version": 5,
+  "sha256_checksum": "50d8207ef19164ea0ac4bda28bd706602b1aaa84e28db3854fcf1339bff9b096",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:25.547500+00:00",
+  "conversion_timestamp": "2027-01-02T12:45:26.869160+00:00",
   "passed": false
 }

@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `chikianimation`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.7.0` (Upstream CS3 v7)
+- **Version:** `1.8.0` (Upstream CS3 v8)
 - **Language:** `zh`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `f1f7ad4bfb0ce8df102298d38acf8cd595cd9ec07f1a3a70b0897ae3cdc5791e`
+- **CS3 SHA-256:** `374f7a7c6eab2a561493f9c5d8881edce625f049d70d3a6550894aec51bee81e`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

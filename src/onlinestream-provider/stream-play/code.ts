@@ -408,12 +408,12 @@ class ExtractorDispatcher {
 
 class Provider {
     private mainUrl: string = "https://enc-dec.app";
-    private mirrorDomains: string[] = ["https://enc-dec.app", "https://enc-dec.app", "https://enc-dec.app/api", "https://enc-dec.app/api/dec-abyss"];
+    private mirrorDomains: string[] = ["https://enc-dec.app", "https://enc-dec.app", "https://enc-dec.app/api", "https://enc-dec.app/api/dec-cinejoy"];
     private defaultHeaders: Record<string, string> = {"Referer": "https://enc-dec.app/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["kwik", "voe", "filemoon", "dood", "mp4upload", "okru", "streamtape", "streamwish", "vidhide", "vidstream"],
+            episodeServers: ["okru", "kwik", "voe", "filemoon", "dood", "mp4upload", "streamtape", "streamwish", "vidhide", "vidstream"],
             supportsDub: true,
         };
     }
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "kwik";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "okru";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `dora-bash`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.25.0` (Upstream CS3 v25)
+- **Version:** `1.26.0` (Upstream CS3 v26)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `a167068a550a64f2871d926eba393d417b2adb6a9f7c2d123c779131ee9e33da`
+- **CS3 SHA-256:** `beff4330fabd8cc8810c4a52cec522040c29f48bb495c01aecf40c27491c424f`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

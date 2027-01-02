@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `bap-phim`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.4.0` (Upstream CS3 v4)
+- **Version:** `1.5.0` (Upstream CS3 v5)
 - **Language:** `vi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `79095449cd9674f29755733bac15d0eed290084b51dfb76c5147a4ab92b8ff46`
+- **CS3 SHA-256:** `50d8207ef19164ea0ac4bda28bd706602b1aaa84e28db3854fcf1339bff9b096`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

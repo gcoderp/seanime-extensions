@@ -407,9 +407,9 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://www.dailymotion.com";
-    private mirrorDomains: string[] = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://www.dailymotion.com/"};
+    private mainUrl: string = "https://rumble.com";
+    private mirrorDomains: string[] = ["https://rumble.com", "https://rumble.com", "https://rumble.com", "https://rumble.com/embedJS/u3/?request=video&ver=2&v="];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://rumble.com/"};
 
     getSettings(): Settings {
         return {

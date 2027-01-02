@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://www.dailymotion.com";
-        this.mirrorDomains = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
-        this.defaultHeaders = { "Referer": "https://www.dailymotion.com/" };
+        this.mainUrl = "https://rumble.com";
+        this.mirrorDomains = ["https://rumble.com", "https://rumble.com", "https://rumble.com", "https://rumble.com/embedJS/u3/?request=video&ver=2&v="];
+        this.defaultHeaders = { "Referer": "https://rumble.com/" };
     }
     getSettings() {
         return {

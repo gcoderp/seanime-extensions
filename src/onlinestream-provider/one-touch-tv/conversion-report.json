@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OneTouchTV.cs3",
   "original_version": 11,
-  "sha256_checksum": "83b7070f2730c9eadd6e74a312e73e1b4558de7d845515f6b9ef0b462290a814",
+  "sha256_checksum": "d8c3042630212ceeeb78e191dc3586809c9bbe8d79f4efbd40af6e250e6c78c6",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:55.525874+00:00",
+  "conversion_timestamp": "2027-01-02T12:46:01.528017+00:00",
   "passed": false
 }

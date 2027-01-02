@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
-  "original_version": 9,
-  "sha256_checksum": "8978aeaa0e6bd4acef4d95aec4f43f59902ecdfe48ac18852400244f009f4fff",
+  "original_version": 11,
+  "sha256_checksum": "84a3965c51396141795b7e5443d6f91f7ec172a1a9f38c0cb2fd2d07f5439361",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -33,6 +33,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:07:07.309106+00:00",
+  "conversion_timestamp": "2027-01-02T12:46:15.475948+00:00",
   "passed": false
 }

@@ -4,8 +4,8 @@
   "original_author": "Abodabodd",
   "original_repository": "https://github.com/Abodabodd/re-3arabi",
   "original_download_url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Witanime.cs3",
-  "original_version": 4,
-  "sha256_checksum": "eff5c5c9b9fabbbd3935ef4238393ec4619ae1b21d206dd6350cb3faefe43be0",
+  "original_version": 5,
+  "sha256_checksum": "b227dc826054f0eeedfe375226eb2c90c899e7faefe46dd54040ffc3618159a4",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:07:45.597804+00:00",
+  "conversion_timestamp": "2027-01-02T12:46:57.232090+00:00",
   "passed": false
 }

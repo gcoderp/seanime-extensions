@@ -391,7 +391,7 @@ ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
         this.mainUrl = "https://image.tmdb.org";
-        this.mirrorDomains = ["https://image.tmdb.org", "https://image.tmdb.org/t/p/original", "https://image.tmdb.org/t/p/w185", "https://image.tmdb.org/t/p/w300"];
+        this.mirrorDomains = ["https://image.tmdb.org", "https://api.tmdb.org/3", "https://image.tmdb.org/t/p/original", "https://image.tmdb.org/t/p/w185"];
         this.defaultHeaders = { "Referer": "https://image.tmdb.org/" };
     }
     getSettings() {

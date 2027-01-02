@@ -2,14 +2,14 @@
   "extensionId": "stremio-x",
   "originalPluginName": "StremioX",
   "originalInternalName": "StremioX",
-  "originalVersion": 33,
+  "originalVersion": 34,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioX.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Hexated,phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "70ab380b3608342b1b287f0854b2579036ee63ed5e0305a25ff97e050ee745fa",
+  "cs3Sha256": "8e40602bcaa1ca2d1bc644a3163c2c8705d9334a777642b248e9a487d4107dcc",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2027-01-01T14:07:05.992726+00:00"
+  "convertedAt": "2027-01-02T12:46:13.892364+00:00"
 }

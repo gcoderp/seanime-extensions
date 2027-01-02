@@ -3,7 +3,7 @@
   "name": "Vodu",
   "description": "\u062a\u0627\u0643\u062f \u0645\u0646 \u0627\u0646\u0643 \u062a\u0641\u062a\u062d\u0647 \u0641\u064a \u0627\u0644\u0639\u0631\u0627\u0642 \ud83c\uddee\ud83c\uddf6 \u0648\u0639\u0644\u0649 \u0634\u0628\u0643\u0629 \u0645\u062f\u0639\u0648\u0645\u0629",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/vodu/manifest.json",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "Abodabodd",
   "type": "onlinestream-provider",
   "language": "typescript",

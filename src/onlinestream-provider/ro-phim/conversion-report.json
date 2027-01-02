@@ -4,8 +4,8 @@
   "original_author": "Phisher98",
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RoPhim.cs3",
-  "original_version": 1,
-  "sha256_checksum": "e6e2414579a70f73fb208cbf78d0d6aec7f426981a124b93dcb2538359f39e13",
+  "original_version": 2,
+  "sha256_checksum": "5151bbd2764744f4cdcb21195452314fc722d0e1b6ea8b11224d0ee3e79320e6",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:07:01.710534+00:00",
+  "conversion_timestamp": "2027-01-02T12:46:09.322875+00:00",
   "passed": false
 }

@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
   "original_version": 6,
-  "sha256_checksum": "e630fb4deb225be1519298dea895d208404153f5824b571c813d98f5810de25a",
+  "sha256_checksum": "c922f922c95e522a14dbbc110790cbe25fd9c612ab28c74f979a09accfd6737d",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:21.785000+00:00",
+  "conversion_timestamp": "2027-01-02T12:45:22.332733+00:00",
   "passed": false
 }

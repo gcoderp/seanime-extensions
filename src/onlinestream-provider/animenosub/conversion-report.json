@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
   "original_version": 17,
-  "sha256_checksum": "f0c3f28961343df5524e11a80b2f1e96ada3a5743eb63553a514d2cc4df3f2f8",
+  "sha256_checksum": "a30c06f3e6bab28987d7e120d6128e352507db72b26a43339be5106ff87de1e4",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:18.527037+00:00",
+  "conversion_timestamp": "2027-01-02T12:45:18.669563+00:00",
   "passed": false
 }

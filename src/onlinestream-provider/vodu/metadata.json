@@ -2,14 +2,14 @@
   "extensionId": "vodu",
   "originalPluginName": "Vodu",
   "originalInternalName": "Vodu",
-  "originalVersion": 1,
+  "originalVersion": 2,
   "originalDownloadUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Vodu.cs3",
   "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
   "originalAuthors": [
     "Abodabodd"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "fd2875dd35ab465d3c48e05b950d7b85a0051b869a67755242ac058634d12b3b",
+  "cs3Sha256": "741fcc70beced2287fb2e82ec4e7f5a35817773367621e61a566760759f7184a",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2027-01-01T14:07:44.998413+00:00"
+  "convertedAt": "2027-01-02T12:46:56.604083+00:00"
 }

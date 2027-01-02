@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `animesalt`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.19.0` (Upstream CS3 v19)
+- **Version:** `1.20.0` (Upstream CS3 v20)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `ef48c2eb72dc0eb14447e2c578ed04005804d67f29c32419b9e91e79a385e3a5`
+- **CS3 SHA-256:** `7d0f9ae9c1fcac95eea6a6731c163409770025416be186b98368c66eb9e7e148`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

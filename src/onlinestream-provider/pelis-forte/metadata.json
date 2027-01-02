@@ -1,0 +1,21 @@
+{
+  "extensionId": "pelis-forte",
+  "originalPluginName": "PelisForte",
+  "originalInternalName": "PelisForte",
+  "originalVersion": 1,
+  "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/PelisForte.cs3",
+  "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+  "originalAuthors": [
+    "Phisher98"
+  ],
+  "license": "UNKNOWN",
+  "cs3Sha256": "39b59a81ce9570b37cfb8014d6adf4c9f4f7097b2eaf8e8bbef0e3cfddc4ff49",
+  "converterVersion": "2.6.0",
+  "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
+  "validationStatus": "NEEDS_REVIEW",
+  "liveTestStatus": "NOT_RUN",
+  "reviewReasons": [
+    "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
+  ],
+  "convertedAt": "2027-01-02T12:46:02.870415+00:00"
+}

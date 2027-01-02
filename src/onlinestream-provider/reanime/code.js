@@ -390,9 +390,9 @@ class ExtractorDispatcher {
 ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
-        this.mainUrl = "https://enc-dec.app";
-        this.mirrorDomains = ["https://enc-dec.app", "https://enc-dec.app/api/dec-abyss", "https://enc-dec.app/api/dec-flixcloud?type=stream", "https://enc-dec.app/api/dec-flixcloud?type=token"];
-        this.defaultHeaders = { "Referer": "https://enc-dec.app/" };
+        this.mainUrl = "https://flixcloud.cc";
+        this.mirrorDomains = ["https://flixcloud.cc", "https://flixcloud.cc", "https://flixcloud.cc", "https://flixcloud.cc/api/m3u8"];
+        this.defaultHeaders = { "Referer": "https://flixcloud.cc/" };
     }
     getSettings() {
         return {

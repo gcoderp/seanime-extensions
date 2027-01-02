@@ -407,13 +407,13 @@ class ExtractorDispatcher {
 }
 
 class Provider {
-    private mainUrl: string = "https://www.dailymotion.com";
-    private mirrorDomains: string[] = ["https://www.dailymotion.com", "https://geo.dailymotion.com", "https://www.dailymotion.com", "https://www.dailymotion.com"];
-    private defaultHeaders: Record<string, string> = {"Referer": "https://www.dailymotion.com/"};
+    private mainUrl: string = "https://rumble.com";
+    private mirrorDomains: string[] = ["https://rumble.com", "https://rumble.com", "https://rumble.com", "https://rumble.com/embed"];
+    private defaultHeaders: Record<string, string> = {"Referer": "https://rumble.com/"};
 
     getSettings(): Settings {
         return {
-            episodeServers: ["filemoon", "vidhide", "mp4upload", "streamwish"],
+            episodeServers: ["okru", "filemoon", "vidhide", "mp4upload", "streamwish"],
             supportsDub: false,
         };
     }
@@ -542,7 +542,7 @@ class Provider {
             }
         });
 
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "filemoon";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "okru";
         const preferred = candidateEmbeds.filter((u: string) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u: string) => preferred.indexOf(u) === -1));
 

@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `blog-de-pelis`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.1.0` (Upstream CS3 v1)
+- **Version:** `1.2.0` (Upstream CS3 v2)
 - **Language:** `es`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `5e66ccb90aba1a9ecbd62557f4dce063a9536097f8c3993df47077c12159738e`
+- **CS3 SHA-256:** `329dbaa0e1ee6880cb66a80c9da0fbce0878807dc92d299b0185c37e1946320e`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

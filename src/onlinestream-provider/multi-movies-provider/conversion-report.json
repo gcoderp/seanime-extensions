@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MultiMoviesProvider.cs3",
   "original_version": 59,
-  "sha256_checksum": "ab25cb77ff663b28cc45ed8792a5c9844a37bb32de73919466c437a5c2de551b",
+  "sha256_checksum": "d0c83a6675ccf7a113d9cdff2eb53178a61a99e8527d2bc64e345d548bdaec20",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:52.444321+00:00",
+  "conversion_timestamp": "2027-01-02T12:45:57.974094+00:00",
   "passed": false
 }

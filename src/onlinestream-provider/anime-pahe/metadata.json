@@ -9,7 +9,7 @@
     "Cloudburst,Lorem Ipsum,Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "9f2444709561c4402b0d30e5161eb6e607e05bd842dff1624370c75236f4164d",
+  "cs3Sha256": "bf1facd991dd0d446921a6e67d272f5414323f136c3b995c3477c8e3c843a21b",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2027-01-01T14:06:19.822168+00:00"
+  "convertedAt": "2027-01-02T12:45:20.163005+00:00"
 }

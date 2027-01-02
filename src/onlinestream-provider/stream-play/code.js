@@ -391,12 +391,12 @@ ExtractorDispatcher.MAX_DEPTH = 3;
 class Provider {
     constructor() {
         this.mainUrl = "https://enc-dec.app";
-        this.mirrorDomains = ["https://enc-dec.app", "https://enc-dec.app", "https://enc-dec.app/api", "https://enc-dec.app/api/dec-abyss"];
+        this.mirrorDomains = ["https://enc-dec.app", "https://enc-dec.app", "https://enc-dec.app/api", "https://enc-dec.app/api/dec-cinejoy"];
         this.defaultHeaders = { "Referer": "https://enc-dec.app/" };
     }
     getSettings() {
         return {
-            episodeServers: ["kwik", "voe", "filemoon", "dood", "mp4upload", "okru", "streamtape", "streamwish", "vidhide", "vidstream"],
+            episodeServers: ["okru", "kwik", "voe", "filemoon", "dood", "mp4upload", "streamtape", "streamwish", "vidhide", "vidstream"],
             supportsDub: true,
         };
     }
@@ -495,7 +495,7 @@ class Provider {
                 candidateEmbeds.push(embedUrl);
             }
         });
-        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "kwik";
+        const requestedServer = (server && server !== "default") ? server.toLowerCase() : "okru";
         const preferred = candidateEmbeds.filter((u) => u.toLowerCase().indexOf(requestedServer) !== -1);
         const ordered = preferred.concat(candidateEmbeds.filter((u) => preferred.indexOf(u) === -1));
         const videoSources = [];

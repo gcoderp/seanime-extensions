@@ -5,11 +5,11 @@ Automatically converted Seanime `onlinestream-provider` extension from Cloudstre
 ## Overview
 - **Extension ID:** `hdhub4u`
 - **Provider Type:** `onlinestream-provider`
-- **Version:** `1.70.0` (Upstream CS3 v70)
+- **Version:** `1.72.0` (Upstream CS3 v72)
 - **Language:** `hi`
 - **Original Author(s):** Phisher98
 - **Conversion Strategy:** `STRATEGY_3_DEX_STRING_IR`
-- **CS3 SHA-256:** `1ec9b791a5274975817fa658ec09174979b452d1bee3701479284fa8d30b3fff`
+- **CS3 SHA-256:** `94d58db0cd34bf3cbb0f8f0699051a8a7eb881f96a2877d43e7f74ae28636ec5`
 
 ## Installation in Seanime
 Use the direct manifest URL below in Seanime's Extension settings:

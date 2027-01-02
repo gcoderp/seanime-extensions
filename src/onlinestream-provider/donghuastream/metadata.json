@@ -2,14 +2,14 @@
   "extensionId": "donghuastream",
   "originalPluginName": "Donghuastream",
   "originalInternalName": "Donghuastream",
-  "originalVersion": 25,
+  "originalVersion": 26,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Donghuastream.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "7f3cd047ae11831556c4e8569d2f3bfc5b6eacca219a004446f133048c5543c6",
+  "cs3Sha256": "3c56fe403884f4d279a2c51d4acdb84d8b70432dc0d202ac06e7a63a27ecae76",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2027-01-01T14:06:31.721336+00:00"
+  "convertedAt": "2027-01-02T12:45:33.815315+00:00"
 }

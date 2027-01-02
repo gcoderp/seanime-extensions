@@ -3,7 +3,7 @@
   "name": "BlogDePelis",
   "description": "Blog de Pelis - Pel\u00edculas, series y anime en espa\u00f1ol",
   "manifestURI": "https://raw.githubusercontent.com/gcoderp/seanime-extensions/main/src/onlinestream-provider/blog-de-pelis/manifest.json",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "Phisher98",
   "type": "onlinestream-provider",
   "language": "typescript",

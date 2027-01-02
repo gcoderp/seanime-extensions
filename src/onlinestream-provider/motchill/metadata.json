@@ -2,14 +2,14 @@
   "extensionId": "motchill",
   "originalPluginName": "Motchill",
   "originalInternalName": "Motchill",
-  "originalVersion": 3,
+  "originalVersion": 4,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Motchill.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "56843160127312cf5599c0bd7d67bb935a3fbee72cef7a249ce4c6b268b192c6",
+  "cs3Sha256": "00a8c3d04d3286283998a76eafc2f754e043e96baade2503134cebaf159eb2c8",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2027-01-01T14:06:48.559246+00:00"
+  "convertedAt": "2027-01-02T12:45:53.587607+00:00"
 }

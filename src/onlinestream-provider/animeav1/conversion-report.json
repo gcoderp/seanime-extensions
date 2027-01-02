@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animeav1.cs3",
   "original_version": 15,
-  "sha256_checksum": "a8e988d8adb733b6ae7297715ec7c051b95de79727c68594fcf5fa8dbf0ed31b",
+  "sha256_checksum": "c69a7dd86f4139fa1163af4d21574047c31cc57984687516e5330ccc2e9a1cd6",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:15.412666+00:00",
+  "conversion_timestamp": "2027-01-02T12:45:15.287209+00:00",
   "passed": false
 }

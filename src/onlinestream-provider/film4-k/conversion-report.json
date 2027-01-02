@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Film4K.cs3",
   "original_version": 26,
-  "sha256_checksum": "c4159129be142aadc380b73b1e3de831be1918b55ff592dd8a4f29b28f4d9d50",
+  "sha256_checksum": "315ef9188dd3e4a70e04f48a9def2af74c4f69efed6e0f058c3ccf5a0fef9cba",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:33.639660+00:00",
+  "conversion_timestamp": "2027-01-02T12:45:35.959388+00:00",
   "passed": false
 }

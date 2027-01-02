@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
   "original_version": 40,
-  "sha256_checksum": "d315878d1c2f1294af663545236dd42e4f58fb9a0ff2f695dc55d04ff8f236c7",
+  "sha256_checksum": "a8770079809fd7b89e2e806cb76419b8e94738112162965bf5018a0ed6c5c8ad",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:06:29.309302+00:00",
+  "conversion_timestamp": "2027-01-02T12:45:31.003027+00:00",
   "passed": false
 }

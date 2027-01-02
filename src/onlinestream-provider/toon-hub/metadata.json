@@ -2,14 +2,14 @@
   "extensionId": "toon-hub",
   "originalPluginName": "ToonHub",
   "originalInternalName": "ToonHub",
-  "originalVersion": 15,
+  "originalVersion": 16,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonHub.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "559aba6d96033211ef0d0deac6a31dbc1fe5fb0d291607727e5a8acf1b9608d9",
+  "cs3Sha256": "210cf7b940961258a6e9c62e046b96d7c44dfcea63b1fd396ace12e43f3d4154",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2027-01-01T14:07:08.493417+00:00"
+  "convertedAt": "2027-01-02T12:46:17.259791+00:00"
 }

@@ -2,14 +2,14 @@
   "extensionId": "hdmovie2",
   "originalPluginName": "Hdmovie2",
   "originalInternalName": "Hdmovie2",
-  "originalVersion": 13,
+  "originalVersion": 15,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hdmovie2.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "27c64900784d6051d980ccf2c4b6328dcc492e3dc86af6d7746579c15ef6ce44",
+  "cs3Sha256": "193591a0b4b03675e7457a4538c05c368bb8d1452bda2a0d05f42f6d7c6cc4a9",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2027-01-01T14:06:38.515336+00:00"
+  "convertedAt": "2027-01-02T12:45:41.513907+00:00"
 }

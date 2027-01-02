@@ -2,14 +2,14 @@
   "extensionId": "animekhor",
   "originalPluginName": "Animekhor",
   "originalInternalName": "Animekhor",
-  "originalVersion": 18,
+  "originalVersion": 20,
   "originalDownloadUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
   "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "originalAuthors": [
     "Phisher98"
   ],
   "license": "UNKNOWN",
-  "cs3Sha256": "7cbeadeb3ca9f5e810adefee4152e0f633bbb5dfcc65c9f2e6b704ff6d444d2d",
+  "cs3Sha256": "b1a81415bf49cee3155f59caee6d9c6ac56e4a06a3ee7aa9ee17f24ca5a2a97e",
   "converterVersion": "2.6.0",
   "conversionStrategy": "STRATEGY_3_DEX_STRING_IR",
   "validationStatus": "NEEDS_REVIEW",
@@ -17,5 +17,5 @@
   "reviewReasons": [
     "Only DEX string-pool reconstruction was possible (STRATEGY_3); the scraper's control flow was not recovered, so the emitted selectors are guesses."
   ],
-  "convertedAt": "2027-01-01T14:06:18.526533+00:00"
+  "convertedAt": "2027-01-02T12:45:18.669131+00:00"
 }

@@ -5,7 +5,7 @@
   "original_repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "original_download_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Ultima.cs3",
   "original_version": 80,
-  "sha256_checksum": "66306332bae9a3d1fd5cd1090e84f7657e2c6acfad91fc73558b8ac5edff983f",
+  "sha256_checksum": "db97a602b302f7f2909153c1822a3fbfd24df0925baf067c0b56df1d8d8bd635",
   "license_spdx": "UNKNOWN",
   "detected_provider_type": "onlinestream-provider",
   "strategy": "STRATEGY_3_DEX_STRING_IR",
@@ -32,6 +32,6 @@
     "Live end-to-end test against the upstream site has NOT been run (live_test_status=NOT_RUN)."
   ],
   "error_messages": [],
-  "conversion_timestamp": "2027-01-01T14:07:12.157185+00:00",
+  "conversion_timestamp": "2027-01-02T12:46:23.308050+00:00",
   "passed": false
 }
